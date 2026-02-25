@@ -654,14 +654,19 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
 .reviews-container {
   position: relative;
   overflow: hidden;
+  width: 100%;
+  max-width: 100%;
 }
 .reviews-track {
   display: flex;
   transition: transform .5s cubic-bezier(.4,0,.2,1);
+  width: 100%;
+  box-sizing: border-box;
 }
 .review-card {
-  min-width: 100%;
+  flex: 0 0 100%;
   padding: 0 12px;
+  box-sizing: border-box;
 }
 @media(min-width:768px) { .review-card { min-width: 50%; } }
 @media(min-width:1024px) { .review-card { min-width: 33.333%; } }
