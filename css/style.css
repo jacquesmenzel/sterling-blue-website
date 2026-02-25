@@ -50,8 +50,8 @@ body {
 /* ---- UTILITY ---- */
 .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 .container-wide { max-width: 1400px; margin: 0 auto; padding: 0 24px; }
-.section { padding: 100px 0; }
-.section-sm { padding: 60px 0; }
+.section { padding: 80px 0; }
+.section-sm { padding: 50px 0; }
 .text-center { text-align: center; }
 
 h1, h2, h3, h4, h5 { font-family: 'Montserrat', sans-serif; line-height: 1.2; color: var(--white); }
@@ -62,7 +62,7 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
   font-size: 1.1rem;
   color: var(--text-light);
   max-width: 640px;
-  margin: 0 auto 48px;
+  margin: 0 auto 36px;
 }
 
 .gradient-text {
@@ -409,7 +409,7 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
   position: relative;
   z-index: 2;
   max-width: 720px;
-  padding: 140px 0 100px;
+  padding: 100px 0 70px;
 }
 .hero-badge {
   display: inline-flex;
@@ -441,11 +441,11 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
   line-height: 1.8;
   max-width: 560px;
 }
-.hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+.hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 32px; }
 
 .hero-stats {
   display: flex;
-  gap: 48px;
+  gap: 36px;
   flex-wrap: wrap;
 }
 .hero-stat { text-align: left; }
@@ -1325,7 +1325,7 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
     gap: 6px;
     line-height: 1.35;
   }
-  .hero-content { padding: 160px 0 80px; }
+  .hero-content { padding: 120px 0 60px; }
   .hero h1 {
     font-size: 2rem;
     margin-bottom: 16px;
@@ -1341,7 +1341,7 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
   .map-areas { grid-template-columns: 1fr; }
   .gallery-placeholder { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
-  .section { padding: 64px 0; }
+  .section { padding: 50px 0; }
   .floating-cta { display: block; }
   .hero-buttons .btn {
     min-height: 52px;
@@ -1363,7 +1363,7 @@ h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
   }
   .hero-buttons { flex-direction: column; }
   .hero-buttons .btn { width: 100%; justify-content: center; }
-  .hero-content { padding: 180px 0 60px; }
+  .hero-content { padding: 120px 0 50px; }
   .hero h1 {
     font-size: 1.8rem;
     margin-bottom: 14px;

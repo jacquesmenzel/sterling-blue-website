@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Crawl Space Repair</title>
+  <desc id="desc">Illustration of structural supports and repaired joists in a crawl space.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1a2131"/>
+      <stop offset="100%" stop-color="#2e456b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="130" y="350" width="940" height="320" rx="20" fill="#121b2a"/>
+  <g fill="#3d4f6b">
+    <rect x="180" y="380" width="840" height="22" rx="11"/>
+    <rect x="180" y="430" width="840" height="22" rx="11"/>
+    <rect x="180" y="480" width="840" height="22" rx="11"/>
+  </g>
+  <g fill="#9fb7d8">
+    <rect x="250" y="400" width="30" height="240"/>
+    <rect x="450" y="400" width="30" height="240"/>
+    <rect x="650" y="400" width="30" height="240"/>
+    <rect x="850" y="400" width="30" height="240"/>
+  </g>
+  <rect x="430" y="475" width="280" height="26" rx="13" fill="#f0b06a"/>
+  <g transform="translate(930 275)">
+    <circle cx="0" cy="0" r="52" fill="#c8d8ed"/>
+    <circle cx="0" cy="0" r="28" fill="#8ca6c8"/>
+    <rect x="-16" y="-90" width="32" height="180" rx="16" fill="#c8d8ed" transform="rotate(45)"/>
+    <rect x="-16" y="-90" width="32" height="180" rx="16" fill="#c8d8ed" transform="rotate(-45)"/>
+  </g>
+  <text x="120" y="170" fill="#f5f8ff" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">Crawl Space Repair</text>
+  <text x="120" y="230" fill="#c0d6f3" font-family="Inter, Arial, sans-serif" font-size="34">Reinforce joists, correct sagging floors, restore structure.</text>
+</svg>
