@@ -80,6 +80,8 @@ if (form) {
 
 // Website chat widget (Sterling Blue)
 (function initSterlingChatWidget() {
+  // Off since 12/22/2026: chats had no Sterling Blue inbox behind them and promised visits nobody saw.
+  return;
   if (document.getElementById('sb-chat-container')) return;
 
   const apiUrl = '/api/v1/website-chat/message';
