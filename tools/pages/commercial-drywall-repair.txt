@@ -1,0 +1,47 @@
+path: /services/commercial-drywall-repair
+crumb: Commercial drywall repair
+title: Commercial Drywall Repair | Raleigh, Cary and Clayton NC
+desc: Chair dents, TV mount holes and leak damage patched, textured and painted in offices, clinics and shops. Dust kept under control. (919) 704-7447.
+h1: Commercial drywall repair, through to the paint
+lede: A chair went through the wall. The old TV mount left six holes. A leak left a brown ring. We patch it, match the texture and paint it, so you are not left with a white square.
+service: Commercial drywall repair
+photos: 3 patches at each stage, ending with finished paint
+req: Show us the damage
+reqtext: Put a dollar bill beside the hole in the photo so we can judge the size.
+---
+=== [diagram] Four stages, with drying time between them
+<svg viewBox="0 0 360 120" role="img" aria-label="Four stages of a drywall patch: hole, backing, joint compound and paint"><rect class="p" x="6" y="10" width="80" height="92"/><rect class="p" x="96" y="10" width="80" height="92"/><rect class="p" x="186" y="10" width="80" height="92"/><rect class="p2" x="276" y="10" width="78" height="92"/><path class="a" d="M32 40l12-8 14 6 8 16-6 16-16 6-14-10z"/><path class="l" d="M118 34h36v42h-36zM126 28v54M146 28v54"/><rect class="s" x="198" y="22" width="56" height="66"/><g class="c"><circle cx="20" cy="24" r="11"/><circle cx="110" cy="24" r="11"/><circle cx="200" cy="24" r="11"/><circle cx="290" cy="24" r="11"/></g><g class="n"><text x="20" y="28">1</text><text x="110" y="28">2</text><text x="200" y="28">3</text><text x="290" y="28">4</text></g></svg>
+<ol class="legend"><li><b>Cut</b> back to clean, dry board.</li><li><b>Back it</b> with wood or metal so the patch can't flex.</li><li><b>Tape and coat.</b> Usually two or three coats, sanded between.</li><li><b>Prime and paint</b> to the nearest corner.</li></ol>
+Joint compound dries at its own pace. Fast-setting mixes can shorten the wait on a small patch. A wide one often needs a second visit.
+
+=== What we patch
+- Holes from door knobs, chairs, carts and furniture
+- Anchor holes after signs, screens and shelves come down
+- Peeling tape and cracked corner bead
+- Soft or swollen board, once the water has stopped
+- Openings cut by a plumber or cable installer
+
+=== [fact] Water damage: stop the leak first
+Closing up a wet wall traps the problem. The EPA advises you to <a href="https://www.epa.gov/mold/mold-cleanup-your-home">fix water problems as soon as possible and dry everything completely</a>. If the source is a pipe, a licensed plumber repairs it before we close the wall. If it comes from above, get the roof or the unit upstairs looked at.
+Once the board tests dry we cut out what has gone soft and rebuild from there. We do not do mold removal. If we open the wall and find it, we stop and show you.
+
+=== Keeping dust out of an open business
+Sanding dust travels. We hang plastic around the work, cover the return air grille nearby, and use a sander hooked to a vacuum. For a couple of small holes, a damp sponge does the job with almost none.
+Tell us about anything that can't take dust: servers, lab gear, food, open merchandise.
+
+=== Walls that are more than walls
+Some walls are built to slow a fire. You find them around stairwells, between tenants and along certain corridors. They use a particular board and must be patched with matching layers. Pipes and cables passing through need the right sealant.
+If your building drawings mark a rated wall, or there is stenciled lettering above the ceiling, let us know before the visit.
+
+=== What makes one patch cost more than another
+Size matters less than you would think. A fist-sized hole and a two-foot hole take the same number of trips. Height, texture, paint matching and working after hours move the price more. Group several patches into one visit and the cost for each drops.
+Repainting the whole room? See <a href="/services/commercial-painting">commercial painting</a>. Stain on a drop ceiling instead of a wall? That is <a href="/services/ceiling-tile-replacement">ceiling tile</a>.
+---
+Q: Will I be able to see the repair?
+A: Under flat paint and normal light, a good patch disappears. Glossy paint with window light raking along the wall is the hard case. We will tell you before we start if a wall is likely to show it.
+Q: Can you match orange peel or knockdown texture?
+A: Usually close enough that nobody looks twice. We test on a scrap piece first. Very old hand-troweled texture is harder, and it can be cleaner to redo the full wall.
+Q: Do you need the leftover paint?
+A: It helps. Bring out any can with a readable label. We can also match from a chip.
+Q: How long is the room out of use?
+A: For a small hole, plan on part of a day, with a possible return to paint. Several large patches can take two or three days because of drying.

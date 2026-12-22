@@ -1,0 +1,54 @@
+path: /commercial/vendor-information
+crumb: Vendor information
+title: Vendor Information for Facility and AP Teams | Sterling Blue
+desc: What to send us to open a vendor account, how work orders, purchase orders and invoices are handled, and what to ask before you approve us. (919) 704-7447.
+h1: Set us up as a vendor
+lede: For the person in accounting or facilities who has to approve a contractor before the repair can happen. Here is what we need from you and what you can ask of us.
+service: 
+photos: sample certificate, sample invoice and sample photo report, names removed
+req: Start a vendor file
+reqtext: Have your vendor packet or portal invitation handy, plus the name of the person who approves it.
+---
+=== What to send us
+Every company has its own packet. Send yours as it is and we will fill in that one, not a form of our own.
+- Your vendor application or the portal invitation
+- The insurance limits you require and the exact certificate holder wording
+- Your additional insured wording, if you use it
+- The legal name and address to bill
+- Your invoice email and anything that must appear on the bill
+- Who can approve extra cost, and up to how much
+
+=== [paper] Our side of the file
+<dl class="paper">
+<div><dt>Legal name</dt><dd>Sterling Blue Construction LLC</dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+19197047447">(919) 704-7447</a></dd></div>
+<div><dt>Office hours</dt><dd>Monday to Friday, 8 am to 6 pm</dd></div>
+<div><dt>W-9</dt><dd>Sent to your accounts payable contact on request. We do not post it online.</dd></div>
+<div><dt>Insurance</dt><dd>Give us your required limits first. We will tell you in writing what we can provide before you open the account.</dd></div>
+<div><dt>License</dt><dd>Ask for the license name and number and we will send them with the packet.</dd></div>
+<div><dt>Subcontractors</dt><dd>Yes, we use them. If your agreement limits subcontracting, raise it before the first work order.</dd></div>
+</dl>
+
+=== Purchase orders and billing
+Give us the PO or work order number with the request. We put it on the invoice so it does not sit in someone's inbox waiting for a match.
+Each work order gets its own invoice with the address, what was found, what was done and photos. If you would rather have one bill per property or per month, tell us during setup.
+Payment terms are agreed before the first job. A larger job may need a deposit, and that will be stated in the written price.
+
+=== [split] A certificate is worth checking
+A PDF passed along by a contractor can be out of date. Ask for the certificate to come straight from the insurance agent, and read three things: the business name, the policy dates and the certificate holder.
+Do this with every contractor you approve, us included.
+
+=== After you approve us
+1. Name the people who can order work. | We take requests from them and nobody else.
+2. Set a default spending limit. | Use one figure for all sites or a different one for each.
+3. Send a first work order. | A small one is best. You will see how we report and bill before anything large is at stake.
+If you look after more than one address, the <a href="/commercial/property-managers">property manager page</a> shows how a work order runs. For the list of repairs, see <a href="/commercial/">commercial services</a>.
+---
+Q: Do you work through vendor portals?
+A: Send the invitation along with any fees and the rules on subcontractors. We read those first and give you a straight yes or no.
+Q: Can we use you once before setting up an account?
+A: Some companies allow a one-time purchase by card or check. That is your accounting team's call. Ask them which form they need for it.
+Q: Why isn't your insurance certificate on this page?
+A: A certificate names the company it was issued to and goes out of date. You should have one made out to you.
+Q: Who do we call about an invoice?
+A: The same number you call for repairs. Have the work order number ready.

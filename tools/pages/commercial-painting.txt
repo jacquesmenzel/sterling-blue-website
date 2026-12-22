@@ -1,0 +1,48 @@
+path: /services/commercial-painting
+crumb: Commercial painting
+title: Commercial Painting for Occupied Buildings | Raleigh NC
+desc: Office, shop, church and suite painting around Raleigh, done in sections so you can stay open. Ask for a written price by area. (919) 704-7447.
+h1: Commercial painting, planned around your hours
+lede: The walls look tired but the business can't shut for a week. We split the space into sections and hand each one back dry before starting the next.
+service: Commercial painting
+photos: one occupied office with its schedule, before and after
+req: Tell us about the space
+reqtext: Rough square footage, ceiling height and the date you need it back.
+---
+=== [diagram] A three-night plan
+<svg viewBox="0 0 360 230" role="img" aria-label="Floor plan of an office divided into three painting sections"><rect class="l" x="10" y="10" width="340" height="210"/><rect class="p" x="16" y="16" width="118" height="198"/><rect class="s" x="140" y="16" width="102" height="198"/><rect class="p2" x="248" y="16" width="96" height="198"/><path class="l" d="M134 10v70M134 120v100M242 10v110M242 160v60M248 112h96M16 100h70"/><g class="c"><circle cx="72" cy="58" r="14"/><circle cx="190" cy="112" r="14"/><circle cx="296" cy="62" r="14"/></g><g class="n"><text x="72" y="62">1</text><text x="190" y="116">2</text><text x="296" y="66">3</text></g></svg>
+<ol class="legend"><li><b>First night: lobby and front hall.</b> Visitors see it finished the next morning.</li><li><b>Second night: open desks.</b> Furniture goes to the middle under plastic, then back.</li><li><b>Third night: offices and conference room.</b> Doors shut, fans on.</li></ol>
+<p class="note">An example. Your plan depends on room count, wall repairs and when people leave.</p>
+
+=== What a painting price should spell out
+Two bids can be thousands apart because one of them left things out. Ask every painter for these in writing, area by area.
+- Which walls, ceilings, doors, frames and trim
+- How many coats, and the product and sheen by name
+- Filling, sanding, stain blocking and priming
+- Who moves desks and takes down artwork
+- Where work stops: a corner, a door frame, the back of a closet
+- Night or weekend hours, if you need them
+
+=== Prep decides how it looks in a year
+Paint does not hide a dent. It shows it, especially in a hallway with windows at one end. We fill and sand, spot prime repairs and scrape anything loose. Greasy walls near a kitchenette are washed first or the new coat will peel.
+A stain from a leak needs a stain-blocking primer. Two more coats of wall paint will not hold it back.
+
+=== Matching a color
+A can label with the brand, color name and sheen is best. No can? Cut a coin-sized piece of painted paper from behind a switch plate and the paint store can read it.
+Older paint fades, so even a perfect formula can show against the wall beside it. For a touch-up on a big open wall, plan to paint from corner to corner.
+
+=== [split] Smell, drying and people
+Low-odor interior paints are easy to get and they are what we suggest for occupied rooms. They still need air movement. If someone on staff is sensitive to paint, tell us and we will put that room before a weekend.
+
+=== One limit on older childcare buildings
+For a daycare or preschool built before 1978, paid work that disturbs lead paint must be done under <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/lead/renovation-repair-and-painting">state certification rules</a>. Tell us the year the building went up before we visit.
+Holes to close first? Read about <a href="/services/commercial-drywall-repair">drywall repair</a>. Turning over a suite with a new tenant coming? The <a href="/commercial/property-managers">property manager page</a> has a turnover list.
+---
+Q: We have a new tenant on the first. Is there enough time?
+A: That depends on the wall repairs more than the painting. Mud has to dry before sanding and priming. Call as soon as you have the keys, and send photos of the worst walls.
+Q: Which sheen is best for an office?
+A: Eggshell or satin on most walls, because it can be wiped. Flat hides flaws better but marks easily. Doors and trim are usually semi-gloss.
+Q: Do you paint exteriors?
+A: Yes, on commercial masonry, metal and siding. We need dry weather and a surface that is clean and sound. Exterior wood repair is not part of this service.
+Q: What does our staff need to do?
+A: Clear the desktops, take personal photos home and unlock every room. We move and cover the furniture listed in the price.

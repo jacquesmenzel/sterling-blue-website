@@ -1,0 +1,44 @@
+path: /services/commercial-flooring
+crumb: Commercial flooring
+title: Commercial Flooring Repair and Replacement | Raleigh NC
+desc: Lifting carpet tile, worn vinyl, loose base and trip edges repaired or replaced in sections while you stay open. Triangle offices and shops. (919) 704-7447.
+h1: Commercial flooring repair and replacement
+lede: If someone has already tripped, start there. We can fix the one bad seam now and price the rest of the floor separately.
+service: Commercial flooring repair and replacement
+photos: one phased replacement and one small repair
+req: Is anyone tripping on it?
+reqtext: Tell us the floor type if you know it, and whether the room can be emptied.
+---
+=== Repair a section or replace the floor
+| What you have | Repair works when | Replace when |
+| Carpet tile | A few squares are stained or lifting and spares exist | Seams are open across the room |
+| Vinyl plank | One area is gouged and the line is still sold | Planks are separating or the slab is damp |
+| Vinyl tile (VCT) | Several tiles are cracked in one spot | Tiles are loose everywhere or the pattern is gone |
+| Broadloom carpet | A seam has opened or an edge is loose | It ripples, or the backing is failing |
+| Wall base | Sections have come unglued | You are changing the floor anyway |
+
+=== [fact] What counts as a trip edge
+Federal accessibility standards let a floor <a href="https://www.ada.gov/law-and-regs/design-standards/2010-stds/">change level by up to a quarter inch</a> straight up. From there to half an inch it has to be beveled. The same standards want carpet securely attached with its exposed edges fastened down.
+Set two quarters flat on the floor beside the edge. Together they are close to an eighth of an inch. If the lip is more than twice that height, deal with it soon.
+
+=== [diagram] Under the part you walk on
+<svg viewBox="0 0 360 170" role="img" aria-label="Cross section of a floor showing the slab, leveling layer, adhesive, two floor types and a transition strip"><rect class="p" x="10" y="100" width="340" height="56"/><path class="g" d="M30 120h10M70 138h14M120 116h12M170 140h10M220 122h16M280 138h12M320 116h10"/><path class="s" d="M10 90h340v10H10z"/><path class="a" d="M10 84h340v5H10z"/><rect class="p2" x="10" y="62" width="168" height="21"/><rect class="l" x="196" y="70" width="154" height="13"/><path class="a" d="M172 60q15-8 30 8v3h-30z"/><path class="l" d="M10 14h12v48H10z"/><g class="c"><circle cx="90" cy="130" r="12"/><circle cx="250" cy="95" r="12"/><circle cx="90" cy="72" r="12"/><circle cx="187" cy="44" r="12"/><circle cx="40" cy="30" r="12"/></g><g class="n"><text x="90" y="134">1</text><text x="250" y="99">2</text><text x="90" y="76">3</text><text x="187" y="48">4</text><text x="40" y="34">5</text></g></svg>
+<ol class="legend"><li><b>Slab.</b> Tested for moisture before anything is glued to it.</li><li><b>Leveling and adhesive.</b> Old glue is scraped, low spots filled.</li><li><b>The floor itself.</b> Carpet tile, plank or vinyl tile.</li><li><b>Transition.</b> Where two heights meet. Most trips start here.</li><li><b>Wall base.</b> Hides the edge and takes the mop.</li></ol>
+A damp slab will let go of the best adhesive made. When the test reads high, we stop and talk about a moisture barrier or a different product instead of gluing and hoping.
+
+=== Staying open
+We work in strips or by room, leaving a clear path to the exit and the restroom. Adhesives need time before rolling chairs and heavy carts go back on, so the order of rooms matters.
+Agree early on who moves what. We can shift desks and chairs if the price includes it. Copiers, safes and server racks should be moved by the companies that look after them.
+
+=== Older floors need a question answered first
+Older vinyl floor tile and the glue below it <a href="https://www.epa.gov/asbestos/learn-about-asbestos">can contain asbestos</a>. State guidance says an accredited professional <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos/before-you-demo-or-renovate">must inspect a building before renovation starts</a>. If yours already has a report, send it. If not, that inspection comes before we pull up anything.
+New floor and new walls together? Paint first, then floor, then base. See <a href="/services/commercial-painting">painting</a>. For washable floors around patients, read the <a href="/commercial/medical-dental-offices">clinic page</a>.
+---
+Q: Can new flooring go over the old?
+A: Sometimes. The old layer has to be flat, tight and dry, and doors need room to swing over the added height. Loose or soft flooring has to come out.
+Q: We have two boxes of leftover carpet tile. Will they match?
+A: They match the day they were bought. The floor has faded since. We can spread the new squares around or put them under desks and move worn ones there.
+Q: What do you need to give a price?
+A: Room sizes, a photo of each room, the door locations and what is down now. We measure in person before giving a final number.
+Q: How much extra should we order?
+A: Keep at least one unopened box of whatever goes in. Product lines change, and that box is what makes a repair possible in three years.

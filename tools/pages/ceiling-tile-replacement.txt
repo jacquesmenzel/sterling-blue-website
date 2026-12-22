@@ -1,0 +1,42 @@
+path: /services/ceiling-tile-replacement
+crumb: Ceiling tile replacement
+title: Ceiling Tile Replacement and Grid Repair | Raleigh NC
+desc: Stained, broken or missing drop ceiling tile matched and replaced, and sagging grid repaired, for offices, churches and clinics. (919) 704-7447.
+h1: Ceiling tile replacement and grid repair
+lede: Brown rings over the front desk make a clean office look neglected. We find a tile that matches, swap the bad ones and straighten the grid if it has dropped.
+service: Ceiling tile replacement and drop ceiling repair
+photos: the same room stained and clean, plus a tile label
+req: How many tiles, and what do they look like?
+reqtext: The numbers printed on the back of one tile can save a trip.
+---
+=== [diagram] How to identify your tile
+<svg viewBox="0 0 360 210" role="img" aria-label="Side view of two ceiling tiles, one sitting flush in the grid and one stepped below it"><path class="l" d="M20 20v46M170 20v46M320 20v46"/><path class="a" d="M4 66h32M154 66h32M304 66h32"/><rect class="p" x="24" y="48" width="142" height="17"/><path class="s" d="M174 48h142v17h-9v14H183V65h-9z"/><path class="l" d="M24 118h142M24 112v12M166 112v12"/><rect class="p" x="24" y="138" width="142" height="62"/><path class="g" d="M38 154h18M66 172h22M98 152h20M124 180h26M44 186h16"/><rect class="p2" x="190" y="112" width="140" height="88"/><path class="l" d="M202 130h88M202 144h112M202 158h64"/><g class="c"><circle cx="95" cy="36" r="12"/><circle cx="245" cy="36" r="12"/><circle cx="95" cy="118" r="12"/><circle cx="24" cy="150" r="12"/><circle cx="312" cy="184" r="12"/></g><g class="n"><text x="95" y="40">1</text><text x="245" y="40">2</text><text x="95" y="122">3</text><text x="24" y="154">4</text><text x="312" y="188">5</text></g></svg>
+<ol class="legend"><li><b>Flat edge.</b> The tile sits level with the metal.</li><li><b>Stepped edge.</b> The face hangs slightly below the metal.</li><li><b>Size.</b> Most are 2 by 2 or 2 by 4 feet. Measure one.</li><li><b>Pattern.</b> Smooth, pinholes, or random worm-like marks.</li><li><b>Back of the tile.</b> Look for a maker, item number or date.</li></ol>
+Lift one tile straight up, tilt it and bring it down. Wear glasses, since dust will fall. Leave it alone if the tile is wet or crumbling, or the building is old and nobody has tested the ceiling.
+
+=== When there is no match
+Patterns get discontinued, and white tile yellows over the years. A brand new tile can stand out even when the item number is right. You have three ways around that.
+- Take good tile from a closet or storage room, use it where people look, and put the new ones in the closet.
+- Replace a full room or run from wall to wall, so the change happens at a natural break.
+- Choose the closest pattern for a back hall where nobody will compare.
+
+=== Find the water before you change the tile
+A new tile under an active leak will be brown again in a month. We look above the grid for a wet pipe, a sweating duct or a roof stain. Heating and cooling leaks go to your HVAC company, and a pipe goes to a licensed plumber.
+The EPA notes that porous materials such as ceiling tile <a href="https://www.epa.gov/mold/mold-cleanup-your-home">may have to be thrown away if they become moldy</a>. Painting over a spot does not change that.
+
+=== Sagging or bent grid
+Grid drops when a hanger wire breaks, when someone rests a cable or a duct on it, or when the wall angle pulls loose. We add wire, replace bent tees and re-level the section. Rusted grid in a damp room is better replaced.
+Single tiles that sag in the middle while the metal stays straight usually point to humidity.
+
+=== [split] Lights and sprinklers have their own rules
+Moving a light fixture is licensed electrical work. Changing fire sprinklers, including moving a head to suit a new layout, takes a <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-21.html">licensed fire sprinkler contractor</a>. We work around both, and we tell you ahead of time if your plan needs one of them.
+Leak marks on a painted wall too? We handle <a href="/services/commercial-drywall-repair">drywall</a> on the same visit when we can. In a clinic, start with the <a href="/commercial/medical-dental-offices">medical and dental page</a>, because opening a ceiling there needs more care.
+---
+Q: Can I buy the tile and have you install it?
+A: Yes. Order extra, because corners break in shipping. Match the edge type as well as the size, or the tiles will sit at the wrong depth.
+Q: Is it worth replacing only three or four tiles?
+A: Often, if we can find a match. Getting there is the bigger part of a job that small, so check other rooms for cracked ones and add them.
+Q: Could old ceiling tile contain asbestos?
+A: In an older building it is possible, and you can't tell by looking. North Carolina calls for an inspection by <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos/before-you-demo-or-renovate">an accredited asbestos professional</a> before renovation begins. Ask your landlord for any past report.
+Q: Do desks have to be moved?
+A: We need floor space for a ladder under each tile. Cover or move computers and papers below. We put down drop cloths and vacuum when we finish.

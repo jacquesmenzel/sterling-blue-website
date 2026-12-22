@@ -1,0 +1,47 @@
+path: /services/commercial-restroom-repair
+crumb: Commercial restroom repair
+title: Commercial Restroom Repair and Partitions | Raleigh NC
+desc: Stall doors that won't latch, loose partitions, grab bars, dispensers and mirrors repaired for restaurants, churches, offices and gyms. (919) 704-7447.
+h1: Commercial restroom and partition repair
+lede: The stall door swings open, the partition wobbles, the grab bar moved when someone leaned on it. Customers notice every one of these. Most are hardware.
+service: Commercial restroom repair
+photos: stall hardware, a partition and a full room, before and after
+req: What is loose, broken or missing?
+reqtext: If a grab bar moves, tape that stall shut and tell us first.
+---
+=== [diagram] Where a stall comes loose
+<svg viewBox="0 0 360 270" role="img" aria-label="Front view of two restroom stalls with numbered hardware points"><path class="g" d="M10 256h340"/><path class="l" d="M20 22h320v10H20z"/><path class="p" d="M20 32h34v212H20zM156 32h34v212h-34zM306 32h34v212h-34z"/><rect class="s" x="58" y="58" width="94" height="160"/><rect class="s" x="194" y="58" width="108" height="160"/><path class="a" d="M54 74h8v18h-8zM54 184h8v18h-8zM140 128h22v12h-22zM196 128h20v12h-20z"/><path class="l" d="M28 244v12M46 244v12M164 244v12M182 244v12M314 244v12M332 244v12M322 60h18v14h-18zM322 180h18v14h-18z"/><g class="c"><circle cx="102" cy="27" r="12"/><circle cx="58" cy="106" r="12"/><circle cx="151" cy="154" r="12"/><circle cx="331" cy="92" r="12"/><circle cx="173" cy="250" r="12"/></g><g class="n"><text x="102" y="31">1</text><text x="58" y="110">2</text><text x="151" y="158">3</text><text x="331" y="96">4</text><text x="173" y="254">5</text></g></svg>
+<ol class="legend"><li><b>Head rail.</b> Ties the fronts together. If it is loose, everything rocks.</li><li><b>Door hinge.</b> Worn hinges let the door drop below the latch.</li><li><b>Latch and strike.</b> Often the only bad part.</li><li><b>Wall bracket.</b> Pulls out when there is no solid backing.</li><li><b>Floor shoe.</b> Mop water rusts the anchor hidden inside.</li></ol>
+
+=== Repairs we do in a working restroom
+- Stall latches, strikes, hinges, coat hooks and door pulls
+- Partition brackets, floor anchors and single panels
+- Grab bars re-anchored into solid backing
+- Towel, soap and tissue dispensers moved or replaced
+- Mirrors and baby changing stations
+- Cracked wall tile, loose base, missing grout and old caulk
+
+=== When a partition has to go
+Rust that has eaten through at the floor will keep spreading under new paint. Swollen particle board won't hold a screw again. In both cases a new bracket is money wasted.
+Solid plastic costs more than painted steel but shrugs off water and can be sanded where someone scratched it. If your maker still sells the size, one panel can be replaced alone. Colors rarely match an old set.
+
+=== [fact] Grab bars carry real weight
+Accessibility standards put most grab bars <a href="https://www.ada.gov/law-and-regs/design-standards/2010-stds/">33 to 36 inches above the floor</a>, measured to the top of the grip. The bar, its fasteners and the wall behind it have to take 250 pounds of force. A drywall anchor is the wrong answer. We open the wall and add backing if there is none.
+The accessible stall also needs a door that closes by itself. We can check the parts you have and correct what we are hired to fix. We do not certify a building as ADA compliant.
+
+=== Keep one restroom open
+With two rooms, we finish one before touching the other. With only one, we work before you open or after you close, or set times when it is out of service. Put a sign up the day before.
+Tile and grout need hours to cure, so floor work is best on your closed day.
+
+=== Pipes, valves and drains
+A running toilet, a leaking faucet or a sink that has to move is a job for a licensed plumber. Report it along with the rest and we will arrange it in the right order, since pipes come before walls.
+Running a restaurant? Our <a href="/commercial/restaurants">restaurant page</a> covers the kitchen side of the wall. If the restroom is one entry on a longer list, start with <a href="/services/commercial-handyman">small repairs</a>.
+---
+Q: The stall door won't stay shut. Is that a big repair?
+A: Usually not. Either the latch is worn or the stall has shifted so the latch and strike no longer meet. Send a photo of both parts with the door closed.
+Q: Do you need the partition brand?
+A: It speeds things up. Look for a small plate or sticker on the door edge or head rail. Measure from hinge to hinge if there isn't one.
+Q: Can you remodel the whole room?
+A: Yes, with a written price. Partitions, walls, floor and lights are planned together, and licensed trades do the plumbing and electrical portions.
+Q: What should we have on hand?
+A: Two or three spare latches of the type you use. They are small, they break often, and someone on staff can swap one with a screwdriver.

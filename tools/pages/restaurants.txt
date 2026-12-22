@@ -1,0 +1,40 @@
+path: /commercial/restaurants
+crumb: Restaurants
+title: Restaurant Building Repair | Raleigh, Durham, Clayton
+desc: Back doors, kitchen wall panels, floors, cove base, ceiling tile, restrooms and dumpster pads repaired between close and prep. (919) 704-7447.
+h1: Restaurant building repairs
+lede: We fix the building, not the kitchen equipment. If it is a door, wall, floor, ceiling, restroom or dumpster pad, call us. For a cooler, fryer or hood, call an equipment company.
+service: Restaurant building repair
+photos: one after-close job with start and finish times
+req: What needs fixing before the next shift?
+reqtext: Tell us your closing time and when prep starts.
+---
+=== [diagram] The usual trouble spots
+<svg viewBox="0 0 360 240" role="img" aria-label="Restaurant floor plan with six numbered repair spots"><rect class="l" x="10" y="44" width="340" height="186"/><path class="l" d="M200 44v70M200 146v84M200 172h70v58"/><rect class="p" x="206" y="50" width="138" height="116"/><rect class="p2" x="16" y="50" width="178" height="174"/><rect class="s" x="206" y="178" width="58" height="46"/><path class="a" d="M280 38h36v10h-36zM214 56h54v8h-54zM206 150h74v10h-74z"/><rect class="s" x="292" y="6" width="50" height="26"/><path class="g" d="M36 84h30M96 84h30M36 134h30M96 134h30M36 184h30M96 184h30"/><g class="c"><circle cx="298" cy="54" r="12"/><circle cx="240" cy="72" r="12"/><circle cx="236" cy="148" r="12"/><circle cx="310" cy="112" r="12"/><circle cx="235" cy="202" r="12"/><circle cx="278" cy="18" r="12"/></g><g class="n"><text x="298" y="58">1</text><text x="240" y="76">2</text><text x="236" y="152">3</text><text x="310" y="116">4</text><text x="235" y="206">5</text><text x="278" y="22">6</text></g></svg>
+<ol class="legend"><li><b>Back door.</b> Kicked, propped and slammed all day.</li><li><b>Wall panels</b> behind sinks and the line, loose at the seams.</li><li><b>Floor and cove base,</b> where water gets underneath.</li><li><b>Ceiling tile</b> gone brown from grease or a leak.</li><li><b>Restrooms:</b> latches, partitions, dispensers.</li><li><b>Dumpster pad</b> and the walk to it.</li></ol>
+
+=== [fact] What inspectors look at in the building
+The FDA's model <a href="https://www.fda.gov/media/164194/download">Food Code</a> calls for floors, walls and ceilings that are smooth and easily cleanable. It also wants outside openings protected against insects and rodents, including solid, self-closing, tight-fitting doors. That covers a cracked wall panel and a back door that stays open two inches.
+Your county health department decides what applies to you. If you have a report, read us the numbered items. We can repair the building items on it. We can't promise you a score.
+
+=== Between last table and first delivery
+A kitchen gives us a few hours, so the work is cut to fit them. Parts are measured on a first visit and brought to the second. Food and clean dishes are covered or moved out of the area by your staff. We leave the floor dry, the tools gone and the back door locked.
+Some things can't be rushed. Floor adhesive, grout and epoxy need curing time, and a hot mop at 6 am will ruin them. Save those for the day you are closed.
+
+=== Repairs that hold up in a kitchen
+Loose panel edges are cut back, the wall behind is dried, and new panel is set with the right trim and sealant. Putting caulk over a wet seam only hides it for a month.
+Cove base fails from below. We pull it, replace soft wall behind it and reset it tight to the floor. Quarry tile with hollow spots gets lifted and reset before the pieces next to it go.
+For the back door, a steel kick plate and a heavier closer cost less than another repair next season. See <a href="/services/commercial-door-repair">door repair</a>.
+
+=== Out front and out back
+Dining rooms need paint, chair rail and booth walls touched up, usually on a slow morning. Customer restrooms have their own page: <a href="/services/commercial-restroom-repair">restroom repair</a>.
+Behind the building, grease on the pad draws pests and gets tracked inside. Our <a href="/services/commercial-pressure-washing">pressure washing page</a> explains how the runoff is handled.
+---
+Q: Health inspection is coming and we have a list. How fast should we move?
+A: Call as soon as you have it. Read out the building items first and the date they are due. Doors and gaps can often be done in one visit. Floors take longer.
+Q: Can you come after we close?
+A: Evening work is by appointment. Someone with keys and the alarm code has to be there at the start, and we need to agree on who locks up.
+Q: Do you clean hoods or fix grease traps?
+A: No. A hood cleaning company handles the first, and a licensed plumber or grease hauler handles the second.
+Q: Our landlord says the back door is our problem. Is it?
+A: Your lease decides that. Look for the words "exterior doors" and "maintenance." We can send the photos and price to whichever of you is paying.

@@ -1,0 +1,50 @@
+path: /services/apartment-pressure-washing
+crumb: Apartment pressure washing
+title: Apartment Pressure Washing | Raleigh and Durham NC
+desc: Breezeways, walks, pool decks and dumpster pads washed building by building, with resident notices and a photo report for managers. (919) 704-7447.
+h1: Apartment and community pressure washing
+lede: The breezeways have gone green and an inspection is on the calendar. The washing is the easy half. The rest is telling residents, moving doormats and keeping people off wet concrete.
+service: Apartment pressure washing
+photos: one full community, with its notice and report
+req: Tell us about the community
+reqtext: Number of buildings, floors in each, and the date you are working toward.
+---
+=== We work by building, not by surface
+Residents want to know one thing: when is it my building? So the schedule is written that way. Each building gets a day, a start time and a backup day for rain.
+1. Walk it with you. | We count breezeways, landings, walks and pads, and mark stains that may not lift.
+2. Agree on a calendar. | Leasing office and pool first if you have tours or a holiday coming.
+3. Post notices. | You send the message, since residents already know your name.
+4. Wash top floor down. | Upper landings drain onto lower ones.
+5. Report. | Photos filed by building number, plus a note of broken lights, loose mats or damage we came across.
+
+=== [paper] Notice you can copy
+<div class="paper letter"><p><b>We are washing Building ___ on ________, starting at ____.</b></p><p>Please bring in doormats, plants, shoes and bikes the evening before. Close your windows and keep your front door shut while the crew is outside.</p><p>The breezeway floor will be wet and slippery. Keep children and pets inside until it has dried.</p><p>Please move cars from the spaces marked with cones. If it rains, we will wash on ________ instead.</p><p>Questions? Call the leasing office at ____________.</p></div>
+
+=== Part of the job
+- Breezeway floors, ceilings and walls at ground level and above
+- Sidewalks, mail areas and the walk to the office
+- Pool deck, once furniture has been stacked
+- Dumpster and compactor pads
+- Lower building walls, using low pressure
+
+=== Left out unless we agree on it
+x Private patios and balconies
+x Residents' belongings and grills
+x Roofs, gutters and upper walls that need a lift
+x Peeling paint, which washing will make worse
+
+=== Small things that cause complaints
+Water finds the gap under an old front door. We keep the spray angled away from thresholds and ask maintenance which units have leaked before. Breezeway outlets and light fixtures are covered or avoided.
+Cars parked close to a building pick up spray and grit, so we cone the nearest row. Accessible spaces and the route to them stay open, or we do them last with someone standing by.
+Runoff on a sloped site heads for the lowest storm inlet, which may be three buildings away. We find those inlets on the first walk and protect them before starting. The method is explained on our <a href="/services/commercial-pressure-washing">commercial washing page</a>.
+
+=== Pricing a whole community
+You get a price for each building and each pad, so you can split the work across two budget years or do the worst buildings first. Tell us if ownership needs a second bid and we will write the scope so the two can be compared.
+Units turning over at the same time? The <a href="/commercial/property-managers">property manager page</a> has a list for paint, drywall and doors.
+---
+Q: How long is a breezeway closed?
+A: It is never fully closed, because people live there. We work one side or one flight at a time and let residents pass when they need to.
+Q: Will the green come back?
+A: Yes, sooner on shaded north sides. Trimming shrubs and fixing a dripping downspout slows it down more than extra pressure does.
+Q: Our inspection is soon. What should be washed first?
+A: Start with what is walked on: breezeway floors, then sidewalks and dumpster pads. If you have the last inspection report, send it and we will work from the items marked.

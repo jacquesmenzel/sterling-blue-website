@@ -1,0 +1,49 @@
+path: /commercial/medical-dental-offices
+crumb: Medical and dental offices
+title: Medical and Dental Office Repairs | Raleigh NC
+desc: Evening and weekend repairs for clinics and dental practices: walls, ceilings, floors, doors and restrooms, with dust barriers. (919) 704-7447.
+h1: Repairs for medical and dental offices
+lede: "Not while patients are here, no dust, and it has to be ready Monday." Those three rules shape the whole job, so we settle them before we talk about paint.
+service: Medical and dental office repair and maintenance
+photos: one clinic job, with permission and no patient information in view
+req: When is your last patient out?
+reqtext: Give us your hours, the rooms involved and the name of the person who opens up.
+---
+=== [diagram] Closing off one room
+<svg viewBox="0 0 360 230" role="img" aria-label="Floor plan of a clinic with one treatment room closed off by a dust barrier"><rect class="l" x="10" y="10" width="340" height="210"/><path class="l" d="M10 90h92M126 90h108M258 90h92M124 10v80M236 10v80"/><rect class="s" x="16" y="16" width="102" height="68"/><path class="a" d="M100 88h28v6h-28z"/><path class="g" d="M114 98v46h196"/><rect class="p" x="312" y="122" width="38" height="44"/><rect class="p2" x="16" y="160" width="210" height="54"/><path class="l" d="M36 32h24v14H36z"/><g class="c"><circle cx="86" cy="60" r="12"/><circle cx="114" cy="112" r="12"/><circle cx="48" cy="39" r="12"/><circle cx="220" cy="144" r="12"/><circle cx="331" cy="144" r="12"/></g><g class="n"><text x="86" y="64">1</text><text x="114" y="116">2</text><text x="48" y="43">3</text><text x="220" y="148">4</text><text x="331" y="148">5</text></g></svg>
+<ol class="legend"><li><b>Work room.</b> Emptied, or covered and taped.</li><li><b>Plastic wall with a zipper</b> at the doorway.</li><li><b>Air vents</b> in that room covered while we sand.</li><li><b>One path in and out,</b> with a sticky mat at the end.</li><li><b>Side entrance</b> for tools, away from the waiting room.</li></ol>
+
+=== What we repair in a practice
+- Walls scuffed by chairs and carts, with guards added where it keeps happening
+- Ceiling tile over reception and treatment rooms
+- Worn flooring and loose base
+- Doors that slam, stick or don't give privacy
+- Patient restroom latches, grab bars and dispensers
+- Cabinet hinges, counter edges and sealant around sinks
+
+=== What stays with your supplier
+Chairs, lights on arms, suction, compressors, X-ray and sterilizing equipment are not ours to touch. Neither are the gas, air and vacuum lines that serve them. If a floor or wall repair means a chair has to come up, your equipment company disconnects it and puts it back. Book them first, because their calendar usually sets the date.
+
+=== Surfaces that can take the cleaning
+Exam rooms are wiped down all day, and ordinary flat paint won't survive it. We suggest a scrubbable finish on walls and semi-gloss on doors and frames. Before you choose, check the paint maker's data sheet against the disinfectant your staff uses.
+For floors, sheet vinyl has the fewest seams. Vinyl plank is easier to repair. Both do better with a base that is sealed to the floor. Compare them on our <a href="/services/commercial-flooring">flooring page</a>.
+
+=== A Friday to Monday plan
+1. Friday after closing | Staff clear counters and lock up records and medication. We cover, tape and put up the barrier.
+2. Saturday | Demolition, patching and the dusty steps, with the barrier closed.
+3. Sunday | Paint, floor or tile. Then the plastic comes down and we clean.
+4. Monday, before you open | Walk it with your office manager. Anything missed is written down with a date.
+A short job can fit in one evening. A long one may need two weekends with a usable room in between. We would rather tell you that at the start than on Sunday night.
+
+=== Privacy
+Turn off screens, put away charts and clear the appointment board before we arrive. Our photos show the repair and nothing else. If a file or label is in the shot, we retake it.
+Stained tile is a common first job. Read how to identify yours on the <a href="/services/ceiling-tile-replacement">ceiling tile page</a>. For a door that slams beside an exam room, see <a href="/services/commercial-door-repair">door repair</a>.
+---
+Q: Can you work during lunch or on our admin day?
+A: Yes, for quiet jobs such as a latch, a hinge or a dispenser. Sanding, cutting and painting wait until patients have left.
+Q: Will the rooms smell of paint on Monday?
+A: Low-odor paint and moving air help a great deal. Finish painting by Sunday midday if you can, and let us know about staff or patients who react to it.
+Q: Do you do the final medical cleaning?
+A: No. We remove our dust and debris. Disinfecting the room to your clinical standard is for your staff or cleaning company.
+Q: Who handles a sink or an outlet that has to move?
+A: A licensed plumber or electrician, scheduled ahead of the wall repair.
