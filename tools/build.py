@@ -28,7 +28,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sterlingblueconstruction.com"
 TEL, PHONE = "tel:+19197047447", "(919) 704-7447"
-VERSION = "20261222b"
+VERSION = "20261222c"
 TOWNS = ["Raleigh", "Durham", "Cary", "Garner", "Clayton", "Apex", "Holly Springs",
          "Fuquay-Varina", "Wake Forest", "Knightdale"]
 JOB_PHOTOS = {}  # {"/services/commercial-door-repair": '<figure><img ...><figcaption>...</figcaption></figure>'}

@@ -54,6 +54,7 @@
       field(id + 'address', 'Property address or town', '<input id="' + id + 'address" name="address" autocomplete="street-address" maxlength="300" required>', 'rf-wide') +
       field(id + 'need', 'What needs fixing?', '<textarea id="' + id + 'need" name="need" rows="4" maxlength="2500" required></textarea>', 'rf-wide') +
       field(id + 'soon', 'How soon?', '<select id="' + id + 'soon" name="soon"><option>Within a week or two</option><option>Urgent: unsafe or can\'t lock up</option><option>This month</option><option>Planning ahead</option></select>', 'rf-wide') +
+      '<div hidden aria-hidden="true"><label>Leave this empty<input name="hp" tabindex="-1" autocomplete="off"></label></div>' +
       '<div class="rf-wide"><button type="submit" class="btn btn-primary">Send request</button></div>' +
       '<div class="rf-msg rf-wide" role="alert" tabindex="-1" hidden></div>';
     spot.replaceChildren(form);
@@ -130,8 +131,10 @@
       email: v('email') || null,
       service_requested: spot.dataset.service || 'General request',
       address: v('address'),
-      message: (company ? 'Company: ' + company + '\n' : '') + 'How soon: ' + v('soon') + '\n\n' + v('need'),
-      details: { audience: f.audience.value, company: company || null, how_soon: v('soon'), cta_type: 'request_form' }
+      details: {
+        hp: f.hp.value, cta_type: 'request_form',
+        request: { caller_type: f.audience.value, company: company, address: v('address'), what_needed: v('need'), urgency: v('soon') }
+      }
     };
 
     var btn = form.querySelector('button[type=submit]');
