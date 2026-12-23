@@ -33,19 +33,19 @@ The state also wants notice of a demolition at least 10 working days ahead, even
 2. Shut things off. | <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.850">Federal safety rules</a> call for power, gas, water and other lines to be shut off, capped or controlled first. Licensed electricians and plumbers do their part of that.
 3. Protect the neighbors. | Plastic at the openings, covers on the vents, and mats along the path to the elevator.
 4. Take it out. | Top down: ceiling, walls, then floor.
-5. Haul and sweep. | You get an empty room and photos, with anything we found behind the walls.
+5. Haul and sweep. | You get an empty room and photos, with anything we found behind the walls. Dusting ledges and glass before you hand over keys is <a href="/services/post-construction-cleaning">a separate cleaning</a>.
 
 === What can't go in the dumpster
 North Carolina <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.10.html">keeps some things out of landfills</a>, and old offices are full of them: appliances, computers, televisions and lithium batteries. Fluorescent tubes and old thermostats with mercury can't go to an unlined landfill, which includes unlined sites for building waste. Leave these in one pile and tell us. They need their own trip.
 
 === What changes the price
-Thick tile and glue on a slab. A second layer of ceiling above the first. No dock, one small elevator, or a landlord who only allows noise after six. Tell us these and the first price will be close to the last one.
+Thick tile and glue on a slab, which has to be ground clean if <a href="/services/epoxy-floor-coating">epoxy</a> is next. A second layer of ceiling above the first. No dock, one small elevator, or a landlord who only allows noise after six. Tell us these and the first price will be close to the last one.
 
 === What we don't take on
 x Taking down whole buildings
 x Removing asbestos, lead or mold
 x Beams, columns or bearing walls without an engineer's drawing
-When the space is bare, the next steps are <a href="/services/commercial-drywall-repair">drywall</a>, <a href="/services/ceiling-tile-replacement">ceiling tile</a>, <a href="/services/commercial-flooring">flooring</a> and <a href="/services/commercial-painting">paint</a>. We can carry on from there with <a href="/commercial/suite-make-ready">suite make ready</a>. Turning over a leased suite? Start with the list for <a href="/commercial/property-managers">property managers</a>.
+When the space is bare, the next steps are <a href="/services/commercial-drywall-repair">drywall</a>, <a href="/services/drop-ceiling-installation">a new drop ceiling</a>, <a href="/services/commercial-flooring">flooring</a> and <a href="/services/commercial-painting">paint</a>. We can carry on from there with <a href="/commercial/suite-make-ready">suite make ready</a>. Turning over a leased suite? Start with the list for <a href="/commercial/property-managers">property managers</a>.
 ---
 Q: The building looks new. Do we still need the asbestos inspection?
 A: The state page gives no age limit, and the state says some products sold today still contain asbestos. Ask the state's Health Hazards Control Unit if you think your space is an exception.
@@ -54,4 +54,4 @@ A: Tell us who is next door and when they are open. Noise, dust and the route to
 Q: Do you need to see drawings?
 A: They help. An old floor plan shows where pipes and ducts run. If you have none, the walkthrough takes a little longer.
 Q: Where does the dumpster go?
-A: On your property if there is room, with the landlord's permission. A street space may need the city's approval, so we need to know that early.
+A: On your property if there is room, with the landlord's permission. Keep it off bare ground, or you will need <a href="/services/erosion-control">erosion control</a> as well. A street space may need the city's approval, so we need to know that early.

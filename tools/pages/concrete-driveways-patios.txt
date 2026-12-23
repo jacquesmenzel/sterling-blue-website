@@ -1,0 +1,56 @@
+path: /services/concrete-driveways-patios
+crumb: Driveways and patios
+title: Concrete Contractors in Raleigh, NC | Driveways, Patios
+desc: New and replacement concrete driveways, patios and walks. Joints planned, slope checked, city limits looked up first. Free estimate. Call (919) 704-7447.
+h1: Concrete driveways and patios for Raleigh homes
+lede: All concrete cracks. Good concrete cracks where you told it to. We plan the base, the slope and the joints before the truck is ordered.
+service: Concrete driveways, patios and walks
+photos: one driveway torn out, formed and finished, with joints visible
+req: How big is the slab?
+reqtext: Give us length and width, what is there now and which way water runs when it rains.
+---
+=== [diagram] What is under your tires
+<svg viewBox="0 0 360 190" role="img" aria-label="Cross section of a concrete driveway showing the slab, a cut joint with a crack below it, the packed base, the soil and a flexible strip at the garage"><rect class="p2" x="10" y="20" width="46" height="120"/><path class="p" d="M66 58h284v44H66z"/><path class="a" d="M56 54h10v50H56z"/><path class="l" d="M210 58v14"/><path class="g" d="M210 72l-4 8 6 8-4 14"/><path class="s" d="M56 102h294v26H56z"/><path class="g" d="M66 114h8M100 118h8M140 112h8M180 118h8M230 114h8M270 118h8M320 112h8M10 160h340M30 172h12M90 176h12M160 170h12M230 176h12M300 172h12"/><g class="c"><circle cx="130" cy="80" r="12"/><circle cx="210" cy="38" r="12"/><circle cx="82" cy="38" r="12"/><circle cx="160" cy="115" r="12"/><circle cx="270" cy="158" r="12"/></g><g class="n"><text x="130" y="84">1</text><text x="210" y="42">2</text><text x="82" y="42">3</text><text x="160" y="119">4</text><text x="270" y="162">5</text></g></svg>
+<ol class="legend"><li><b>Slab.</b> Even thickness from edge to edge.</li><li><b>Cut joint.</b> A planned weak line. The crack forms below it, out of sight.</li><li><b>Soft strip.</b> Lets the slab and the garage move apart.</li><li><b>Packed base.</b> No topsoil, no soft spots.</li><li><b>Soil.</b> Sloped so water leaves.</li></ol>
+The ready mixed concrete industry's guide puts joints <a href="https://www.nrmca.org/wp-content/uploads/2021/01/06pr.pdf">about 10 feet apart in a 4 inch slab, never more than 15, and cut at least a quarter of the way through</a>. It also says wire mesh will not prevent cracks. Mesh helps hold them closed.
+
+=== [fact] Raleigh limits how much of your lot can be hard
+Roofs, driveways and patios all shed rain, so the city counts them together. For lots of an acre or less that were created before May 2001, <a href="https://raleighnc.gov/node/75705">the limit depends on the zoning</a>:
+| Zoning | Most of the lot that can be covered | On a 10,000 square foot lot |
+| R-1 | 20 percent | 2,000 square feet |
+| R-2 | 25 percent | 2,500 square feet |
+| R-4 | 38 percent | 3,800 square feet |
+| R-6 | 51 percent | 5,100 square feet |
+| R-10 and other districts | 65 percent | 6,500 square feet |
+Newer and larger lots follow other rules. Some older houses can <a href="https://udo.raleighnc.gov/node/421">add 400 square feet once</a> past the limit. Look up your zoning before you fall in love with a big patio. We bring a tape and add up what you have.
+
+=== Permits for a driveway
+Raleigh wants <a href="https://raleighnc.gov/node/39526">a permit before you add or replace a driveway</a>. The strip near the street is city right of way, and an inspector must see that part before concrete is poured. Driveways and parking <a href="https://raleighnc.gov/node/40121">can cover no more than 40 percent of a front yard</a>. Other towns have their own forms, and some streets belong to the state. We find out which office is yours before we set a date.
+
+=== Patch it or pour it again
+| What you see | What usually makes sense |
+| Hairline cracks, slab still flat | Leave it, or seal it to keep water out |
+| One panel sunk or tipped | Take out that panel, fix the base, pour it again |
+| Surface flaking off across the slab | Replace. A thin skim coat tends to peel |
+| Cracks everywhere, edges at different heights | The base has failed, so replace it all |
+| Lifted beside a tree | Deal with the root first, or it will lift the new one |
+If a tree is already down, <a href="/services/stump-grinding">grind the stump</a> and clear the wood before we pack the base.
+
+=== A patio has one extra job
+It must send water away from the house. A slab poured flat, or tipped the wrong way, feeds rain to the foundation and then to the crawl space. If the yard is already wet, look at <a href="/services/yard-drainage">yard drainage</a> first, while pipe can still go under the slab. Want a roof over it later? Tell us now, since a <a href="/services/screen-porches">screened porch</a> needs footings that a plain patio doesn't have.
+On a steep lot, a <a href="/services/deck-building">low deck</a> can cost less than the fill it takes to make a slab level. We will say so if that is your yard.
+
+=== Weather and waiting
+We don't pour on frozen ground or in front of a storm. After the pour, the slab has to stay damp or be sealed with a curing product. The industry guide says <a href="https://www.nrmca.org/wp-content/uploads/2021/01/11pr.pdf">curing typically takes 3 to 7 days</a>. We tell you in writing when you can walk on it and when you can park.
+
+=== What drives the price
+Tearing out and hauling old concrete. Distance from the truck to the forms. Thickness, if you park something heavy. Soft soil. A broom finish costs less than a stamped one, and grips better when wet.
+---
+Q: Will my new driveway crack?
+A: Expect some small ones. The aim is for them to land in the joints. Ask to see the joint layout before the pour, and walk away from anyone who promises none.
+Q: Will new concrete match the old?
+A: Not at first. New concrete is lighter and changes over months. If the look matters, replace from joint to joint so the line is straight.
+Q: Can you pour over my old patio?
+A: Rarely a good idea. The old cracks come through, and the added height can reach the siding or the door sill.
+Q: Do you build steps or retaining walls?
+A: No. We pour driveways, patios, walks and pads that sit on the ground.

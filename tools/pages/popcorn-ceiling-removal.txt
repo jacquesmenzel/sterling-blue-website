@@ -1,0 +1,60 @@
+path: /services/popcorn-ceiling-removal
+crumb: Popcorn ceiling removal
+title: Popcorn Ceiling Removal in Raleigh, NC | Test First
+desc: Smooth ceilings without the guesswork: asbestos test first, then scrape, skim and paint, or cover it. Free estimate in Raleigh. (919) 704-7447.
+h1: Popcorn ceiling removal in Raleigh, after the test
+lede: It sheds on the bed, holds cobwebs and makes a nice room look tired. It can go. But nobody should touch it with a scraper until you know what is in it.
+service: Popcorn ceiling removal
+photos: one ceiling before, scraped, skimmed and painted
+req: How many rooms?
+reqtext: Tell us the year the house was built, whether the ceiling has been painted, and if you have a test result.
+---
+=== [paper] Find your row
+<dl class="paper">
+<div><dt>House from before 1980 or so</dt><dd>Test it. No exceptions.</dd></div>
+<div><dt>1980s house</dt><dd>Test it. Dates on paper don't prove what went on the ceiling.</dd></div>
+<div><dt>Newer, or you don't know</dt><dd>Test it, unless you have records of the material.</dd></div>
+<div><dt>You have a lab report</dt><dd>Send it with the rooms marked. We can start from there.</dd></div>
+</dl>
+
+=== [fact] Why we ask for a lab report
+Federal rules banned spraying asbestos on ceilings and walls <a href="https://www.epa.gov/asbestos/epa-actions-protect-public-exposure-asbestos">in two steps, in 1973 and 1978</a>. North Carolina still lists <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos-hazard-management/renovating-your-home-what-know-about-asbestos">textured ceilings among the materials that can contain it</a>, along with the drywall joint compound underneath. You can't tell by looking.
+The state doesn't make a homeowner test before working on their own house. We ask anyway. Scraping sends it into the air, and the state says no level is safe.
+
+=== How to get it tested
+1. Leave it alone. | Don't scrape a bit off to see. Don't vacuum up what has fallen.
+2. Call an inspector. | The state keeps a list of accredited asbestos inspectors on the page above. The EPA advises <a href="https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos">against taking the sample yourself</a>.
+3. Ask for every ceiling. | Rooms added later may have a different mix. Have the joint compound tested too.
+4. Send us the result. | A clean report means we can give you a price. If it is positive, read the next part.
+
+=== If there is asbestos
+We don't remove it. In this state that takes accredited asbestos professionals, and taking down more than <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos/frequently-asked-questions">160 square feet in a private home needs a state permit</a> as well. A bedroom 12 by 14 is already 168.
+Often you can also leave it where it is. If the ceiling is sound and nobody is going to drill or sand it, not disturbing it can be the safe choice. The inspector can tell you. Once it has been taken out and the room is cleared, we can do the smooth ceiling.
+
+=== If it is clean: three ways to a smooth ceiling
+| Way | Good when | The catch |
+| Wet it and scrape | It was never painted | Wet mess, and the drywall below may look rough |
+| Skim over it | The texture is light and tight | Heavy popcorn shows through |
+| Cover it with thin drywall | It has been painted, or the ceiling is cracked | Costs more, and lights and trim need adjusting |
+How do you know if it was painted? Mist a spot the size of your hand, but only after the report is in. Bare popcorn drinks the water and goes soft. Painted popcorn lets it run off. If the house is older than 1978, that paint may have lead in it, and the rules on our <a href="/services/house-painting">house painting</a> page apply too.
+
+=== Scraping is the short part
+Popcorn was often sprayed on to hide a rough ceiling. Once it is gone you see the seams, the nail heads and every wave, and light from a window makes them worse. So the work is really <a href="/services/drywall-repair">drywall repair</a> over your whole ceiling: tape, coat, sand, look at it with a lamp held sideways, and do it again. Then primer and flat paint.
+
+=== Get the room ready
+- Empty it if you can. Furniture in the middle slows every step
+- Plan for no use of the room while the coats dry
+- Change the light at the same time, with a licensed electrician
+- Leave <a href="/services/flooring-installation">new floors</a> and wall paint until after the ceiling
+
+=== When to look up first
+Brown rings mean water. Find out why with <a href="/services/roof-repair">roof repair</a> before paying for a new ceiling. Doing the top floor? It is a good moment to check the <a href="/services/attic-insulation">attic insulation</a> above it. If the room is getting new cabinets too, put this ahead of <a href="/services/kitchen-remodeling">kitchen remodeling</a>, not after it. Office ceilings with tiles in a metal grid are a different job. That one is <a href="/services/ceiling-tile-replacement">ceiling tile</a>.
+---
+Q: The seller says it was tested. Is that enough?
+A: Ask for the paper. It should name the lab, the date and each room sampled. If one room is missing, that room isn't tested.
+Q: Can we live in the house while you work?
+A: With a clean report, yes. We seal off the room and take it one at a time.
+Q: What drives the price?
+A: Paint on the popcorn, ceiling height, how rough it is below, and how much furniture stays. The number of rooms helps you, since setting up once for four rooms beats setting up four times.
+Q: Can you make the new ceiling match my smooth hallway?
+A: Yes, that is the goal. Tell us if you have big windows or lights set close to the ceiling, because those rooms need extra coats.

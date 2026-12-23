@@ -1,0 +1,54 @@
+path: /services/flooring-installation
+crumb: Flooring installation
+title: Home Flooring Installation in Raleigh, NC | Wood, Tile
+desc: Hardwood, vinyl plank, laminate and tile for homes. We check the subfloor and the crawl space before the first board. Free estimate. Call (919) 704-7447.
+h1: Flooring installation for Raleigh and Durham homes
+lede: Most floors that fail were fine floors. The trouble was under them: a dip, a squeak or a damp crawl space. We look there first, then talk about color.
+service: Home flooring installation
+photos: one room at subfloor stage and the same room finished
+req: Which rooms, and what is down now?
+reqtext: Give us room sizes, a photo of the floor at a doorway, and whether the house sits on a slab or a crawl space.
+---
+=== [diagram] A floor over a crawl space
+<svg viewBox="0 0 360 230" role="img" aria-label="Section of a house floor from the finished floor down through the subfloor and joists to the plastic on the crawl space soil"><rect class="a" x="10" y="26" width="340" height="12"/><rect class="s" x="10" y="38" width="340" height="16"/><path class="p" d="M30 54h18v56H30zM124 54h18v56h-18zM218 54h18v56h-18zM312 54h18v56h-18z"/><path class="g" d="M85 120v56M80 128l5-8 5 8M80 168l5 8 5-8"/><path class="l" d="M10 184q40-6 80 0t80 0 80 0 100 0"/><path class="g" d="M20 200h12M70 206h12M120 198h12M180 206h12M240 200h12M300 206h12"/><g class="c"><circle cx="180" cy="16" r="12"/><circle cx="270" cy="58" r="12"/><circle cx="133" cy="90" r="12"/><circle cx="112" cy="148" r="12"/><circle cx="270" cy="182" r="12"/></g><g class="n"><text x="180" y="20">1</text><text x="270" y="62">2</text><text x="133" y="94">3</text><text x="112" y="152">4</text><text x="270" y="186">5</text></g></svg>
+<ol class="legend"><li><b>New floor.</b> The only part in the brochure.</li><li><b>Subfloor.</b> Has to be flat, dry and screwed down tight.</li><li><b>Joists.</b> If they bounce, tile will crack.</li><li><b>Air space.</b> The vinyl maker below wants at least 18 inches.</li><li><b>Plastic on the soil.</b> At least 6 mil, over all of it.</li></ol>
+
+=== [fact] The warranty starts in the crawl space
+Few people read this part of the box. One rigid vinyl plank sold at Home Depot calls for <a href="https://images.thdstatic.com/catalog/pdfImages/1b/1b15081c-93fc-4d7b-b950-89b13227f237.pdf">18 inches of clearance, 6 mil black plastic over all the soil and vents open all year</a>.
+Now suppose your crawl space is sealed, with the vents closed on purpose. That instruction doesn't fit your house. Other makers allow it. One hardwood company accepts a sealed crawl space <a href="https://hallmarkfloors.com/pdfs/Installation-Instructions-Solid-Hardwood.pdf">if it has a system to remove humidity</a>. So we read the sheet for the exact product before you buy it. If the soil is bare or wet, <a href="/services/crawl-space-encapsulation">fix the crawl space</a> before the floor.
+
+=== Which floor for which room
+| Room | Works well | Be careful with |
+| Kitchen | Tile, vinyl plank | Solid wood near the sink and dishwasher |
+| Full bathroom | Tile, sheet vinyl | Laminate and solid wood |
+| Living room and hall | Hardwood, vinyl plank | Soft wood if you have a big dog |
+| Bedrooms | Hardwood, carpet, laminate | Tile over a floor that bounces |
+| Room on a slab | Tile, vinyl plank | Solid wood nailed down |
+| Sunny room with big glass | Tile | Dark vinyl, unless the maker allows the heat |
+
+=== The three quarter test
+Both makers above want the floor under your floor flat to within three sixteenths of an inch over 10 feet. You can check. Lay the longest straight board you own on the floor and look for daylight. The hardwood maker says a quarter is about a sixteenth of an inch thick. If you can slide a stack of more than three under the board, that spot needs filling or sanding before the new floor goes down.
+Skip this and click together planks flex, the joints wear and the floor starts to talk.
+
+=== Old floors: look, don't scrape
+The state lists <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos-hazard-management/renovating-your-home-what-know-about-asbestos">vinyl tile, sheet vinyl and certain glues</a> among the places asbestos is found in homes. You can't tell by looking. A lab can, and the state says testing belongs before the work. Sometimes the answer is to leave the old layer alone and go over it, if the new floor's maker allows that.
+
+=== How we do it
+1. Measure and test. | Room sizes, flatness, and a moisture meter on the subfloor.
+2. Let it settle in. | Wood needs time to match the air in your house. The maker says how long.
+3. Clear and repair. | Old floor out, squeaks screwed down, low spots filled. If a spot is soft, we show you before going on.
+4. Install. | With a gap at the walls, because floors grow and shrink.
+5. Trim and doors. | Base, thresholds and any door that now drags.
+Several rooms at once are easier to plan as <a href="/services/home-renovation">one renovation</a>. Planning other work? <a href="/services/drywall-repair">Drywall</a> and <a href="/services/house-painting">painting</a> come before the floor, except for the last coat on the baseboards. A <a href="/services/kitchen-remodeling">kitchen</a> or <a href="/services/bathroom-remodeling">bathroom remodel</a> should settle its layout first. If the floor is cold rather than worn, <a href="/services/crawl-space-insulation">insulation below it</a> may do more for you than anything on top.
+
+=== What drives the price
+Square feet, of course. Then the things people forget: tearing out and hauling the old floor, leveling, furniture, closets and transitions at each doorway. Straight planks cost less to lay than a herringbone pattern. For an office or a shop, use our <a href="/services/commercial-flooring">commercial flooring page</a>.
+---
+Q: Can new flooring go over the old one?
+A: Sometimes. The old floor must be flat, tight and dry, and the maker of the new one has to allow it. Check the doors and the dishwasher, too. Added height can trap an appliance under the counter.
+Q: Is waterproof vinyl really waterproof?
+A: The plank is. The room isn't. Water that gets past the edges can still soak the subfloor, so a leak has to be dried out no matter what the box says.
+Q: Who moves the furniture?
+A: We can, if it is in the price. Please empty bookcases and china cabinets, and take down anything that would break if the wall shakes.
+Q: How much extra should I buy?
+A: Around a tenth more than the room measures is a common start, and more for diagonal patterns. Keep one unopened box. It is the only sure match in five years.

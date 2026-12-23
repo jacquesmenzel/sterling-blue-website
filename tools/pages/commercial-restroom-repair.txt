@@ -31,7 +31,7 @@ The accessible stall also needs a door that closes by itself. We can check the p
 
 === Keep one restroom open
 With two rooms, we finish one before touching the other. With only one, we work before you open or after you close, or set times when it is out of service. Put a sign up the day before.
-Tile and grout need hours to cure, so floor work is best on your closed day.
+Tile and grout need hours to cure, so floor work is best on your closed day. For a bathroom in a house, see <a href="/services/bathroom-remodeling">bathroom remodeling</a>.
 
 === Pipes, valves and drains
 A running toilet, a leaking faucet or a sink that has to move is a job for a licensed plumber. Report it along with the rest, since pipes come before walls and we plan the order around that.

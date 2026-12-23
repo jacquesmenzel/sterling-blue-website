@@ -1,0 +1,61 @@
+path: /services/fence-installation
+crumb: Fence installation
+title: Fence Company in Raleigh, NC | New Fences and Replacement
+desc: Wood, vinyl, aluminum and chain link fences for homes in Raleigh and Durham. Know the height rules before you pick a panel. Free estimate. (919) 704-7447.
+h1: New fences for homes in Raleigh and Durham
+lede: Is it for the dog, the pool or the neighbor's new deck? The reason picks the fence. Then the city, the property line and the slope of your yard get a say.
+service: Fence installation and replacement
+photos: one new fence on a slope and one full replacement
+req: What is the fence for?
+reqtext: Send the address, a rough length, the number of gates and whether an old fence has to come out.
+---
+=== How high can it be?
+| Where it stands | Raleigh | Durham |
+| Back yard | Up to 8 feet | Up to 8 feet |
+| Front yard | Up to 6 and a half feet, but anything above 4 feet must be at least half open | Up to 4 feet in most of the city and suburbs |
+| Beside the street on a corner lot | Same as the front | Up to 6 feet from the front of the house back |
+| Which side faces out | No rule in this section | The finished side |
+These come from <a href="https://udo.raleighnc.gov/node/319">Raleigh's fence section</a> and <a href="https://udo.durhamnc.gov/udo/9_09_Fences%20and%20Walls.htm">Durham's fence section</a>, read in December 2026. Rural parts of Durham County, historic districts and busy roads have other rules. Your neighborhood association may be stricter still.
+
+=== [fact] In Raleigh, the fence needs a permit
+The city says <a href="https://raleighnc.gov/node/39616">a zoning permit is required when a fence is installed on any property</a>. Replacing less than half? You still need one if the height, the material or the location changes. In most neighborhoods Raleigh also bars chain link along the front and the side street.
+
+=== Pick by the job it has to do
+| The job | Good fit | Think twice about |
+| Privacy | Wood or vinyl boards, 6 feet | Boards with gaps, which open up as wood dries |
+| A dog that digs | Chain link or boards close to the ground | A fence that steps down a slope and leaves triangles |
+| A dog that jumps | Height, and no flat rail on the dog's side | Low picket |
+| A pool | Aluminum, with gates that close by themselves | Anything a child can climb |
+| A view | Aluminum or black chain link | Solid panels |
+Wood costs less at first and needs stain. Vinyl never needs paint, but a broken panel has to be matched. Pools have their own safety rules, so tell us there is one before we price it.
+
+=== The part you can't see
+Fences lean because of what is in the ground. The concrete maker Quikrete calls for a hole <a href="https://www.quikrete.com/PDFs/Projects/SettingPosts.pdf">three times as wide as the post, and a third of the post's length deep, plus 6 inches of gravel</a>.
+For a 6 foot fence, that means a 9 foot post: 3 feet below ground, 6 above, in a hole three and a half feet deep. Ask every fence company what length of post is in the price.
+
+=== Before the first hole
+1. Find the line. | Look for the survey from when you bought the house, and for metal pins at the corners. No pins? A licensed surveyor can mark them. An old fence is not proof of where the line is.
+2. Check for easements. | Raleigh won't allow a fence in a city utility easement or a required drainage easement without written approval.
+3. Call 811. | Notice is due <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html">at least three full working days before digging</a>.
+4. Talk to the neighbor. | It is easier now than after the posts are set.
+5. Walk the low spots. | A solid fence across a wet corner can act like a dam. Sort out the <a href="/services/yard-drainage">yard drainage</a> first.
+
+=== Taking the old one out
+We replace whole fences. The old panels, posts and lumps of concrete come out, and removal gets its own line in the price. New posts usually go beside the old holes, where the soil is still firm. If a tree has grown through the line, plan on <a href="/services/stump-grinding">stump grinding</a> before the posts.
+
+=== What moves the price
+Length and height come first. Then gates, which take more labor than plain fence, and slope, rock, roots and how far we carry material. If you are also planning a <a href="/services/deck-building">deck</a> or a <a href="/services/concrete-driveways-patios">patio</a>, build that first and leave the fence until the trucks are gone. A damaged <a href="/services/siding-replacement">run of siding</a> behind the fence is easier to reach now, too.
+
+=== Not on this page
+x Patching a few boards on an old wood fence
+x Deck railings and balconies
+x Retaining walls
+---
+Q: Do you handle the permit?
+A: We put the application, the drawing and the fee in the written price, so you can see who does what. We need a copy of your survey or plot plan.
+Q: Can the fence follow a hill?
+A: Yes, in two ways. Panels can step down like a staircase, or the rails can run along the slope. Stepping looks crisp but leaves gaps at the bottom, which matters if you own a small dog.
+Q: Can the fence go right on the property line?
+A: Ask before you do. A fence on the line can turn into a shared argument about who paints and who pays. Setting it slightly inside keeps it yours.
+Q: How long before I can stain a wood fence?
+A: Treated lumber has to dry first, and the time depends on the wood and the weather. Sprinkle water on a board. If it soaks in, the wood is ready. If it beads, wait.

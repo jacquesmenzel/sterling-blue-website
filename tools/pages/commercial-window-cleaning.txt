@@ -1,0 +1,58 @@
+path: /services/commercial-window-cleaning
+crumb: Window cleaning
+title: Window Cleaning for Shops and Offices | Raleigh, NC
+desc: Inside and outside glass, frames and sills on low office, shop and restaurant buildings, once or on a schedule. Free walkthrough. (919) 704-7447.
+h1: Commercial window cleaning for low buildings
+lede: Stand on the sidewalk about four in the afternoon and look at your front window. That is how customers see it. We clean the glass, the frame and the ledge where the dirt starts.
+service: Commercial window cleaning
+photos: one storefront and one office front, same angle before and after
+req: How many windows, and how high?
+reqtext: Count the panes, say which floors they are on and whether you want both sides done.
+---
+=== What a full cleaning includes
+Ask three companies for a price and you may get three different jobs. Here is what we put in writing.
+- Glass, outside, inside or both
+- Frames and the ledge at the bottom, wiped dry
+- Entry doors, including the hand marks around the push bar
+- Cobwebs in the corners
+- Drips on the floor and sill
+And here is what we list as extra, because it takes far longer:
+x Hard water spots and rust runs
+x Screens and tracks
+x Paint, tape glue and old lettering
+x Glass behind heavy furniture or stock
+
+=== How often makes sense?
+There is no rule. It depends on who sees the glass and what is near it.
+| Your building | A reasonable place to start | What changes it |
+| Restaurant with street seating | Every week or two outside | Hands, sprinklers, fryer vents |
+| Shop on a busy road | Every month outside, less often inside | Traffic and bus stops |
+| Office where clients visit | A few times a year | Pollen, so wait until the pines are done |
+| Warehouse office | Once or twice a year | Dust from the yard |
+Start with one visit. A month later, look at the glass and decide. We would rather come less often than wash clean windows.
+
+=== [fact] Pollen first, then the scraper
+In central North Carolina the yellow pine pollen arrives in spring. If you book one cleaning a year, book it after that.
+Take care with scrapers. A window maker warns that <a href="https://www.cardinalcorp.com/wp-content/uploads/2023/01/FG02_01-2016.pdf">sharp metal blades will scratch glass</a>, and that tempered glass can carry tiny hard bits on its surface that nobody can see. Shop doors are usually tempered. We use a wet pad and time instead, and if paint or glue still won't move, we show you before trying anything sharper.
+
+=== Low buildings only
+We work from the ground with a pole and from ladders. We don't hang from ropes or work from swing stages.
+If your building is taller, here is something to ask whoever cleans it. Before anyone goes over the side on ropes, federal rules say <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.27">the building owner must confirm in writing</a> that each anchor has been tested, certified and kept up. The anchors are checked every year and certified at least every 10 years. If no one has ever asked you for that letter, find out why.
+On ladders, the rules want <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.23">firm, level ground or a ladder that is secured</a>, and a barrier when it stands in a doorway. So we may ask you to use another entrance for a few minutes.
+
+=== Why your windows spot again so soon
+The glass is often not the problem. Sprinklers that hit the window leave mineral spots that get harder to remove every week, so have the heads turned. A leaking gutter leaves a dirty line down the same pane, and <a href="/services/gutter-cleaning-repair">clearing the gutter</a> fixes more than washing does. Brick and trim above the glass wash down in every rain, so <a href="/services/commercial-pressure-washing">wash the walls and walks first</a> and the windows last.
+White haze that will not wipe off may be old mineral damage in the surface. Cloudiness between two panes is a broken seal, which cleaning can't reach. Our <a href="/services/storefront-glass-repair">storefront glass page</a> covers that one.
+
+=== Before we arrive
+Move signs, plants and displays back about an arm's length. Tell us about alarm sensors on the glass, film on the inside and any pane that is already cracked. Give us a time when the front walk is quiet, or let us start before you open.
+Just had work done? New glass covered in dust, stickers and paint spray belongs under <a href="/services/post-construction-cleaning">cleaning after construction</a>. It takes more water and more care than a normal wash. For stores with several locations, the <a href="/commercial/retail-stores">retail page</a> explains how separate work orders are handled.
+---
+Q: Do you need water from us?
+A: An outdoor spigot helps. If it is locked or on a tenant's meter, tell us before the visit.
+Q: What if it rains the next day?
+A: Clean rain on clean glass does little harm. Dirt on the ledge above is what makes the streaks, which is why the ledge gets wiped too.
+Q: Can you clean windows with film on them?
+A: Yes, on the film side with soft cloths and no ammonia. Tell us where it is, since clear film is hard to see.
+Q: Do we have to sign up for regular visits?
+A: No. Order one. If you like the result and want a schedule, we can set one up after that.

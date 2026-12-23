@@ -1,0 +1,64 @@
+path: /services/home-renovation
+crumb: Home renovation
+title: Remodeling Contractors in Raleigh, NC | Home Renovation
+desc: Bedrooms, living rooms, bonus rooms or a whole floor, planned as one job in the right order. Free walkthrough and written price. (919) 704-7447.
+h1: Remodeling contractors in Raleigh for one room or the whole floor
+lede: The paint is one company, the floor is another, and each says the other should go first. Bring us all of it. We walk the house, put the work in order and give you one written price.
+service: Home renovation and remodeling
+photos: one room and one bonus room, before, open and finished
+req: Which rooms are on your mind?
+reqtext: List them with one line each. Tell us the year of the house and any date you have to be finished by.
+---
+=== [paper] A plan on one page
+<dl class="paper">
+<div><dt>Must</dt><dd>What is broken, leaking or unsafe</dd></div>
+<div><dt>Want</dt><dd>What would change how you live there</dd></div>
+<div><dt>Later</dt><dd>What can wait, but needs a pipe or a wire put in now</dd></div>
+<div><dt>Leave</dt><dd>What you like and nobody is to touch</dd></div>
+</dl>
+<p class="note">Fill this in before anyone visits. Give every company the same page and you can compare the prices.</p>
+
+=== The order matters more than the paint color
+Do these backwards and you pay for some of them twice.
+| Stage | What happens | Why it goes here |
+| 1. Dry | <a href="/services/roof-repair">Roof leaks</a>, a damp <a href="/services/crawl-space-encapsulation">crawl space</a> | Water ruins whatever is built on top |
+| 2. Open | Old finishes out, walls changed | It is the dustiest part |
+| 3. Hidden | Pipes, wires, blocking for shelves and TVs | Cheap now, expensive once it is closed |
+| 4. Closed | Insulation, drywall, primer | Inspectors look before this |
+| 5. Finished | Paint, floors, trim, doors | Clean work, clean rooms |
+Licensed plumbers and electricians do the third stage. Heating and air conditioning work is not something we take on.
+
+=== Bedrooms and living rooms
+These are often the best value in the house, because there are no pipes to move.
+Start at the top. If the ceiling is bumpy, find out about <a href="/services/popcorn-ceiling-removal">removing the texture</a>. Next comes <a href="/services/drywall-repair">drywall repair</a> for cracks, old anchor holes and the place where a wall used to be. Then <a href="/services/house-painting">painting</a>, Last, <a href="/services/flooring-installation">new flooring</a>.
+
+=== [fact] Is your bonus room allowed to be a bedroom?
+Take a tape measure upstairs. These come from the <a href="https://www.oah.nc.gov/residential-code-final-revised-rules-combined/open">state residential code</a> and <a href="https://apexnc.org/DocumentCenter/View/31746/Egress-Windows-Min-Size-Residential">Apex's guide to escape windows</a>.
+| Measure | At least |
+| Floor area | 70 square feet, not counting where the ceiling is below 5 feet |
+| Ceiling | 7 feet over half of that required area |
+| Window opening | 4 square feet you could climb through, 22 inches high and 20 wide |
+| Window sill | No more than 44 inches off the floor |
+Adding a bedroom also brings in smoke alarms for the whole house, and <a href="https://www.ncosfm.gov/plumbing/0317-carbon-monoxide-alarms-one-and-two-family-dwellings-and-townhouses/open">a carbon monoxide alarm</a> if you burn fuel, have a fireplace or have an attached garage. If the window falls short, it can still be an office or a playroom. Your inspections office has the last word.
+
+=== Finishing a bonus room
+Over a garage, comfort is the hard part. It has weather on most sides and a cold space below. We look at the insulation in the floor, the low side walls and the slopes before we talk about carpet. Ask a heating company early whether your system can serve one more room.
+
+=== Kitchens and bathrooms
+These two rooms have the most trades and the most decisions, so each has its own page. Start <a href="/services/kitchen-remodeling">kitchen remodeling</a> with a tape measure and <a href="/services/bathroom-remodeling">bathroom remodeling</a> with the waterproofing. If you are doing one of them along with other rooms, tell us. The house is only torn up once.
+
+=== Permits and who should hold them
+State law asks for a permit when a home project <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">costs more than $40,000, changes something that carries weight, or adds or redesigns plumbing or wiring</a>. Paint, floors and trim alone usually don't need one. At $40,000 and up, the law also calls for a <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html">licensed general contractor</a>. The Attorney General says to be suspicious of a builder who asks <a href="https://ncdoj.gov/protecting-consumers/home-repair-and-products/home-improvement/">you to take out the permits yourself</a>.
+Is the house older than 1978? Paid work that disturbs old paint has to be done by a firm <a href="https://www.epa.gov/lead/lead-renovation-repair-and-painting-program">certified under federal lead rules</a>.
+
+=== Reading a remodeling price
+Look for the word "allowance." It means nobody has chosen the item yet and a guess is holding its place. A low bid is often a low guess. Choose the floor, the lights and the doors first, and most allowances turn into real numbers. Then ask what happens if something is found behind a wall. We stop, send a photo and a price, and you decide.
+---
+Q: Can we live in the house while you work?
+A: Usually, if we work in halves. You keep one end of the house, we close off the other with plastic, then we trade. With one bathroom, or old floors coming up everywhere, a short stay elsewhere is easier.
+Q: Can we do it in stages?
+A: Yes, and we would plan all of it on paper first. That way this year's wall already has the wire that next year's room needs.
+Q: Do you build additions?
+A: Ask us. An addition needs drawings, footings and town approval before anyone can price it honestly, so it begins with a longer talk than a renovation does.
+Q: What does it cost to have you look?
+A: Nothing. The walkthrough and the estimate are free, and one room is reason enough to call.

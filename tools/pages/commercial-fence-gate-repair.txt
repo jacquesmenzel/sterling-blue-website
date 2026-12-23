@@ -1,0 +1,57 @@
+path: /services/commercial-fence-gate-repair
+crumb: Fences, gates and bollards
+title: Commercial Fence and Gate Repair | Raleigh and Durham
+desc: Chain link, dumpster gates and bollards: bent posts, sagging gates and cut wire repaired at shops, offices and apartments. (919) 704-7447.
+h1: Commercial fence and gate repair
+lede: The dumpster truck caught the gate again. One side drags, the other won't latch, and the city can see it from the street. We straighten, weld or replace what is bent and look at why it keeps happening.
+service: Commercial fence and gate repair
+photos: one dumpster gate and one chain link run, before and after
+req: What got hit, cut or bent?
+reqtext: Tell us chain link, metal or block, how high it is, and if the property is open to the street right now.
+---
+=== The dumpster gate
+This is the hardest working gate on the property and usually the worst looked after. It opens for every pickup, carries a lot of weight and gets bumped by a truck.
+| What it does | Why | What lasts |
+| Sags and drags | Post leaning, or hinges too small for the gate | Reset the post in new concrete, heavier hinges |
+| Won't stay open for the driver | Nothing to hold it back | A pin that drops into a sleeve in the ground |
+| Won't stay shut | Latch bent or missing | A slide bolt big enough for a gloved hand |
+| Panels torn off the frame | Screws in thin metal | Bolts through the frame |
+| Block wall cracked at the hinge | The wall was carrying the gate | A steel post beside the wall takes the load |
+
+=== [fact] In Raleigh, a broken one is a code matter
+The city's rules for service areas that are not built into a building call for <a href="https://udo.raleighnc.gov/sec-725-screening">walls at least 6 feet high on three sides and a solid gate at least 6 feet high on the fourth</a>. The gate and wall must be kept in good working order, and the gate stays closed except during pickup. It must also suit the look of the main building.
+Older properties may have been approved under other rules, so check yours before you change the design. Other towns write their own.
+
+=== Chain link
+Cut or torn wire can be replaced in a section, from post to post, and woven back in. A leaning line is a post problem, not a wire problem. The common causes are concrete that was too shallow, a tree on the fence or a car.
+Look along the top rail from one end. If it is straight and only the wire is bad, the repair is small. If several posts lean the same way, compare the price with a new run.
+Loose wire ends at the bottom can hurt children and dogs. Tell us if there is a <a href="/services/playground-repair">playground</a> beside it, because the height and the gaps matter there.
+
+=== Bollards
+A bollard is a steel post in deep concrete that stops a car before your building does. Good places for one:
+- In front of glass where cars park nose first
+- Beside a dumpster wall or gate post
+- At the corners of a loading bay
+- Next to gas meters, transformers and outdoor cooling units
+Leave room for wheelchairs. Federal standards want a door or gate opening to give <a href="https://www.ada.gov/law-and-regs/design-standards/2010-stds/">at least 32 inches of clear width</a>. A thin post bolted to the surface is a sign with a hat on. It guides careful drivers and stops nobody.
+
+=== Before anyone digs
+State law says whoever digs must <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html">give notice at least three full working days ahead</a>, so buried lines can be marked. That applies to one post hole as well as to fifty. The marks cover public lines. Your own lines to parking lot lights or sprinklers usually aren't on them, so show us where they run.
+Raleigh requires <a href="https://raleighnc.gov/node/39616">a zoning permit when a fence is installed</a> on any property. A commercial fence over 6 feet may need a building permit as well. Ask us which one your job falls under before you set a date.
+
+=== What decides the price
+The number of posts, not the length of the fence. Digging out old concrete is slow.
+Wash the pad while the gates are off, since grease eats at the hinges. That is on our <a href="/services/commercial-pressure-washing">pressure washing page</a>. If the driveway has sunk where the gate drags, <a href="/services/concrete-trip-hazard-repair">lifting or grinding the concrete</a> may cure it without a new gate. Fresh <a href="/services/parking-lot-striping-repair">parking lot lines</a> keep cars off the swing path. Glass already hit by a bumper is on the <a href="/services/storefront-glass-repair">storefront glass page</a>, and a fence for a house is under <a href="/services/fence-installation">fence installation</a>.
+
+=== Not ours
+x Electric gate openers, card readers and keypads
+x Railings, balconies and stairs
+x Repairs to wood fences
+x Crash rated barriers, which need an engineer's design
+---
+Q: Can you weld it back on site?
+A: Often. We need power or room for a machine, nothing that can burn nearby and your permission. Some parts are better taken away and brought back.
+Q: The trash company broke it. Who pays?
+A: Send them dated photos and the price, and look at your service contract. We can write down what is bent and which way it was pushed. We can't say who did it.
+Q: Will new wire match the old?
+A: The pattern will. New galvanized wire is brighter for a year or so. Black or green coated wire fades, so a short new piece may show.

@@ -1,0 +1,50 @@
+path: /services/siding-replacement
+crumb: Siding replacement
+title: Siding Contractors in Raleigh, NC | Vinyl, Fiber Cement
+desc: New siding in Raleigh and Durham, with the wrap, flashing and gaps that keep walls dry spelled out in writing. Free estimate. Call (919) 704-7447.
+h1: Siding contractors for Raleigh and Durham homes
+lede: Panels that rattle, seams that swell, a wall that never looks clean. New siding changes how a house looks. The part you won't see is what keeps it dry.
+service: Siding replacement
+photos: one wall stripped, wrapped, flashed and finished
+req: What is on the house now?
+reqtext: Tell us the material if you know it, the year of the house and which wall looks worst.
+---
+=== [diagram] Check these gaps on any house
+<svg viewBox="0 0 360 240" role="img" aria-label="Drawing of a house wall marking the gaps between siding and the roof, a window, a deck and the ground"><path class="p" d="M70 60h200v130H70z"/><path class="l" d="M70 60h200v130H70zM70 78h200M70 96h200M70 114h200M70 132h200M70 150h200M70 168h200"/><path class="s" d="M10 104L70 60v14L10 118z"/><rect class="p2" x="140" y="92" width="56" height="62"/><path class="a" d="M134 86h68v6h-68z"/><path class="l" d="M168 92v62M140 123h56"/><path class="s" d="M274 158h76v10h-76z"/><path class="l" d="M282 168v44M340 168v44"/><path class="g" d="M10 214h340"/><path class="a" d="M66 190h208v4H66z"/><g class="c"><circle cx="46" cy="60" r="12"/><circle cx="216" cy="84" r="12"/><circle cx="296" cy="142" r="12"/><circle cx="110" cy="204" r="12"/></g><g class="n"><text x="46" y="64">1</text><text x="216" y="88">2</text><text x="296" y="146">3</text><text x="110" y="208">4</text></g></svg>
+<ol class="legend"><li><b>Above a roof:</b> at least 1 inch.</li><li><b>Over a window:</b> at least 1/4 inch above the metal, and no caulk in it.</li><li><b>Beside a deck, path or slab:</b> at least 1 inch.</li><li><b>Above the soil:</b> 6 inches.</li></ol>
+Those sizes are for James Hardie fiber cement planks, from <a href="https://www.floridabuilding.org/upload/PR_Instl_Docs/FL13192_R7_II_Hardie%20Plank%20Installation%20Inst_HZ10_Stamped.pdf">the maker's instructions for our climate</a>. Other brands have their own. Boards that touch soil, shingles or concrete soak up water from the cut end.
+
+=== Vinyl or fiber cement?
+| | Vinyl | Fiber cement |
+| Color | Goes all the way through. Can't be scratched to white | Painted. Will want paint again some day |
+| Hits | Can crack in the cold | Takes a knock better, chips at the edges |
+| Heat | Can soften near a grill | Doesn't burn easily |
+| Weight | Light and quick to hang | Heavy, slow to cut, makes harmful dust |
+| First price | Lower | Higher |
+We would use fiber cement on a street front and be happy with vinyl on a shady side. You may prefer one all round. Ask for both prices.
+
+=== Why vinyl buckles
+The usual reason is nails driven too tight. A 12 foot 6 inch panel can <a href="https://polymericexteriors.org/installation/tips-and-tricks/">grow and shrink by half an inch or more</a> as the weather changes. So the industry's instructions leave a gap the thickness of a dime under each nail head, and every panel should slide from side to side after it is hung. Try it on your own wall. If a panel won't budge, you have found the reason for the wave.
+
+=== [fact] The best day to insulate your walls
+Energy Star has a list for <a href="https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values">whenever siding comes off</a>. If the wall is empty, blow insulation in through the sheathing. In climate zone 3, which is where <a href="https://www.osti.gov/servlets/purl/1893981">Wake, Durham and Johnston counties sit on the 2021 map</a>, it also says to add R5 insulated sheathing under the new siding. You won't get another cheap chance. We put it in the price as an option, so you can see what it adds.
+
+=== Before anything is torn off
+- **Older gray shingles that look like slate or cement?** The state lists <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos-hazard-management/renovating-your-home-what-know-about-asbestos">cement siding among the materials that can contain asbestos</a>. Have an accredited inspector test it. Don't break a piece off to look.
+- **Built before 1978?** Paid work that disturbs old paint comes under <a href="https://www.epa.gov/lead/lead-renovation-repair-and-painting-program">federal lead rules</a>, and the firm has to be certified. Ask every bidder to show you.
+- **Permit?** State law <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">needs none for replacing siding</a> at $40,000 or less. Above that <a href="https://www.ncosfm.gov/guidance-papers/gs-160d-1110c-application-construction-permit-exceptions/open">you do need one</a>. A whole house can pass that mark, so ask.
+
+=== What we may find
+Behind old siding there is sometimes black sheathing or soft wood, most often under windows and where a roof ends against a wall. We don't repair rotted framing, sheathing or trim. We stop at that spot, send photos, and that wood is made sound before new siding covers it. Ask any company what it does there. "We just go over it" is the wrong answer.
+
+=== Do you need all of it?
+Maybe not. One bad wall can be done alone if the profile is still made. Faded but sound siding can be <a href="/services/house-painting">painted</a>. Green siding may only need <a href="/services/house-pressure-washing">washing</a>. If your <a href="/services/window-replacement">windows</a> are next on the list, do them at the same time. Planning <a href="/services/roof-replacement">a new roof</a> too? Tell us, because the flashing where a roof meets a wall sits behind the siding. <a href="/services/gutter-cleaning-repair">Gutters</a> come down for siding, so have the bad sections changed before they go back up.
+---
+Q: Can new siding go over the old?
+A: Sometimes, over flat and solid walls. We would rather take the old off, because that is the only way to see the wood and get the flashing behind the wrap.
+Q: Can you match a few broken panels?
+A: Bring us one, or a photo of the back. If the color has faded, we can take good panels from behind the house for the front and put the new ones where nobody looks.
+Q: What makes one price higher than another?
+A: Height, corners, the number of windows, and tear off. Then read what the bid says about wrap and flashing. If it says nothing, that may be why it is low.
+Q: Will you talk to my association?
+A: You send in the request, and we give you the color name, the profile and a sample to go with it. Get the approval in writing before we order.

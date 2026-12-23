@@ -21,12 +21,12 @@ reqtext: Add the work order number and approval limit if corporate gave you one.
 Need to add us to the chain's vendor list first? Send the facilities desk to <a href="/commercial/vendor-information">vendor information</a>.
 
 === Landlord's job or yours?
-In a shopping center the landlord often looks after the roof, the parking lot and the outside walls, and the tenant looks after everything from the door inward. Leases vary a lot. Storefront doors and glass are where people argue.
-Check the repair and maintenance section of your lease before ordering. When it is unclear, send the landlord our photos and ask in writing.
+In a shopping center the landlord often looks after the roof, the parking lot and the outside walls, and the tenant looks after everything from the door inward. Leases vary a lot. Storefront doors and <a href="/services/storefront-glass-repair">glass</a> are where people argue.
+Check the repair and maintenance section of your lease before ordering. When it is unclear, send the landlord our photos and ask in writing. That goes for <a href="/services/commercial-roof-repair">a roof leak over your stock</a> too.
 
 === When we do the work
-Early morning suits most stores: the lights are on, a manager is there, and nothing noisy is left by the time the doors open. After close is better for paint and floors, which need drying time.
-Fixtures on wheels can be rolled out of the way by your team the night before. We cover the stock that stays. Tell us about delivery days, floor sets and sale weekends, so we don't land in the middle of one.
+Early morning suits most stores, for repairs and for <a href="/services/commercial-window-cleaning">window cleaning</a>: the lights are on, a manager is there, and nothing noisy is left by the time the doors open. After close is better for paint and floors, which need drying time.
+Fixtures on wheels can be rolled out of the way by your team the night before. We cover the stock that stays. Tell us about delivery days, floor sets and sale weekends, so we don't land in the middle of one, and mention it if <a href="/services/commercial-overhead-door-repair">the receiving door</a> sticks.
 Aisles and exits stay clear while we work. OSHA requires exit routes to be <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.37">free and unobstructed</a>, and that includes our ladders and your boxes.
 
 === Two lists worth keeping

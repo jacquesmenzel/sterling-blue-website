@@ -1,0 +1,56 @@
+path: /services/house-painting
+crumb: House painting
+title: House Painters in Raleigh, NC | Inside and Outside
+desc: Rooms, trim, siding and front doors painted in Raleigh and Durham, with every coat and color in writing. Free walkthrough. Call (919) 704-7447.
+h1: House painters in Raleigh, inside and out
+lede: You have been looking at that wall for two years. Pick the color you keep going back to. We will do the washing, filling, sanding and the edges by the ceiling.
+service: Interior and exterior house painting
+photos: one room and one exterior, before, prepped and finished
+req: What are we painting?
+reqtext: Tell us which rooms or which sides of the house, the year it was built, and whether the walls are dark now.
+---
+=== [paper] Raleigh's outdoor paint calendar
+<dl class="paper">
+<div><dt>Mid April to mid October</dt><dd>Normal nights stay at 50 degrees or warmer. Most exterior paints are happy.</dd></div>
+<div><dt>Late February to mid April</dt><dd>Nights run from 35 to 50. Needs a paint made for the cold, and an early stop each day.</dd></div>
+<div><dt>Late October to early December</dt><dd>The same rules, with less daylight.</dd></div>
+<div><dt>Deep winter</dt><dd>A good time to paint inside.</dd></div>
+</dl>
+<p class="note">From the <a href="https://www.weather.gov/media/rah/climate/RDU_DailyClimateNormals.pdf">National Weather Service normals for the Raleigh and Durham airport</a>, 1991 to 2020. Real weeks vary, so we go by the forecast.</p>
+
+=== The night matters more than the afternoon
+Sherwin Williams tells painters that <a href="https://www.sherwin-williams.com/home-builders/color/resources/faqs/exterior-product-application-faqs">50 degrees is the usual low limit for latex paint</a>. Some of its exterior paints go down to 35. Ideally the temperature stays in range for 48 hours after the paint goes on. The company also says most products need at least 4 hours to dry before dew lands, and at least a day after heavy rain before you start. So a sunny 65 degree day in November can still be the wrong day. If we stop at two in the afternoon, that is why.
+
+=== Inside: what order to do it in
+1. Fix the walls. | Nail pops, cracks and dents first. Bigger holes are <a href="/services/drywall-repair">drywall repair</a>, and they need time to dry.
+2. Ceiling. | It drips on everything below. If you hate the bumps up there, look at <a href="/services/popcorn-ceiling-removal">popcorn ceiling removal</a> now, not later.
+3. Walls. | Two coats is normal. Red, navy and covering a dark color can take more.
+4. Trim and doors. | Last, in a harder paint that can be wiped.
+5. Floors. | New <a href="/services/flooring-installation">flooring</a> goes in after paint, so nobody has to be careful of it.
+
+=== Pick a finish by what happens in the room
+| Room | Finish | Why |
+| Ceilings | Flat | Hides seams and patches |
+| Bedrooms and living room | Matte or eggshell | Soft look, can take a gentle wipe |
+| Hall, kitchen, kids' rooms | Satin | Stands up to hands and sponges |
+| Trim and doors | Semi gloss | Hard and easy to clean, but it shows every dent |
+Paint a big sample and look at it at breakfast and again at night. North rooms turn grays blue.
+
+=== [fact] Was your house built before 1978?
+Paint from those years may have lead in it. Federal rules say <a href="https://www.epa.gov/lead/lead-renovation-repair-and-painting-program">anyone paid to disturb paint in a home that old must be certified</a> and work in a way that controls the dust. The EPA leaves out <a href="https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors">very small jobs</a>, up to 6 square feet a room inside or 20 square feet outside. North Carolina runs its own <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/lead/renovation-repair-and-painting">certification program and a public list you can search</a>. Tell us the year when you call. It has to be settled before anyone sands, so ask every painter for the certificate before you sign.
+
+=== Outside: the wash and the scrape
+Paint sticks to whatever is under it. If that is pollen, mildew or an old loose coat, the new paint leaves with it. We wash, let it dry, scrape what is loose, prime bare spots and seal the joints. If your siding is only dirty, <a href="/services/house-pressure-washing">a house wash</a> may be all you need. If it is cracked or loose in many places, price <a href="/services/siding-replacement">new siding</a> before you pay to paint the old.
+We don't replace rotted trim or framing. Paint won't hold on soft wood, so we mark those spots on the walkthrough and they need fixing before we start.
+
+=== Why two bids can be far apart
+Count the coats, the prep and the trim in each one. Ask whether closets, ceilings and doors are in. Look for the paint by name, not "premium paint." Our price lists each room or each side of the house, so you can cross one off.
+---
+Q: Do I have to move the furniture?
+A: Clear the shelves, the small things and the walls. Big pieces can usually go to the middle of the room under a cover. Tell us about a piano or anything you would hate to see moved.
+Q: Can we sleep in the room that night?
+A: Ask us to do it in the morning and keep the windows open. If anyone in the house is sensitive to paint, plan on another room for a night or two.
+Q: Can you paint brick?
+A: Yes, but think hard. It is very difficult to undo, and after that it is one more thing to repaint. Brick that stays damp should not be painted at all.
+Q: Will you help me choose a color?
+A: We will tell you what will be hard to cover and what will show dirt. The choice is yours, and we buy a sample before we buy gallons.

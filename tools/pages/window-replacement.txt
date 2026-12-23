@@ -1,0 +1,56 @@
+path: /services/window-replacement
+crumb: Window replacement
+title: Window Replacement in Raleigh, NC | How to Choose
+desc: Foggy, drafty or painted shut? See which windows suit Raleigh, what the label should say and what drives the price. Free estimate. (919) 704-7447.
+h1: Window replacement for homes in Raleigh and Durham
+lede: Fog between the panes, a sash that drops on your fingers, a bedroom that bakes at four o'clock. New windows fix those. They don't fix everything, and we will tell you which is which.
+service: Window replacement
+photos: one window out, flashed and finished
+req: Which windows bother you?
+reqtext: Count them, tell us the year of the house, and say what is wrong: fog, draft, heat, rot or won't open.
+---
+=== [paper] The label to look for in Wake and Durham counties
+<dl class="paper">
+<div><dt>U factor</dt><dd><b>0.28 or lower.</b> How fast heat gets through. Lower is better in January.</dd></div>
+<div><dt>SHGC</dt><dd><b>0.23 or lower.</b> How much sun heat comes in. Lower is better in July.</dd></div>
+<div><dt>Zone</dt><dd><b>South Central</b> shaded on the Energy Star map</dd></div>
+<div><dt>Sticker</dt><dd>Leave it on until you have checked every window against the order</dd></div>
+</dl>
+<p class="note">Energy Star's numbers for <a href="https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/north-carolina/wake?product=windows">Wake County</a>. <a href="https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/north-carolina/durham?product=windows">Durham County</a> is the same.</p>
+
+=== First, do you need new windows?
+| What is wrong | Try this first |
+| Fog between the panes | The seal has failed. Sometimes only the glass has to be changed |
+| Draft at the edges | Weatherstrip, or caulk around the inside trim |
+| Won't stay up | A new balance, if the part is still made |
+| Water on the inside on cold mornings | Too much damp air in the house. New glass helps, but find the source |
+| Water in the wall below | Failed flashing. A new window put in the same way will leak too |
+| Soft or rotted frame | Replacement, all the way out |
+The first three can be on a <a href="/services/handyman">handyman</a> list. We would like to earn the small job before you buy the big one.
+
+=== Two ways to put one in
+**Insert.** A new window goes inside the old frame. It is quicker, the trim stays, and you lose a little glass. The old frame has to be solid and square.
+**Full frame.** Everything comes out down to the opening. It costs more and disturbs the trim, but it lets us see the wood, seal the gap and put in new flashing. The energy department's building experts say <a href="https://basc.pnnl.gov/home-improvement-expert/checklists/window-replacement">that hidden gap was often never sealed</a> in the first place. Whichever you choose, the bottom outside edge is left open so water can drain. A bead of caulk there is a mistake.
+
+=== [fact] Bedrooms have a rule of their own
+A bedroom window may be the way out in a fire. Guidance from the State Fire Marshal's office lets a replacement be smaller than today's code asks, but <a href="https://www.ncosfm.gov/residential/0310-window-replacement-emergency-escape-and-rescue-openings-0/open">only on three conditions</a>. It must be the maker's largest standard size that fits the old frame or opening. The opening can't be changed. And it must open the same way as the old one, or give at least as much room to climb out. If a salesman offers a smaller stock size for a bedroom, show them that page.
+
+=== Permits, old paint and the tax credit
+- State law asks for <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">no permit to replace windows</a> when the job costs $40,000 or less and meets the building code. Making an opening bigger is a different matter.
+- In a home built before 1978, <a href="https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors">replacing even one window falls under the federal lead paint rules</a>, whatever its size. The firm doing it has to be certified. Tell us the year first, and ask any company for the certificate before you sign.
+- The federal credit for new windows covered work done <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit">through December 31, 2025</a>. If an ad still promises it for a new job, ask why.
+
+=== What moves the price
+How many, how big, and how high off the ground. Insert or full frame. Odd shapes and picture windows cost more than plain double hung. So does safety glass near a tub or a door. Rot is the surprise: we don't rebuild rotted framing or outside trim, so if we find it we stop, show you, and it is repaired before the new window goes in.
+
+=== Do it in the right order
+Planning new <a href="/services/siding-replacement">siding</a>? Do both together, because the flashing goes behind it. <a href="/services/house-painting">Painting</a> comes after windows, not before. If the front or patio door is drafty too, we can price <a href="/services/door-installation">new doors</a> on the same visit. If your main complaint is a hot upstairs, check the <a href="/services/attic-insulation">attic insulation</a> first. And if you live under an association, get its yes on color and grid pattern before you order, since made to order windows don't go back.
+---
+Q: Can I replace just a few?
+A: Yes. Start with the worst side, often the west. Keep the brand, line and color on file so the next ones match.
+Q: Will new windows cut my power bill?
+A: They can. How much depends on what you have now, so be careful with anyone who promises a percentage. Comfort near the glass is the part you notice first.
+Q: Can this be done in winter?
+A: Yes. One opening is done at a time, so the whole house is never open. Caulk and paint outside may wait for a warmer day.
+Q: What should I send you?
+A: One photo from inside, one from outside, one of the sill up close, and the width and height of the glass.

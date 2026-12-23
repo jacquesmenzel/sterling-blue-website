@@ -1,0 +1,66 @@
+path: /services/roof-replacement
+crumb: Roof replacement
+title: Roof Replacement in Raleigh, NC | Compare Roofing Companies
+desc: Three roofing bids and three different prices? See what each one should list, then ask us for ours. Free walkthrough and estimate. (919) 704-7447.
+h1: Roof replacement in Raleigh, priced line by line
+lede: You asked three roofing companies and got three prices that are thousands apart. They are probably not pricing the same roof. Here is how to line them up, ours along with the rest.
+service: House roof replacement
+photos: one roof at bare wood, at underlayment and finished
+req: Tell us about the roof
+reqtext: Its age if you know it, how many layers, how many floors, and where it has leaked.
+---
+=== [diagram] A new roof, from the wood up
+<svg viewBox="0 0 360 200" role="img" aria-label="Side view of a roof edge with its layers pulled back: wood deck, underlayment, starter strip and shingles"><path class="s" d="M14 150L330 50v16L14 166z"/><path class="l" d="M14 150L330 50v16L14 166zM120 116v17M226 83v17"/><path class="p" d="M14 138L270 57v12L14 150z"/><path class="l" d="M14 138L270 57v12L14 150z"/><path class="a" d="M8 128l62-20v12L8 140z"/><path class="p2" d="M8 118l200-64v11L8 129z"/><path class="l" d="M8 118l200-64v11L8 129zM74 97v11M140 76v11"/><path class="g" d="M20 166v28M34 162v32"/><g class="c"><circle cx="304" cy="86" r="12"/><circle cx="248" cy="46" r="12"/><circle cx="56" cy="156" r="12"/><circle cx="124" cy="62" r="12"/></g><g class="n"><text x="304" y="90">1</text><text x="248" y="50">2</text><text x="56" y="160">3</text><text x="124" y="66">4</text></g></svg>
+<ol class="legend"><li><b>Wood deck.</b> You only get to see it when the old roof is off.</li><li><b>Underlayment.</b> The second line of defense when a shingle blows away.</li><li><b>Starter strip.</b> Holds down the first row, where wind gets hold.</li><li><b>Shingles.</b> The part in the brochure.</li></ol>
+
+=== Put the bids side by side
+Write one column for each company. An empty box is a question to ask.
+| Line in the bid | What you want to read |
+| Old roof | Taken off to the wood, how many layers, hauled away |
+| Bad wood | Who replaces a bad sheet, and the price for each |
+| Underlayment | The product by name, not "felt" |
+| Flashing | New at walls, chimney and valleys, or reused? |
+| Pipe collars | New ones |
+| Vents | Which kind, how many, and what happens to the old ones |
+| Shingles | Maker, line, color and the number of nails in each |
+
+=== Check the size yourself
+Roofers count in squares. One square is 100 square feet of roof. Your roof is bigger than your floor plan, because it slopes.
+| Roof rises, for each 12 inches across | Multiply the area it covers by |
+| 4 inches, gentle | 1.05 |
+| 6 inches, common | 1.12 |
+| 8 inches, steep | 1.20 |
+| 12 inches, very steep | 1.41 |
+So 2,000 square feet covered at a 6 inch rise is about 2,240 square feet, or a little over 22 squares. Include the eaves and the garage, and expect some extra for waste. If one bid says 23 and another says 34, somebody measured the wrong house.
+
+=== [fact] Three things North Carolina says about it
+- **Two layers is the end.** The state code <a href="https://www.oah.nc.gov/residential-code-final-revised-rules-combined/open">won't allow another roof on top</a> when two are already there, or when the old one is soaked or worn out.
+- **Metal drip edge may be missing from the price.** The state requires it only when <a href="https://www.ncosfm.gov/2017-2022-approved-amendments-220315residential-code/open">the shingle maker's instructions do</a>. Ask for it by name.
+- **A permit depends on the cost.** At $40,000 or less, a replacement with <a href="https://www.ncosfm.gov/guidance-papers/gs-160d-1110c-application-construction-permit-exceptions/open">no more than 15 percent new decking</a> is usually exempt. Over that, it needs one, and the job also takes a <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html">licensed general contractor</a>.
+
+=== Worth paying a little more for
+**Taped seams.** With the wood bare, the joints between sheets can be covered with wide tape under the underlayment. The energy department's building guide lists <a href="https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs">this and six nails to a shingle</a> for high wind areas.
+**Air at both ends.** The shingle makers want <a href="https://www.asphaltroofing.org/attic-ventilation-best-practices-steep-slope-asphalt-shingle-roof-systems/">50 to 60 percent of the vent opening low at the eaves</a> and the rest up high. A new ridge vent over blocked eaves does very little. We look at both, and at whether <a href="/services/attic-insulation">attic insulation</a> has been pushed over the lower vents.
+
+=== What the work is like
+1. Cover and clear. | Cars out of the driveway, pictures off the upstairs walls, plants under cover.
+2. Strip. | We only open as much as can be made watertight again before we leave.
+3. Look at the wood. | You get photos of the bare deck. If a sheet is soft, we stop and settle it with you before anything covers it.
+4. Dry in. | Underlayment and flashing first. From here a shower is not a crisis.
+5. Shingle and clean. | Then a slow walk of the yard with a magnet.
+
+=== Before you replace it
+One bad pipe collar is not a bad roof. If the leak is in a single place, read about <a href="/services/roof-repair">roof repair</a> first. If shingles in good shape sit above rotted eaves, a new roof won't help. We don't rebuild fascia, soffits or rafters.
+New <a href="/services/siding-replacement">siding</a> on the list as well? Roof first, since the wall flashing ties the two together. New <a href="/services/gutter-cleaning-repair">gutter sections</a> go on last of all.
+
+=== Paying for it
+The state insurance department calls <a href="https://www.ncdoi.gov/avoiding-predatory-roofing-scams">10 to 20 percent a normal deposit</a> and full payment up front a red flag. It also warns against signing over your insurance benefits. After hail or wind, talk to your insurer before you choose a roofer.
+---
+Q: Can new shingles go over the old ones?
+A: Over a single sound layer, the code may allow it. We would still take the old roof off, because otherwise nobody sees the wood and old flashing stays where it is.
+Q: How long will it take?
+A: Size, slope, layers and weather decide. We put the expected days in writing and don't open a roof when rain is on the way.
+Q: Which color should I pick?
+A: Look at full shingles outside, next to your brick or siding, in sun and in shade. Then get the association's approval in writing if you have one.
+Q: What about a metal roof?
+A: Ask for a price on both. Metal costs more on day one and is less forgiving around chimneys and valleys, so the details matter even more.

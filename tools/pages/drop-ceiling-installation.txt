@@ -1,0 +1,59 @@
+path: /services/drop-ceiling-installation
+crumb: Drop ceiling installation
+title: Drop Ceiling Installation in Raleigh and Durham, NC
+desc: New suspended ceilings for offices, shops, churches and basements: grid, tile and trim laid out level. Free walkthrough. Call (919) 704-7447.
+h1: Drop ceiling installation
+lede: Bare joists, noisy rooms, pipes everyone can see. A new hung ceiling hides all of it and still lets someone reach a valve. Here is how to plan one so it only gets built once.
+service: Drop ceiling installation
+photos: one room at joists, at grid and finished
+req: Tell us about the room
+reqtext: Length, width, height to the lowest pipe, and what you use the room for.
+---
+=== [diagram] What holds it up
+<svg viewBox="0 0 360 220" role="img" aria-label="Side view of a hung ceiling with wires, metal grid, tiles and a duct above"><path class="p" d="M10 14h340v18H10z"/><path class="l" d="M60 32v128M150 32v128M240 32v128M322 32v128"/><rect class="s" x="82" y="52" width="50" height="44"/><path class="g" d="M107 98v58M101 104l6-6 6 6M101 150l6 6 6-6"/><path class="p" d="M22 160h316v12H22z"/><path class="a" d="M56 154h8v22h-8zM146 154h8v22h-8zM236 154h8v22h-8zM318 154h8v22h-8z"/><path class="l" d="M14 32v176M14 176h20M346 32v176M346 176h-20"/><g class="c"><circle cx="174" cy="72" r="12"/><circle cx="195" cy="192" r="12"/><circle cx="264" cy="192" r="12"/><circle cx="36" cy="196" r="12"/><circle cx="128" cy="126" r="12"/></g><g class="n"><text x="174" y="76">1</text><text x="195" y="196">2</text><text x="264" y="196">3</text><text x="36" y="200">4</text><text x="128" y="130">5</text></g></svg>
+<ol class="legend"><li><b>Hanger wire,</b> straight up to the structure. Never tied to a pipe or a duct.</li><li><b>Tile,</b> resting in the metal.</li><li><b>Metal grid,</b> long pieces first, then short ones between.</li><li><b>Wall angle,</b> level all the way around.</li><li><b>Working space,</b> so a tile can be tilted in and out.</li></ol>
+
+=== [fact] Numbers from a federal specification
+The Veterans Affairs department publishes <a href="https://www.cfm.va.gov/TIL/spec/095100.docx">what it asks for on its own ceilings</a>. It is a good yardstick for any bid.
+- A hanger wire at least every 4 feet along the main pieces
+- No wire holding up more than 16 square feet
+- Wires hung straight, not at an angle around something in the way
+- At least 4 inches between the tile and any pipe or duct above it
+- Tile from one production run, so the color matches across the room
+- Paint, drywall and other wet work dry before the tile goes in
+Ask a bidder how far apart the wires will be.
+
+=== How low will it be?
+Measure to the lowest thing overhead, not to the joists. Then take off at least 4 inches, plus the depth of the lights you want. Flat light panels need less room than old style boxes. If the answer is too low, one duct may be the cause, and boxing in that duct can save the height in the rest of the room.
+Next, look at the edges. A room that is 21 feet wide does not divide evenly into 2 foot tiles. A careful layout centers the pattern so both sides end with the same size cut. A careless one leaves a thin strip along the wall you face all day.
+
+=== Choosing tile without a catalog
+| The room | What matters most | Look for |
+| Open office or classroom | Echo | A tile rated for soaking up sound |
+| Private office or exam room | Voices going over the wall | A tile rated for blocking sound, and walls that go up past it |
+| Kitchen or locker room | Steam and scrubbing | Washable, made for damp rooms |
+| Shop | Light | Bright white, square and simple |
+| Basement | Low height and damp | Thin grid and a tile that resists sagging |
+Tiles that measure 2 by 2 feet look neater. Tiles that measure 2 by 4 feet need less metal, so they usually cost less to hang. A room 20 by 30 feet takes about 75 of the larger ones or 150 of the smaller, plus extra for cuts.
+
+=== Lights, vents and sprinklers come first
+Everything that pokes through the ceiling has to be placed before the tile. Moving a light is work for a licensed electrician. If the building has fire sprinklers, a new ceiling usually means moving the heads, and that takes <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-21.html">a licensed fire sprinkler contractor</a>. That work often sets the schedule, so ask about it early.
+A permit may be needed as soon as lights, ducts or sprinklers change. Find out before you agree on a move in date.
+
+=== New ceiling, or fix the old one?
+If your grid is straight and the trouble is stains, you don't need this page. <a href="/services/ceiling-tile-replacement">Replacing the tile</a> is quicker. A new grid makes sense when the metal is rusty or bent, the room is being divided another way, or there was never a ceiling at all.
+Old ceilings come down before new ones go up, and in an older building an accredited inspector checks them for asbestos first. Our page on <a href="/services/interior-demolition">interior demolition</a> explains that step. Then <a href="/services/commercial-drywall-repair">patch the walls</a> above and below the new line and <a href="/services/commercial-painting">paint them</a> before the tile goes in. If the stains came from above, deal with <a href="/services/commercial-roof-repair">the roof leak</a> before you pay for a clean white ceiling.
+
+=== What we leave out
+x Fire rated ceilings without the tested design to follow
+x Stretch fabric, metal and wood panel ceilings
+x Wiring, ducts and sprinkler pipe
+---
+Q: Can we stay open while you do it?
+A: One area at a time, usually. Hanging the grid is noisy, since the wires are fastened into the structure. Desks below have to be moved or covered.
+Q: Can you hang things from the grid?
+A: Paper signs, yes. Projectors, heavy signs and big lights need their own wires to the structure. The grid is made to hold tile.
+Q: Will it make the room quieter?
+A: It cuts echo if you pick the right tile. It does less for footsteps from the floor above, which travel through the building itself.
+Q: How many spare tiles should we keep?
+A: At least one unopened box, stored flat and dry. Color shifts from one run to the next, so buy them with the job.

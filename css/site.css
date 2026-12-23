@@ -252,6 +252,8 @@ table { width: 100%; border-collapse: collapse; text-align: left; font-variant-n
 .dark.b-deep .flow a { text-decoration-color: var(--chalk); }
 .ticks, .nots { border-top: 2px solid var(--ink); }
 .ticks li, .nots li { border-bottom: 1px solid var(--rule); padding-block: 12px; font-weight: 500; }
+.dark .flow .ticks, .dark .flow .ticks li, .dark .flow .steps, .dark .flow .steps > li, .dark .flow .tbl th, .dark .flow .tbl td, .dark .flow .tbl tr, .dark .flow .tbl { border-color: rgb(255 255 255 / .35); }
+.dark .flow .steps > li::before { color: var(--chalk); }
 .nots li { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); column-gap: 8px; }
 .nots li::before { content: ""; width: 14px; height: 4px; background: var(--ink); margin-top: 13px; }
 .tbl th, .tbl td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--rule); vertical-align: top; line-height: 1.4; }
@@ -463,3 +465,4 @@ ol.paper b { display: block; }
   .fixes li { grid-template-columns: 13rem minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { .door .chalk { animation: none; } .door { transition: none; } }
+.lines span.h3 { font-weight: 650; }

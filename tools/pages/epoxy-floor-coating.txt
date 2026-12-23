@@ -1,0 +1,53 @@
+path: /services/epoxy-floor-coating
+crumb: Epoxy floors
+title: Epoxy Floor Coating in Raleigh and Durham, NC
+desc: Epoxy floors for shops, kitchens, storage rooms and garages, with the slab tested and ground first. Free walkthrough and estimate. (919) 704-7447.
+h1: Epoxy floor coating
+lede: Almost any epoxy floor looks great on the first day. Whether it is still stuck down in three years was decided before the can was opened. We start with the concrete.
+service: Epoxy floor coating
+photos: one floor bare, ground and coated
+req: What happens on this floor?
+reqtext: Forklifts, cars, grease, water or feet? Add the size, the age of the slab and what is on it now.
+---
+=== Will it stick? Ask the slab
+Try these before you call anyone.
+**Water test.** Pour a small cup on the bare floor. If it soaks in and darkens the concrete, that is a good sign. If it beads, there is sealer, oil or old coating in the way.
+**Plastic test.** Tape a clear plastic square flat to the floor, sealed on all sides, for a day or more. Drops under it or a dark patch mean damp is coming up. A dry square is a hint, not proof.
+**Scratch test.** Drag a key across. If it leaves powder or a groove, the top layer is weak and has to come off.
+Before coating, the real moisture check uses a meter or probes set into the slab. A technical guide from a national group of state environmental agencies says <a href="https://itrcweb.org/wp-content/uploads/2026/01/TS12.-ITRC_VI_EFCs.pdf">an epoxy coating may fail on damp concrete</a>, and that new concrete generally needs 30 days to cure first.
+
+=== How it goes
+| Step | What we do | Why it can't be skipped |
+| 1. Empty the room | Shelves, stock and machines out | There is no coating around a pallet |
+| 2. Test | Moisture, old sealer, oil | This decides which product, or whether to stop |
+| 3. Grind | Open up the surface with a grinder hooked to a vacuum | Epoxy needs something to grip |
+| 4. Repair | Fill cracks, pits and broken edges | They show through every coat |
+| 5. Coat | Primer, color, then flakes or grit if you want them | Each coat has a set time before the next |
+| 6. Wait | Nobody walks, then nobody drives | Most early damage is done by people in a hurry |
+The same guide says to keep the room aired out until the coating has fully cured, typically 24 to 48 hours. The product's own sheet decides when carts and cars go back, and that can take longer.
+
+=== Pick the floor for the room
+**Workshop or storage.** Plain color, medium grit.
+**Garage.** Flakes hide dirt and small chips.
+**Restaurant kitchen.** This one has rules, so it gets its own section.
+
+=== [fact] Kitchens need a curve at the wall
+The FDA's model <a href="https://www.fda.gov/media/164194/download">Food Code</a> wants kitchen floors smooth, easy to clean and unable to soak up water. Where the floor meets the wall, it calls for a curved base with no gap wider than one thirty second of an inch. Your county health department decides what applies to you. Ask them about grit too, because a floor rough enough to be safe with grease on it must still come clean.
+Hot water is the other thing. Boiling water and steam can crack or lift a standard epoxy. A kitchen that hoses down with very hot water may need a different kind of floor, and we will tell you so.
+
+=== Slippery when wet?
+A smooth epoxy floor can be, yes. Federal accessibility standards say floors people use must be <a href="https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/">slip resistant</a>, but they give no number to hit. Ask to stand on a sample with wet shoes.
+
+=== Smell and safety while we work
+Wet epoxy can <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/HESIS/CDPH%20Document%20Library/epoxy.pdf">irritate eyes, skin and lungs and cause allergies</a>. Once it has hardened it is close to harmless, unless someone sands or cuts it. So the room is closed off, fans blow outside, and nobody with asthma should be working next door that day.
+
+=== When we would steer you elsewhere
+A slab that stays wet will push off any coating. Large cracks that keep moving will come back through. If one side of a crack is higher, that is a job for <a href="/services/concrete-trip-hazard-repair">concrete repair</a> before any color goes down. For an office, <a href="/services/commercial-flooring">carpet tile or vinyl plank</a> is quieter and warmer underfoot. Sheets of old tile or glue on the slab may hold asbestos, so an accredited inspector has to look before anyone grinds.
+Doing the whole room? Have <a href="/services/commercial-painting">the walls painted</a> first and the floor last. If a worn bay door lets rain in, fix <a href="/services/commercial-overhead-door-repair">the overhead door seal</a> too, or water will sit on the new finish.
+---
+Q: Can you coat over the old epoxy?
+A: Only if the old layer is tight everywhere. We scrape and test it. If it lifts with a putty knife, it has to come off.
+Q: Is the kit from the hardware store the same thing?
+A: It is usually thinner, and the acid wash in the box is a lighter prep than grinding. On a clean, dry garage slab with light use, it may be all you need.
+Q: How long do we lose the room?
+A: Count the emptying, the prep, each coat and the wait after the last one. For most rooms that is several days. You get the dates with the price.

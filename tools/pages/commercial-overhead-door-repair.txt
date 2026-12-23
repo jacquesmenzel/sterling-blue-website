@@ -1,0 +1,62 @@
+path: /services/commercial-overhead-door-repair
+crumb: Overhead and dock doors
+title: Commercial Garage Door Repair in Raleigh and Durham
+desc: Roll up doors, dock doors and sectional doors that stick, drop or hang crooked, repaired after a free walkthrough. Call (919) 704-7447.
+h1: Commercial garage door and overhead door repair
+lede: It opened this morning and now it won't come down, or it came down faster than it should. Keep people out from under it, then tell us which one you have.
+service: Commercial overhead door repair
+photos: one bent track and one bottom seal, before and after
+req: Is the door stuck open or stuck shut?
+reqtext: Add the width and height, whether it runs by hand, chain or motor, and what you can't get in or out.
+---
+=== Which door do you have?
+| What it looks like | Name | What wears out first |
+| Wide panels with hinges that follow a curved track | Sectional door | Rollers, hinges and the bottom panel |
+| Narrow metal slats that roll up into a drum | Roll up or coiling door | Slats, side guides and the bottom bar |
+| One thin ribbed sheet that rolls up, often on storage units | Sheet door | The sheet itself, which kinks |
+| A sectional door above a truck bay | Dock door | Lower panels, from forklifts, and the seals |
+Look for a sticker or a metal plate on the inside, near the bottom or by the drum. The maker, the model and the serial number are on it. One clear photo of that plate can decide whether parts are ordered today or after a visit.
+
+=== [fact] Never stand under a door that is acting up
+In one case studied by safety investigators, <a href="https://stacks.cdc.gov/view/cdc/167030">a 1,200 pound garage door fell on a worker</a> who was standing beneath it while closing it. He was killed.
+Most of the weight is held by springs. A federal building specification asks for springs that carry <a href="https://www.cfm.va.gov/TIL/spec/083300.docx">at least 80 percent of the weight of a coiling door</a> at any height. When a spring breaks, that weight lands on whoever is lifting. A wound spring can also hurt the person who tries to loosen it. Leave both alone.
+
+=== What the door is telling you
+| What you notice | Likely cause | Until it is fixed |
+| Suddenly too heavy to lift | Broken spring | Leave it down, use another way out |
+| One side higher than the other | Frayed or slipped cable | Do not run it again |
+| Grinding, then a jerk | Flat roller or bent track | Stop and look before forcing it |
+| Slats rubbing at one side | Guide knocked out of line | Keep forklifts clear of it |
+| Light under a closed door | Worn seal or a floor that has settled | Block the gap for pests and rain |
+| Motor hums, door stays put | Could be the door or the motor | Switch it off at the panel |
+
+=== What we repair
+- Rollers, hinges, brackets and bent track
+- Springs, cables and drums
+- Dented panels and slats, when the maker still sells them
+- Bottom seals, side seals and weatherstrip
+- Locks, slide bolts and pull ropes
+- Guards at the track where forklifts hit it
+
+=== When there is a motor
+A door problem often looks like a motor problem. If the springs are weak, the motor strains, and a new motor will strain too. So the door gets balanced first, by hand, with the motor disconnected.
+Wiring and installing a powered opener is electrical work, and North Carolina <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-43.html">requires an electrical license</a> for that. The safety sensors near the floor matter as much as the motor. If someone has tied them out of the way to keep the door running, tell us before the visit.
+
+=== Fix the panel or replace the door?
+One dented panel on a sound door is a repair. Rust along the whole bottom edge, several bent sections or a maker who has gone out of business usually means a new door is the better buy. You will see both prices if it is close.
+A post in front of the track costs far less than a second door, and our page on <a href="/services/commercial-fence-gate-repair">fences, gates and bollards</a> shows where they go. If the floor at the bay has dropped, the seal will never meet it, so the <a href="/services/concrete-trip-hazard-repair">concrete</a> comes first.
+
+=== Doors we don't cover here
+Regular walk through doors are on the <a href="/services/commercial-door-repair">commercial door repair page</a>. For the glass front of the shop, read about <a href="/services/storefront-glass-repair">storefront glass</a>.
+x Fire rated shutters and their yearly drop tests
+x Dock levelers, lifts and truck restraints
+x High speed fabric doors
+---
+Q: The door is stuck open and we close at six. What now?
+A: Call and tell us that first. Don't pull it down by the cable or the chain. Plan for someone to stay with the building until it can be secured, because we can't name a time until we have talked.
+Q: Can we keep using it if only one spring is broken?
+A: No. The other spring and the cables are now carrying a load they were not set up for.
+Q: Should both springs be changed together?
+A: Usually, if they went in at the same time. The second has done the same number of openings as the one that broke.
+Q: How often should it be looked at?
+A: It depends on how many times a day it moves. Have someone watch one full open and close every month.

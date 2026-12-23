@@ -1,0 +1,63 @@
+path: /services/stump-grinding
+crumb: Stump grinding
+title: Stump Grinding in Raleigh, NC | Sterling Blue
+desc: Old stumps and surface roots ground below the grass, with the chips hauled off and the hole filled if you want. Free estimate. Call (919) 704-7447.
+h1: Stump grinding in Raleigh and Durham
+lede: The tree is gone and you are still mowing around it. Tell us what goes in that spot next, because grass, a new tree and a fence post each need a different hole.
+service: Stump grinding
+photos: one stump before, ground down and filled with grass started
+req: How wide is the stump?
+reqtext: Measure the widest part at ground level, count the stumps and give us the width of your gate.
+---
+=== [paper] Measure it like this
+<dl class="paper">
+<div><dt>Width</dt><dd>Tape across the widest part, down where it meets the soil. Include the flare.</dd></div>
+<div><dt>Height</dt><dd>Ground to the top of the cut</dd></div>
+<div><dt>Roots</dt><dd>How far you can see or feel them in the lawn</dd></div>
+<div><dt>Gate</dt><dd>The narrowest place between the street and the stump</dd></div>
+<div><dt>Close by</dt><dd>Fence, wall, pipe, sprinkler head, shed cable</dd></div>
+<div><dt>Photo</dt><dd>One from above with the tape in it, one from ten steps back</dd></div>
+</dl>
+
+=== What goes there next?
+| Your plan | What the spot needs |
+| Lawn | Chips out, topsoil in, mounded a little because it will settle |
+| Flower bed | Chips out, and room below for roots |
+| Another tree | A different spot, if you can |
+| Fence post | Tell us the line. A post can't stand in loose chips |
+| Patio, drive or shed | Wood and roots out, then packed fill, so the slab doesn't sink |
+| Nothing at all | Grind it and leave the chips level |
+Fencing that side of the yard? Give us the <a href="/services/fence-installation">fence line</a> and we will grind before the holes are dug. The same goes for a <a href="/services/concrete-driveways-patios">concrete patio or driveway</a>, where buried wood will rot and leave a hollow under the slab.
+
+=== How deep is deep enough?
+South Dakota State University Extension puts the usual job at <a href="https://extension.sdstate.edu/how-remove-stump">8 to 12 inches down, with the roots that flare out from the stump</a>. That suits a lawn. Going deeper takes longer and costs more, so there is no sense paying for it unless you plan to build or plant there. The roots farther out stay in the ground and rot.
+
+=== The pile nobody mentioned
+Grinding turns one stump into a heap of shavings and dirt. Many quotes leave it there. Ask every company two questions: who takes the chips, and who fills the hole?
+It matters for the grass. Iowa State University Extension warns that shavings mixed into the soil <a href="https://yardandgarden.extension.iastate.edu/how-to/how-plant-grass-after-tree-stump-removal">dry it out and tie up the nitrogen new grass needs</a>. It advises taking out as much as possible, adding topsoil and mounding it slightly. We price grinding, chip removal and filling on separate lines. Keep the chips for a path if you like.
+
+=== Grind it, dig it or let it rot
+- **Grinding** is quick and leaves the yard mostly alone.
+- **Digging** takes the root ball too. It leaves a crater, and it can make sense where a slab or footing is going.
+- **Waiting** is free. Iowa State says a stump can take <a href="https://yardandgarden.extension.iastate.edu/how-to/how-remove-tree-stumps">10 years or more</a> to rot by itself, and it advises against burning one.
+If the stump is far from the house and in nobody's way, leaving it is a fair answer.
+
+=== [fact] Whose stump is it?
+A stump between the sidewalk and the street may not be yours. In Raleigh, work on or near a tree on city property <a href="https://raleighnc.gov/node/55906">needs a tree impact permit</a>. The city's page doesn't mention stumps, so ask before anyone starts a grinder there. A neighborhood association may own the strip behind your lot too.
+
+=== Before the wheel turns
+Gas, cable and water lines often run close to old trees. North Carolina wants <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html">three full working days of notice through 811</a> before digging starts. The marks show public utility lines. They <a href="https://nc811.org/education/private-lines.html">do not show private ones</a>, such as the wire to your shed or a sprinkler pipe, so tell us where those run.
+Grinders throw chips and stones. Move cars, close the windows on that side and keep children and pets indoors. We put up a screen where glass is near.
+
+=== While you have the yard open
+A stump on a slope may be the last thing holding the soil. We can cover the bare ground with seed and straw, or look at <a href="/services/erosion-control">erosion control</a> if it is steep. If the hole fills with water and stays full, that is a clue about <a href="/services/yard-drainage">yard drainage</a> worth following.
+We don't cut down or prune trees.
+---
+Q: Will it grow back?
+A: Some kinds of tree send up shoots from roots left in the ground. Mow or cut them as they appear and they run out of energy. Tell us the type of tree if you know it.
+Q: Can I plant a new tree in the same place?
+A: Better to move over. Iowa State suggests <a href="https://yardandgarden.extension.iastate.edu/faq/can-i-replant-new-tree-same-spot-after-old-tree-removed">at least three feet away, and ideally six to eight</a>.
+Q: Is it cheaper to do several at once?
+A: The machine only has to be brought out once, so count every stump on the property, even the small ones in the hedge.
+Q: Do I have to be home?
+A: Not if the stumps are marked, the gate is open and we have agreed in writing on depth, chips and fill.

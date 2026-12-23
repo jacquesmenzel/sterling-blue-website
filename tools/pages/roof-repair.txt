@@ -1,0 +1,54 @@
+path: /services/roof-repair
+crumb: Roof repair
+title: House Roof Repair in Raleigh, NC | Leaks and Shingles
+desc: Missing shingles, cracked pipe boots, flashing and stains on the ceiling. We find the leak and show you photos. Free estimate. Call (919) 704-7447.
+h1: House roof repair in Raleigh for leaks and lost shingles
+lede: There is a shingle in the yard, or a brown ring on the bedroom ceiling. It may be a small repair. Let us look before anybody sells you a whole roof.
+service: House roof repair
+photos: one pipe boot or flashing repair, before and after
+req: Where is the stain?
+reqtext: Which room, what the weather was doing, and roughly how old the roof is.
+---
+=== [diagram] Five places we look first
+<svg viewBox="0 0 360 220" role="img" aria-label="Drawing of a house roof with a chimney, a vent pipe, a valley, a wall and a gutter marked"><path class="p" d="M50 124h260v84H50z"/><path class="s" d="M24 124L84 44h200l52 80z"/><path class="l" d="M24 124L84 44h200l52 80zM104 44v-28h34v28M196 78V56h12v22M190 78h24"/><path class="p2" d="M224 124V86l34-30 34 30v38z"/><path class="l" d="M224 124V86l34-30 34 30v38M258 56l-46 68"/><path class="a" d="M20 124h200v8H20zM98 42h46v6H98zM188 76h28v5h-28z"/><g class="c"><circle cx="160" cy="34" r="12"/><circle cx="178" cy="62" r="12"/><circle cx="222" cy="98" r="12"/><circle cx="310" cy="96" r="12"/><circle cx="60" cy="146" r="12"/></g><g class="n"><text x="160" y="38">1</text><text x="178" y="66">2</text><text x="222" y="102">3</text><text x="310" y="100">4</text><text x="60" y="150">5</text></g></svg>
+<ol class="legend"><li><b>Chimney.</b> Metal flashing that has pulled loose, or was only ever caulked.</li><li><b>Vent pipe.</b> The rubber collar can crack in the sun while the shingles are still fine.</li><li><b>Valley.</b> Two slopes of rain meet here, and so do the leaves.</li><li><b>Wall.</b> Each course of shingles needs its own piece of flashing beside a wall.</li><li><b>Edge.</b> A full gutter backs water up under the first row.</li></ol>
+
+=== Read your own ceiling
+The wet spot is rarely right under the hole, because water runs down the wood until it finds a low point.
+| What you notice | Where to look |
+| Wet only when wind drives the rain | Flashing at a wall or chimney, or lifted shingles |
+| A ring near the bathroom | The pipe collar, or a fan that blows steam into the attic |
+| Stains along an outside wall | Gutters and the bottom edge of the roof |
+| Damp in a dry week | A pipe or an air conditioner drain, not the roof |
+| Grit in the gutters and dark bald patches | Shingles near the end of their life |
+Take a photo with the date, then draw a pencil line around the stain. If it grows past the line, the leak is still alive.
+
+=== [fact] After a storm, be slow to sign
+The state insurance department says that if you suspect storm damage you should <a href="https://www.ncdoi.gov/avoiding-predatory-roofing-scams">call your insurance company first and ask for an adjuster</a>, before you let anyone on the roof. That includes us. The Attorney General warns that <a href="https://ncdoj.gov/protecting-consumers/home-repair-and-products/roofers/">there is no such thing as a free roof</a>, and that a claim being approved does not prove you need a new one.
+Did you already sign with somebody at your door? State law often gives you <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_25A/GS_25A-39.html">until midnight of the third business day to cancel</a> in writing.
+
+=== What we repair
+- Shingles that are missing, lifted, cracked or badly nailed
+- Collars around vent pipes
+- Flashing at chimneys, walls, valleys and skylights
+- Nail heads that have worked up through the shingle
+- The ceiling below once it is dry: <a href="/services/drywall-repair">drywall repair</a>, then <a href="/services/house-painting">paint</a>
+You see photos of each problem before the repair and after. From the ground a good repair and a bad one look the same.
+
+=== When we would stop
+Shingles that snap when we lift them can't be patched well, because fixing one breaks the next. If soft wood shows up underneath, we stop, take pictures and talk to you before the job grows. We don't rebuild rotted rafters, fascia or soffits, and we don't work on a roof that is wet or icy.
+
+=== Permits
+On a house, replacing roofing for $40,000 or less usually needs no building permit. The State Fire Marshal's office adds a limit: that covers <a href="https://www.ncosfm.gov/guidance-papers/gs-160d-1110c-application-construction-permit-exceptions/open">up to 15 percent of the wood deck</a> as well. Beyond that, or with work on rafters, ask your inspections office. A new layer over the old one is <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">not covered by the exception</a>.
+
+=== Look at the cheap causes too
+Many "roof leaks" start with leaves. <a href="/services/gutter-cleaning-repair">Clean gutters</a> come first when the stain is at the edge. If frost or damp shows on the nails in your attic in winter, warm air is getting up there from the house, and you should read about <a href="/services/attic-insulation">attic insulation and air sealing</a>. Flat roof on a shop or an office? That is <a href="/services/commercial-roof-repair">commercial roof repair</a>.
+---
+Q: It is dripping now. What should I do?
+A: Move what can be ruined and put a bucket under it. If the ceiling is bulging, stay out from under it. Keep away from wet lights and switches and call an electrician about those. Stay off the roof.
+Q: Will the new shingles match?
+A: They will match in shape and be close in color. Old shingles have faded, so a patch on the front may show for a while. If you have leftover bundles in the garage, save them for us.
+Q: Can you just seal it?
+A: Caulk on a roof is a short answer. Metal and rubber that overlap the right way keep water out after the caulk has dried up. We use sealant where it belongs, not in place of flashing.
+Q: How do I know whether to repair or replace?
+A: One bad spot on a sound roof is a repair. Leaks in several rooms, bald shingles on every side and a roof as old as the house point to <a href="/services/roof-replacement">a new roof</a>. We tell you which one the photos show.

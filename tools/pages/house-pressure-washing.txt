@@ -1,0 +1,56 @@
+path: /services/house-pressure-washing
+crumb: House pressure washing
+title: House Pressure Washing in Raleigh, NC | Siding and Drives
+desc: Green siding, black driveways and slick patios washed with the right pressure for each surface. Free estimate in Raleigh and Durham. (919) 704-7447.
+h1: House pressure washing in Raleigh, driveways and patios too
+lede: The north side of the house has gone green and the driveway is two colors. Both can come clean, but they should not be washed the same way.
+service: House and driveway pressure washing
+photos: one shaded wall and one driveway, half washed
+req: What has gone green?
+reqtext: Tell us the siding, how many floors, and whether the outdoor tap works.
+---
+=== How hard should you wash it?
+The machine can strip paint and dig lines in concrete. Most of the skill is knowing when to turn it down.
+| Surface | How we wash it | What to watch |
+| Vinyl siding | Soft brush or low pressure, then a rinse | Never spray upward, it goes behind the panels |
+| Painted siding | Low pressure, a wide fan and distance | Loose paint comes off, so look first |
+| Brick | Low to moderate, after a test spot | Old soft mortar and white, dusty brick |
+| Driveway and walks | A flat surface cleaner | A bare wand leaves stripes you can see for years |
+| Wood deck | Low pressure along the grain | High pressure raises splinters |
+| Shingle roof | We don't | See below |
+
+=== What the siding makers say
+The vinyl siding industry's own <a href="https://polymericexteriors.org/polymeric-exterior-products/siding/cleaning-and-maintenance/">cleaning guide</a> says a garden hose and mild soap are often enough. If a power washer is used, hold it straight at eye level and keep away from windows, doors, wiring and pipes. Some makers don't want their siding power washed at all. Do you still have the box, the invoice or the brand name? Have it ready when you call.
+The guide has another tip people miss: start at the bottom and work up, so the cleaner doesn't run down a dry wall and leave streaks.
+
+=== Please keep it off the roof
+Those black streaks on shingles are algae. The roofing industry says bleach and water will lighten them for a while, <a href="https://www.asphaltroofing.org/algae-discoloration-of-roofs/">put on gently, with no scrubbing</a>, because rubbing loosens the grit that protects the shingle. A pressure washer is far rougher than a brush. If someone offers to blast your roof clean, say no. If you are seeing leaks as well as streaks, you want <a href="/services/roof-repair">roof repair</a>.
+
+=== [fact] Where the dirty water goes
+What runs into a storm drain ends up in a creek. Raleigh tells professionals to <a href="https://raleighnc.gov/stormwater/services/spot-report-and-stop-water-pollution/detergents-and-soaps">sweep first and use no soap or chemicals when washing pavement</a>. So the driveway gets water only. We steer the runoff to the grass where the ground allows, and block or filter the drain where it doesn't. Cleaner is for the walls, with the plants below soaked before and rinsed after.
+
+=== The day before
+- Shut every window and check that it is locked
+- Move cars, mats, grills, cushions and pots
+- Tell us about any window or door that already leaks
+- Bring pets in, and warn the neighbor with the clean white car
+- Leave us a tap that works, since most jobs use your water
+
+=== Renting a machine instead?
+Plenty of people do. Keep the engine outside. Federal safety researchers looked into <a href="https://archive.cdc.gov/www_cdc_gov/niosh/updates/93-117.html">people overcome by the exhaust of gasoline pressure washers</a>, and one had only set the machine in an open doorway. That rules out the garage, even with the door up. And don't use one from a ladder, because the wand kicks.
+
+=== After it dries
+Washing shows you what the dirt was hiding. Chalky or peeling walls are ready for <a href="/services/house-painting">house painting</a>. Cracked slabs are a job for <a href="/services/concrete-driveways-patios">concrete repair</a>. Green under one gutter seam means that seam drips, so ask about <a href="/services/gutter-cleaning-repair">gutter cleaning and repair</a> too. Is a board on the deck soft? Skip the wash and read about <a href="/services/deck-replacement">deck replacement</a>.
+For a store or an office, see <a href="/services/commercial-pressure-washing">commercial pressure washing</a>.
+
+=== What sets the price
+Height, square feet, how thick the growth is, and how far the hose has to reach. A shaded two floor house on a slope takes longer than a bigger ranch in the sun. We price the house, the drive and the patio on separate lines.
+---
+Q: Will it get oil out of the driveway?
+A: It will fade it. Oil that has soaked in for years leaves a shadow. Fresh drips should be covered with cat litter and swept up before we come.
+Q: How often does a house need it?
+A: Go by what you see, not by a schedule. Shaded north walls turn green first. Many people wash those and leave the sunny side alone.
+Q: Will it hurt my plants?
+A: Plain water won't. When we use a cleaner on the wall, we wet the plants first and rinse them again at the end. Point out anything you are fond of.
+Q: My house is older than 1978 and the paint is flaking. Can you wash it off?
+A: No. Those flakes may have lead in them, and blasting spreads them over the yard. Tell us the year and we will talk about the paint first.

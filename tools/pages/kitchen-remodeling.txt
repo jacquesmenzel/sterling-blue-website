@@ -1,0 +1,63 @@
+path: /services/kitchen-remodeling
+crumb: Kitchen remodeling
+title: Kitchen Remodel in Raleigh, NC | Cabinets, Counters
+desc: New cabinets, counters, floors and lighting for Raleigh and Durham kitchens. Measure yours with our checklist first. Free walkthrough. Call (919) 704-7447.
+h1: Kitchen remodeling in Raleigh and Durham
+lede: Open your dishwasher. Can someone still get past? Small things like that decide whether you will love the new kitchen, and they cost nothing to fix on paper.
+service: Kitchen remodeling
+photos: one kitchen before, during and after, taken from the same spot
+req: What would you change first?
+reqtext: Send a photo from each corner, the rough size, the year the house was built and which appliances are staying.
+---
+=== Take a tape measure to your kitchen
+The National Kitchen and Bath Association publishes <a href="https://kb.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf">planning guidelines</a> for designers. They are advice, not law. Check your kitchen against six of them.
+| Measure | What they suggest | Yours |
+| Aisle where you work, one cook | 42 inches or more | |
+| Aisle where you work, two cooks | 48 inches or more | |
+| Counter beside the sink | 24 inches on one side, 18 on the other | |
+| Counter on the handle side of the fridge | 15 inches | |
+| Counter beside the cooktop | 12 inches on one side, 15 on the other | |
+| Dishwasher to the sink | No more than 36 inches | |
+Write your numbers in the last column. Where you fall short is where the old kitchen annoys you, and that is where the money should go.
+
+=== Same layout or new layout?
+**Keep the layout** when the sink, stove and fridge are in sensible places. New cabinets, counters, floor and light can change the room without opening every wall.
+**Change it** when two people can't pass, the fridge blocks a door or there is no counter where you need it. Moving a sink or a gas line means a licensed plumber, new wiring means a licensed electrician, and both mean permits and inspections.
+**Take out a wall** only after someone has worked out what it holds up. If it carries weight, you need a beam sized for the load. An engineer's drawing comes first.
+
+=== [fact] When the town wants a permit
+State law says a home project needs a building permit if it <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">costs more than $40,000, touches something that holds the house up, or adds or changes plumbing or wiring</a>. Apex tells homeowners the list also includes <a href="https://apexnc.org/DocumentCenter/View/42996/When-is-a-permit-needed">replacing cabinets in a way that changes the layout</a>. Raleigh takes kitchen work through its <a href="https://raleighnc.gov/node/40186">residential alteration permit</a>. New cabinet doors and paint are a different story. We tell you which side of the line your plan is on before you sign.
+
+=== Decide these before a cabinet comes down
+A kitchen goes slowly when somebody is waiting for a part. Have answers to all of these first.
+- Appliance model numbers, since cabinets are built around their sizes
+- Sink type, because the counter is cut to fit it
+- Cabinet line, door style and the real delivery date
+- Counter material and who measures it
+- Where every outlet, switch and light goes
+- Floor under the cabinets or up to them
+- Where you will wash dishes for the next few weeks
+
+=== How the weeks go
+1. Set up a camp kitchen. | Fridge, microwave and a folding table in another room.
+2. Take out the old. | Water, power and gas shut off first. We cover vents and hang plastic at the doorways.
+3. Open the walls. | Pipes, wires and any framing. The inspector sees it before it is covered.
+4. Close and prime. | <a href="/services/drywall-repair">Drywall repairs</a> are easier with the cabinets out of the way. So is an old bumpy ceiling, and <a href="/services/popcorn-ceiling-removal">taking off the texture</a> makes a mess you only want once.
+5. Cabinets, then counters. | Stone is measured after the cabinets are set and level. Expect a gap while it is cut.
+6. Finish. | Backsplash, plumbing, lights, trim and <a href="/services/house-painting">paint</a>.
+
+=== Before anyone lifts the old floor
+Kitchens collect floors. There may be three layers down there, and the oldest may be vinyl. The state lists <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos-hazard-management/renovating-your-home-what-know-about-asbestos">vinyl tile, sheet vinyl and some glues</a> among the places asbestos is found, and says to test before planned renovation. Homes built before 1978 also fall under the <a href="https://www.epa.gov/lead/lead-renovation-repair-and-painting-program">federal lead paint rules</a> when paid work disturbs old paint. If the kitchen opens to other rooms, choose the <a href="/services/flooring-installation">new flooring</a> for all of them together, or plan the rooms as <a href="/services/home-renovation">one renovation</a>.
+
+=== Where the money goes
+Cabinets are often the largest line. After that, look at counters, the number of things that move, and appliances. To bring a price down, keep the sink where it is, use stock cabinet sizes and spend the savings on good drawers.
+Planning a new <a href="/services/window-replacement">window over the sink</a>? Say so now. It changes the cabinets, the backsplash and the outside of the house.
+---
+Q: Can we use the kitchen while you work?
+A: Parts of it, some of the time. Expect days with no sink. We list those dates before we start.
+Q: Do all the cabinets have to go?
+A: No. If the boxes are solid and the layout works, new doors, drawer fronts and paint may be enough. Pull out a drawer and look at the corners. Swollen board near the sink is a bad sign.
+Q: Should the floor go under the cabinets?
+A: It depends on the floor. Some click together floors must not be pinned down by heavy cabinets. We follow the maker's instructions, because the warranty does.
+Q: What does the first visit cost?
+A: Nothing. The walkthrough and the estimate are free.

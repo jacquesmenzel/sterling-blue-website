@@ -1,0 +1,62 @@
+path: /services/post-construction-cleaning
+crumb: Cleaning after construction
+title: Post Construction Cleaning in Raleigh and Durham, NC
+desc: Dust, stickers, paint specks and debris cleared after an upfit or repair, so the space is ready to hand over. Free walkthrough. (919) 704-7447.
+h1: Post construction cleaning
+lede: The last trade has packed up. There is white dust on every ledge, stickers on the glass and a walkthrough on Thursday. This is the job between "finished" and "ready."
+service: Post construction cleaning
+photos: one suite with dust, then ready for keys
+req: When do you hand over the keys?
+reqtext: Give us the square footage, which trades are still working and the date of the final walk.
+---
+=== Three cleanings, not one
+People ask for "a final clean" and mean different things. Decide which of these you are paying for.
+| Pass | When | What gets done |
+| Rough | After framing, wiring and drywall | Scraps out, floors swept or vacuumed, big dust knocked down |
+| Final | After paint, floors and fixtures | Every surface from the ceiling down, glass, restrooms, cabinets inside and out |
+| Touch up | A day or so before the keys | Dust that settled, footprints, marks from the punch list |
+Skipping the third one is the usual regret. Fine dust hangs in the air and lands after everyone has gone home.
+
+=== [fact] Put the broom away
+Dust from cutting concrete, brick, block and tile can hold silica, which harms the lungs. On construction sites, federal rules say an employer <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153">can't allow dry sweeping where it could add to that exposure</a>, unless wet sweeping or a HEPA vacuum won't work. Blowing it around with compressed air is limited too.
+It is also just a bad way to clean. A broom lifts the dust and the air system spreads it. We use vacuums with fine filters, then damp cloths, and we start at the top.
+
+=== The order that works
+1. Air first. | Vents and return grilles are vacuumed. Ask your heating and cooling company to change the filters, and to do it again a few weeks later.
+2. High. | Tops of doors, ledges, light covers, sprinkler pipes left in the open.
+3. Walls and trim. | Dusted dry before anything wet, or the dust turns to paste.
+4. Glass. | Stickers soaked off, paint specks loosened with water.
+5. Cabinets and restrooms. | Inside drawers too, because sawdust hides there.
+6. Floors last. | Vacuum, then the cleaner that the floor's maker recommends.
+
+=== Things that get ruined by cleaning
+New work is easier to damage than old. Fresh paint takes time to harden, and scrubbing a spot in the first weeks can leave a shine. New vinyl floors can be spoiled by too much water. New stone can be etched by an acid cleaner in seconds.
+Glass is the costly one. A glass maker's bulletin says <a href="https://www.cardinalcorp.com/wp-content/uploads/2023/01/FG02_01-2016.pdf">metal blades will scratch it</a>, and that the better answer is to protect the glass before the painters and masons start. If yours was not covered, we will look at it with you under a strong light before we touch it. That way old scratches are on record.
+
+=== Who does what
+Before the price, settle these with your builder. They cause most of the arguments:
+- Who takes out leftover paint, tile and boxes?
+- Is the dumpster staying, or is it gone before we get there?
+- Are lights, water and air working in every room?
+- Who removes the paper from floors and the film from counters?
+- Do you want a list of flaws we find, and who should get it?
+We take that last one seriously. A cleaner touches every surface in the building, so it is a good time to write down a missing cover plate or a chipped tile.
+
+=== Where this fits in a job
+If the space still has to be stripped, start with <a href="/services/interior-demolition">interior demolition</a>. When a wall gets patched late, <a href="/services/commercial-drywall-repair">sanding the drywall</a> will undo a clean room, so finish that first. New floors may need their own steps, and the pages on <a href="/services/commercial-flooring">commercial flooring</a> and <a href="/services/epoxy-floor-coating">epoxy coating</a> say how long to wait before heavy use. After you open, regular <a href="/services/commercial-window-cleaning">window cleaning</a> keeps the front looking new.
+
+=== Not part of this
+x Nightly or weekly office cleaning
+x Cleaning inside air ducts
+x Asbestos, lead or mold
+x Solvents, fuel and other hazardous waste
+<a href="/commercial/property-managers">Property managers</a> can add a cleaning to a suite turnover as its own line. Dentists and clinics should read about <a href="/commercial/medical-dental-offices">medical offices</a> first, since dust there needs more planning.
+---
+Q: Can you clean while the last trades finish?
+A: We can start in rooms that are done and closed off. Cleaning beside someone who is sanding is money lost.
+Q: How is it priced?
+A: By walking it. Square feet matter, but so do the amount of glass, the number of cabinets, the ceiling height and how much was covered during the work.
+Q: Dust keeps coming back. Did someone miss a spot?
+A: Maybe, but check the filters and the space above the ceiling tile first. Each time the fan starts, dust in those places comes down again.
+Q: Do you do houses?
+A: Ask us. A remodel in one or two rooms is a smaller version of the same job.

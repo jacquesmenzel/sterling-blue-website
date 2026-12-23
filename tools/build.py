@@ -10,8 +10,8 @@ Never edit a built .html file. Edit its source:
 ADD A SERVICE PAGE: put the .txt in tools/pages, then add one line to a group in BUSINESS or HOME
 below. That line puts it on the full index (/commercial/ or /services) and in sitemap.xml, gives it
 the right colors, breadcrumb and form, and picks its related links from the same group. Add a new
-group by adding a title and a list. The menus stay short on purpose: BUSINESS_MENU names the groups
-that are menu columns, HOME_MENU the home pages. A listed page with no source file is left out
+group by adding a title and a list. The menus stay short on purpose: START and TRADES pick the commercial
+pages in the menu, HOME_MENU the home pages. A listed page with no source file is left out
 everywhere, and a link to a page that does not exist becomes plain text.
 
 .txt format: "key: value" lines, "---", the body, "---", then Q:/A: pairs.
@@ -45,32 +45,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sterlingblueconstruction.com"
 TEL, PHONE = "tel:+19197047447", "(919) 704-7447"
 
-# (address, name in menus, line on the /commercial/ page)
-START = [
-    ("/services/apartment-turns", "Apartment turns", "Paint, patch, floors, doors and the punch list between tenants."),
-    ("/services/commercial-handyman", "Small repairs", "Shelves, blinds, hinges, trim and the odd jobs nobody has time for."),
-    ("/services/commercial-door-repair", "Doors", "Closers, hinges, panic bars, latches and weatherstrip on swing doors."),
-    ("/services/commercial-pressure-washing", "Commercial pressure washing", "Entry walks, storefronts and dumpster pads."),
-    ("/commercial/suite-make-ready", "Suite make ready", "Empty offices and shops made ready to show."),
-]
-TRADES = [
-    ("/services/commercial-painting", "Painting", "Offices, shops and suites, painted in sections around your hours."),
-    ("/services/commercial-drywall-repair", "Drywall", "Holes, dents and leak damage, taken through to finished paint."),
-    ("/services/ceiling-tile-replacement", "Ceiling tile", "Stained tile swapped for a match, sagging grid pulled level."),
-    ("/services/commercial-flooring", "Flooring", "Carpet tile, vinyl plank, wall base and worn transitions."),
-    ("/services/commercial-restroom-repair", "Restrooms", "Partitions, stall latches, grab bars, dispensers and mirrors."),
-    ("/services/apartment-pressure-washing", "Apartment pressure washing", "Breezeways and walks, one building at a time."),
-]
-OUTSIDE = [
-    ("/services/stormwater-pond-maintenance", "Stormwater ponds", "Banks cut, drains cleared and washouts fixed before the yearly report is due."),
-    ("/services/parking-lot-striping-repair", "Parking lots", "Potholes and cracks fixed first, then fresh lines and accessible spaces laid out right."),
-    ("/services/interior-demolition", "Interior demolition", "Old walls, ceilings and floors taken out, hauled off and swept."),
-    ("/services/playground-repair", "Playgrounds", "Mulch brought back to depth, and worn swings, bolts and panels replaced."),
-    ("/services/commercial-roof-repair", "Roof repair", "Leaks, seams, flashing and drains on flat roofs, with photo care visits."),
-    ("/services/restaurant-hood-cleaning", "Hood cleaning", "Hood, filters, duct and roof fan cleaned after close, with photos and records."),
-    ("/services/erosion-control", "Erosion control", "Silt fence put in and repaired, and bare slopes covered."),
-    ("/services/commercial-caulking-waterproofing", "Caulking and waterproofing", "Worn joints and window seals cut out and sealed again to keep rain out."),
-]
 BUILDINGS = [
     ("/commercial/property-managers", "Property managers", "Several addresses, tenants to notify and an owner who wants photos."),
     ("/commercial/medical-dental-offices", "Medical and dental", "Work after the last patient, with dust kept out of treatment rooms."),
@@ -78,42 +52,108 @@ BUILDINGS = [
     ("/commercial/retail-stores", "Retail stores", "Entrance trouble, fitting rooms and work orders from corporate."),
     ("/commercial/vendor-information", "Vendor information", "For the person who has to set us up before we can be paid."),
 ]
-# Every business service, by group, as shown on /commercial/.
-BUSINESS = [
-    ("What we fix", START + TRADES),
-    ("Outside and specialty", OUTSIDE),
-    ("More building services", [
-        # ("/services/example-page", "Name", "One line for the /commercial/ page."),
-    ]),
+# (address, name in menus, line on the list page). These groups are the full lists on /commercial/ and /services.
+REPAIRS = [
+    ("/services/commercial-handyman", "Small repairs", "Shelves, blinds, hinges, trim and the odd jobs nobody has time for."),
+    ("/services/commercial-door-repair", "Commercial door repair", "Closers, hinges, panic bars, latches and weatherstrip on swing doors."),
+    ("/services/commercial-restroom-repair", "Restroom repair", "Partitions, stall latches, grab bars, dispensers and mirrors."),
+    ("/services/storefront-glass-repair", "Storefront glass", "Cracked shop windows, broken door glass and foggy double panes replaced."),
+    ("/services/commercial-overhead-door-repair", "Overhead and dock doors", "Roll up, sectional and dock doors that stick, drop or hang crooked."),
 ]
-# Every home service, by group, as shown on /services.
+INSIDE = [
+    ("/services/commercial-painting", "Commercial painting", "Offices, shops and suites, painted in sections around your hours."),
+    ("/services/commercial-drywall-repair", "Commercial drywall repair", "Holes, dents and leak damage, taken through to finished paint."),
+    ("/services/commercial-flooring", "Commercial flooring", "Carpet tile, vinyl plank, wall base and worn transitions."),
+    ("/services/ceiling-tile-replacement", "Ceiling tile", "Stained tile swapped for a match, sagging grid pulled level."),
+    ("/services/drop-ceiling-installation", "Drop ceilings", "New grid and tile, laid out level."),
+    ("/services/epoxy-floor-coating", "Epoxy floors", "Shop, kitchen and garage floors tested, ground and coated."),
+]
+TENANTS = [
+    ("/services/apartment-turns", "Apartment turns", "Paint, patch, floors, doors and the punch list between tenants."),
+    ("/commercial/suite-make-ready", "Suite make ready", "Empty offices and shops made ready to show."),
+    ("/services/interior-demolition", "Interior demolition", "Old walls, ceilings and floors taken out, hauled off and swept."),
+    ("/services/post-construction-cleaning", "Cleaning after construction", "Dust, stickers and specks cleared so the space is ready to hand over."),
+]
+SHELL = [
+    ("/services/commercial-roof-repair", "Commercial roof repair", "Leaks, seams, flashing and drains on flat roofs, with photo care visits."),
+    ("/services/commercial-pressure-washing", "Commercial pressure washing", "Entry walks, storefronts and dumpster pads."),
+    ("/services/apartment-pressure-washing", "Apartment pressure washing", "Breezeways and walks, one building at a time."),
+    ("/services/commercial-caulking-waterproofing", "Caulking and waterproofing", "Worn joints and window seals cut out and sealed again to keep rain out."),
+    ("/services/commercial-window-cleaning", "Window cleaning", "Glass, frames and ledges on low buildings, once or on a schedule."),
+    ("/services/restaurant-hood-cleaning", "Hood cleaning", "Hood, filters, duct and roof fan cleaned after close, with photos and records."),
+]
+GROUNDS = [
+    ("/services/parking-lot-striping-repair", "Parking lots", "Potholes and cracks fixed first, then fresh lines and accessible spaces laid out right."),
+    ("/services/concrete-trip-hazard-repair", "Concrete and trip hazards", "Raised edges ground, sunken slabs lifted, broken squares replaced."),
+    ("/services/commercial-fence-gate-repair", "Fences, gates and bollards", "Dumpster gates, chain link and steel posts repaired or set."),
+    ("/services/playground-repair", "Playgrounds", "Mulch brought back to depth, and worn swings, bolts and panels replaced."),
+    ("/services/erosion-control", "Erosion control", "Silt fence put in and repaired, and bare slopes covered."),
+    ("/services/stormwater-pond-maintenance", "Stormwater ponds", "Banks cut, drains cleared and washouts fixed before the yearly report is due."),
+]
+BUSINESS = [
+    ("Repairs", REPAIRS),
+    ("Paint, walls, ceilings and floors", INSIDE),
+    ("Between tenants", TENANTS),
+    ("Roof, outside walls and washing", SHELL),
+    ("Parking lots and grounds", GROUNDS),
+]
 HOME = [
-    ("Under the house", [
-        ("/services/crawl-space-encapsulation", "Crawl space encapsulation", "We measure first, then seal, insulate and dry it, with the permit pulled. Three choices, side by side."),
-        ("/services/crawl-space-insulation", "Crawl space insulation", "Under the floor or on the walls, and when each one is wrong."),
-        ("/crawl-space-encapsulation-cost", "Crawl space encapsulation cost", "The values on 309 local permits, by town, and what moves your price."),
+    ("Roof, siding, windows and doors", [
+        ("/services/roof-repair", "Roof repair", "Lost shingles, cracked pipe collars and loose flashing, shown in photos."),
+        ("/services/roof-replacement", "Roof replacement", "The old shingles off, the wood under them checked, and a new roof on."),
+        ("/services/siding-replacement", "Siding replacement", "Vinyl or fiber cement, with the wrap and flashing spelled out."),
+        ("/services/window-replacement", "Window replacement", "Foggy, drafty or stuck windows, and which ones you can keep."),
+        ("/services/door-installation", "Interior and exterior doors", "Front doors, patio doors and bedroom doors, hung so they close."),
+        ("/services/gutter-cleaning-repair", "Gutter cleaning and repair", "Scooped, flushed and fastened, so the water ends up away from the house."),
     ]),
-    ("Porches and decks", [
-        ("/services/screen-porches", "Screened porches", "Floor, roof and screens built as one job."),
+    ("Decks and porches", [
         ("/services/deck-building", "Deck building", "New wood and composite decks, drawn, permitted and built for one price."),
+        ("/services/screen-porches", "Screened porches", "Floor, roof and screens built as one job."),
         ("/services/deck-replacement", "Deck replacement", "The old one out, a new one in, on footings an inspector has looked at."),
     ]),
-    ("Inside the house", [
+    ("Crawl space and attic", [
+        ("/services/crawl-space-encapsulation", "Crawl space encapsulation", "We measure first, then seal, insulate and dry it, with the permit pulled. Three choices, side by side."),
+        ("/crawl-space-encapsulation-cost", "Crawl space encapsulation cost", "The values on 309 local permits, by town, and what moves your price."),
+        ("/services/crawl-space-insulation", "Crawl space insulation", "Under the floor or on the walls, and when each one is wrong."),
+        ("/services/attic-insulation", "Attic insulation", "Leaks sealed first, then the depth your attic is missing."),
     ]),
-    ("Outside the house", [
+    ("Renovations", [
+        ("/services/home-renovation", "Home renovation", "Bedrooms, whole floors and whole houses, planned as one job."),
+        ("/services/bathroom-remodeling", "Bathroom remodeling", "Tile, tubs and showers, with the waterproofing done right behind them."),
+        ("/services/kitchen-remodeling", "Kitchen remodeling", "Cabinets, counters, floors and light, measured before anything comes down."),
+        ("/services/flooring-installation", "Flooring installation", "Wood, vinyl, laminate and tile, after we check what is under it."),
+    ]),
+    ("Paint, drywall and small repairs", [
+        ("/services/house-painting", "House painting", "Inside and outside, with every coat and color in writing."),
+        ("/services/drywall-repair", "Drywall repair", "Holes, cracks and stains, once we know what caused them."),
+        ("/services/popcorn-ceiling-removal", "Popcorn ceiling removal", "Tested first, then scraped, skimmed or covered."),
+        ("/services/handyman", "Handyman", "Shelves, sticking doors, blinds and caulk, all in one visit."),
+    ]),
+    ("Driveway and yard", [
+        ("/services/concrete-driveways-patios", "Driveways and patios", "Concrete with the base, the slope and the joints planned first."),
+        ("/services/house-pressure-washing", "House pressure washing", "Siding, driveways and patios, each at its own pressure."),
+        ("/services/fence-installation", "Fence installation", "New wood, vinyl, aluminum and chain link, with the height rules checked."),
+        ("/services/yard-drainage", "Yard drainage", "Downspouts, grading and French drains, in that order."),
+        ("/services/stump-grinding", "Stump grinding", "Ground below the grass, with the chips hauled off if you want."),
     ]),
 ]
-HOME_PHOTO = {"Under the house": "crawl-space", "Porches and decks": "deck-yard"}  # optional picture beside a group
+HOME_PHOTO = {"Roof, siding, windows and doors": "raleigh-street", "Decks and porches": "deck-yard", "Crawl space and attic": "crawl-space", "Renovations": "vacant-unit"}
 
-# The menus. Keep them short: everything else is one click away on the two full indexes.
-BUSINESS_MENU = [("Start here", START), ("More trades", TRADES), ("Outside and specialty", OUTSIDE), ("Your building", BUILDINGS)]
-HOME_MENU = ["/services/crawl-space-encapsulation", "/services/crawl-space-insulation", "/services/screen-porches", "/services/deck-building", "/services/deck-replacement"]
+# Menus. The names come from the lists above.
+_ROW = {r[0]: r for _, rows in BUSINESS + HOME for r in rows}
+START = [_ROW[p] for p in ("/services/commercial-handyman", "/services/commercial-door-repair", "/services/commercial-painting", "/services/commercial-drywall-repair",
+                           "/services/commercial-roof-repair", "/services/commercial-pressure-washing", "/services/apartment-turns", "/commercial/suite-make-ready")]
+TRADES = [_ROW[p] for p in ("/services/commercial-flooring", "/services/ceiling-tile-replacement", "/services/commercial-restroom-repair", "/services/storefront-glass-repair",
+                            "/services/commercial-overhead-door-repair", "/services/parking-lot-striping-repair")]  # header() adds "All commercial services" to this column
+BUSINESS_MENU = [("Repairs and maintenance", START), ("More services", TRADES), ("Your building", BUILDINGS)]
+HOME_MENU = ["/services/roof-repair", "/services/roof-replacement", "/services/deck-building", "/services/screen-porches", "/services/crawl-space-encapsulation",
+             "/services/home-renovation", "/services/house-painting", "/services/drywall-repair", "/services/window-replacement", "/services/siding-replacement"]
 
 # A town becomes a link on the day its page exists. Until then it is plain text.
 AREAS = [("/areas/raleigh-nc", "Raleigh"), ("/areas/durham-nc", "Durham"), ("/areas/cary-nc", "Cary"),
          ("/areas/wake-forest-nc", "Wake Forest"), ("/areas/apex-nc", "Apex"), ("/areas/garner-nc", "Garner"),
          ("/areas/holly-springs-nc", "Holly Springs"), ("/areas/clayton-nc", "Clayton")]
-OTHER = [("/", "Home"), ("/commercial/", "All building services"), ("/services", "All home services"),
+OTHER = [("/", "Home"), ("/commercial/", "Commercial services"), ("/services", "Residential services"),
          ("/areas", "Towns we serve"),
          ("/about", "About"), ("/contact", "Request service"), ("/blog/", "Articles"),
          ("/blog/deck-cost-raleigh-nc", "Deck cost guide"), ("/blog/composite-vs-wood-decking", "Composite vs wood decking"),
@@ -148,6 +188,31 @@ RELATED = {
     "/services/restaurant-hood-cleaning": ["/commercial/restaurants", "/services/commercial-roof-repair", "/services/commercial-pressure-washing", "/commercial/vendor-information"],
     "/services/erosion-control": ["/services/stormwater-pond-maintenance", "/services/parking-lot-striping-repair", "/commercial/property-managers", "/commercial/vendor-information"],
     "/services/commercial-caulking-waterproofing": ["/services/commercial-roof-repair", "/services/commercial-door-repair", "/services/commercial-painting", "/commercial/property-managers"],
+    "/services/commercial-overhead-door-repair": ["/services/commercial-door-repair", "/services/commercial-fence-gate-repair", "/services/concrete-trip-hazard-repair", "/services/storefront-glass-repair"],
+    "/services/storefront-glass-repair": ["/services/commercial-door-repair", "/services/commercial-window-cleaning", "/services/commercial-caulking-waterproofing", "/commercial/retail-stores"],
+    "/services/commercial-window-cleaning": ["/services/commercial-pressure-washing", "/services/storefront-glass-repair", "/services/post-construction-cleaning", "/commercial/retail-stores"],
+    "/services/post-construction-cleaning": ["/services/commercial-window-cleaning", "/services/interior-demolition", "/commercial/suite-make-ready", "/services/apartment-turns"],
+    "/services/epoxy-floor-coating": ["/services/commercial-flooring", "/services/concrete-trip-hazard-repair", "/commercial/restaurants", "/services/commercial-overhead-door-repair"],
+    "/services/drop-ceiling-installation": ["/services/ceiling-tile-replacement", "/services/commercial-drywall-repair", "/services/interior-demolition", "/commercial/suite-make-ready"],
+    "/services/commercial-fence-gate-repair": ["/services/parking-lot-striping-repair", "/services/concrete-trip-hazard-repair", "/services/commercial-overhead-door-repair", "/commercial/property-managers"],
+    "/services/concrete-trip-hazard-repair": ["/services/parking-lot-striping-repair", "/services/commercial-fence-gate-repair", "/services/erosion-control", "/commercial/property-managers"],
+    "/services/handyman": ["/services/drywall-repair", "/services/house-painting", "/services/popcorn-ceiling-removal", "/services/window-replacement"],
+    "/services/drywall-repair": ["/services/house-painting", "/services/popcorn-ceiling-removal", "/services/roof-repair", "/services/handyman"],
+    "/services/house-painting": ["/services/drywall-repair", "/services/popcorn-ceiling-removal", "/services/siding-replacement", "/services/house-pressure-washing"],
+    "/services/popcorn-ceiling-removal": ["/services/drywall-repair", "/services/house-painting", "/services/attic-insulation", "/services/flooring-installation"],
+    "/services/flooring-installation": ["/services/kitchen-remodeling", "/services/bathroom-remodeling", "/services/house-painting", "/services/crawl-space-insulation"],
+    "/services/kitchen-remodeling": ["/services/bathroom-remodeling", "/services/flooring-installation", "/services/drywall-repair", "/services/house-painting"],
+    "/services/bathroom-remodeling": ["/services/kitchen-remodeling", "/services/flooring-installation", "/services/drywall-repair", "/services/handyman"],
+    "/services/attic-insulation": ["/services/crawl-space-insulation", "/services/roof-repair", "/services/window-replacement", "/services/popcorn-ceiling-removal"],
+    "/services/roof-repair": ["/services/gutter-cleaning-repair", "/services/siding-replacement", "/services/attic-insulation", "/services/drywall-repair"],
+    "/services/gutter-cleaning-repair": ["/services/roof-repair", "/services/yard-drainage", "/services/house-pressure-washing", "/services/crawl-space-encapsulation"],
+    "/services/siding-replacement": ["/services/window-replacement", "/services/house-painting", "/services/gutter-cleaning-repair", "/services/house-pressure-washing"],
+    "/services/window-replacement": ["/services/siding-replacement", "/services/attic-insulation", "/services/house-painting", "/services/handyman"],
+    "/services/house-pressure-washing": ["/services/house-painting", "/services/gutter-cleaning-repair", "/services/siding-replacement", "/services/concrete-driveways-patios"],
+    "/services/concrete-driveways-patios": ["/services/yard-drainage", "/services/deck-building", "/services/screen-porches", "/services/stump-grinding"],
+    "/services/fence-installation": ["/services/stump-grinding", "/services/deck-building", "/services/yard-drainage", "/services/concrete-driveways-patios"],
+    "/services/yard-drainage": ["/services/gutter-cleaning-repair", "/services/crawl-space-encapsulation", "/services/concrete-driveways-patios", "/services/erosion-control"],
+    "/services/stump-grinding": ["/services/fence-installation", "/services/concrete-driveways-patios", "/services/yard-drainage", "/services/deck-building"],
     "/commercial/vendor-information": ["/commercial/", "/commercial/property-managers", "/commercial/retail-stores", "/services/commercial-handyman"],
 }
 
@@ -170,6 +235,19 @@ PHOTO_FOR = {  # pictures for the .txt pages; a "photo:" line in the .txt does t
     "/services/commercial-painting": "vacant-unit", "/services/commercial-flooring": "vacant-unit",
     "/services/stormwater-pond-maintenance": "pond-bank", "/services/erosion-control": "pond-bank",
     "/services/commercial-roof-repair": "brick-row", "/services/parking-lot-striping-repair": "brick-row",
+    "/services/storefront-glass-repair": "brick-row",
+    "/services/commercial-window-cleaning": "brick-row",
+    "/services/post-construction-cleaning": "vacant-unit",
+    "/services/drop-ceiling-installation": "ceiling-tile",
+    "/services/concrete-trip-hazard-repair": "pressure-wash",
+    "/services/drywall-repair": "vacant-unit",
+    "/services/house-painting": "vacant-unit",
+    "/services/flooring-installation": "vacant-unit",
+    "/services/window-replacement": "vacant-unit",
+    "/services/roof-repair": "raleigh-street",
+    "/services/gutter-cleaning-repair": "raleigh-street",
+    "/services/house-pressure-washing": "pressure-wash",
+    "/services/fence-installation": "deck-yard",
     "/services/interior-demolition": "vacant-unit", "/services/commercial-caulking-waterproofing": "brick-row",
     "/commercial/property-managers": "brick-row", "/commercial/retail-stores": "brick-row",
 }
@@ -279,7 +357,7 @@ def fix_list(rows):
 
 
 def business_index():
-    out, tones = "", ["", "b-steel-l"]
+    out, tones = "", ["b-steel-l", ""]
     for title, rows in BUSINESS:
         if any(r[0] in EXIST for r in rows):
             out += f'<section class="sec {tones[0]}"><div class="wrap"><h2 class="display h2">{title}</h2>{fix_list(rows)}</div></section>'
@@ -288,7 +366,7 @@ def business_index():
 
 
 def home_index():
-    out, tones = "", ["", "b-pine-l"]
+    out, tones = "", ["b-pine-l", ""]
     for title, rows in HOME:
         rows = [r for r in rows if r[0] in EXIST]
         if rows:
@@ -326,9 +404,9 @@ def menu_list(rows):
 
 
 def header():
-    more = {id(TRADES): [("/commercial/", "All building services")]}
+    more = {id(TRADES): [("/commercial/", "All commercial services")]}
     cols = [(title, rows + more.get(id(rows), [])) for title, rows in BUSINESS_MENU if any(r[0] in EXIST for r in rows)]
-    homes = [(p, NAMES[p]) for p in HOME_MENU] + [("/services", "All home services")]
+    homes = [(p, NAMES[p]) for p in HOME_MENU] + [("/services", "All residential services")]
     wide = "".join(f"<div><p>{t}</p>{menu_list(rows)}</div>" for t, rows in cols)
     tall = "".join(f"<div><h3>{t}</h3>{menu_list(rows)}</div>" for t, rows in cols)
 
@@ -338,23 +416,22 @@ def header():
 
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="wrap bar">{LOGO}
-<nav class="nav" aria-label="Main">{drop("buildings", "For buildings", wide, f"cols-{len(cols)} b-steel-l")}{drop("homes", "For homes", menu_list(homes), "one b-pine-l")}{drop("areas", "Areas", menu_list(AREAS) + '<p class="all"><a href="/areas">All towns we serve</a></p>', "areas")}<a href="/about">About</a></nav>
+<nav class="nav" aria-label="Main">{drop("buildings", "Commercial", wide, f"cols-{len(cols)} b-steel-l")}{drop("homes", "Residential", menu_list(homes), "one b-pine-l")}{drop("areas", "Areas", menu_list(AREAS) + '<p class="all"><a href="/areas">All towns we serve</a></p>', "areas")}<a href="/about">About</a></nav>
 <a class="head-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><a class="btn head-btn" href="/contact">Free walkthrough</a>
 <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-all">Menu</button></div>
-<nav id="menu-all" class="menu-all" aria-label="All pages" hidden><div class="ma-top"><div class="b-steel ma-b"><h2 class="display">For buildings</h2><div class="ma-cols">{tall}</div></div>
-<div class="b-pine ma-h"><h2 class="display">For homes</h2>{menu_list(homes)}</div></div>
+<nav id="menu-all" class="menu-all" aria-label="All pages" hidden><div class="ma-top"><div class="b-steel ma-b"><h2 class="display">Commercial</h2><div class="ma-cols">{tall}</div></div>
+<div class="b-pine ma-h"><h2 class="display">Residential</h2>{menu_list(homes)}</div></div>
 <div class="ma-a"><h2 class="display">Areas</h2>{menu_list(AREAS)}<div class="ma-end"><a href="/areas">All towns we serve</a><a href="/about">About</a><a href="/blog/">Articles</a><a class="ma-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><a class="btn ma-tel" href="/contact">Free walkthrough</a></div></div></nav></header>"""
 
 
 def footer():
-    pond = "washing, suites and stormwater ponds" if "/services/stormwater-pond-maintenance" in EXIST else "washing and suites"
-    quick = [("/services/apartment-turns", "Apartment turns"), ("/services/commercial-handyman", "Small repairs"), ("/commercial/", "All building services"),
-             ("/services/crawl-space-encapsulation", "Crawl space encapsulation"), ("/services/deck-building", "Deck building"),
-             ("/services", "All home services"), ("/blog/", "Articles"), ("/about", "About")]
+    quick = [("/commercial/", "Commercial services"), ("/services", "Residential services"), ("/services/commercial-handyman", "Commercial small repairs"),
+             ("/services/commercial-door-repair", "Commercial door repair"), ("/services/roof-repair", "Roof repair"), ("/services/deck-building", "Deck building"),
+             ("/blog/", "Articles"), ("/about", "About")]
     q = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' for u, n in quick)
     a = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' if u in EXIST else f"<li><span>{n}</span></li>" for u, n in AREAS)
     return f"""<footer class="footer dark"><div class="wrap foot"><div>{LOGO}
-<p>Sterling Blue Construction looks after apartments, offices, shops and associations: turns, repairs, {pond}. For homeowners, crawl spaces, porches and decks. Raleigh, Durham and the towns around them.</p></div>
+<p>Sterling Blue Construction repairs and maintains apartments, offices, shops and restaurants. For homeowners, roofing, decks, crawl spaces, painting and renovations. Raleigh, Durham and the towns around them.</p></div>
 <ul class="foot-quick">{q}</ul>
 <div><a class="display link foot-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><p>Monday to Friday, 8 am to 6 pm.<br>Closed Saturday and Sunday.</p><ul class="foot-towns">{a}</ul></div></div>
 <div class="wrap foot-end"><p>&copy; 2026 Sterling Blue Construction LLC</p></div></footer>

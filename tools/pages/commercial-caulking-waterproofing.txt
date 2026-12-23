@@ -51,7 +51,7 @@ x Parking decks
 x Brick that is bulging or cracked in steps, which needs an engineer to look first
 ---
 Q: Can you do only the one leaking window?
-A: Yes. If the ones beside it are the same age, we will show you their condition, because the ladder or lift is already there.
+A: Yes, unless <a href="/services/storefront-glass-repair">the glass itself has failed</a>. If the ones beside it are the same age, we will show you their condition, because the ladder or lift is already there.
 Q: How long will new sealant last?
 A: It depends on the product, the sun and how much the wall moves. We write the product name on the invoice so you can look up what its maker says and match it later.
 Q: Will it match the wall?

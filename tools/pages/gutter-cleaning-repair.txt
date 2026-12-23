@@ -1,0 +1,51 @@
+path: /services/gutter-cleaning-repair
+crumb: Gutter cleaning and repair
+title: Gutter Cleaning in Raleigh, NC | Repairs Done Too
+desc: Gutters scooped, downspouts flushed, loose hangers and leaking seams fixed, with photos from the ladder. Free estimate. Call (919) 704-7447.
+h1: Gutter cleaning in Raleigh, with the repairs done too
+lede: Water is coming over the front like a curtain, and there is a small oak tree growing by the chimney. We empty the gutters, run water through them and fix what made them fail.
+service: Gutter cleaning and repair
+photos: one gutter full, empty and with water running through it
+req: Where does it spill over?
+reqtext: Tell us how many floors, what trees hang over the house, and which corner gets wet.
+---
+=== The sum nobody does
+One inch of rain on 1,000 square feet of roof is about 620 gallons. The Raleigh and Durham airport normally gets <a href="https://www.weather.gov/media/rah/climate/RDU_DailyClimateNormals.pdf">about 46 inches a year</a>. That comes to more than 28,000 gallons for each 1,000 square feet of roof, all trying to leave through a few small pipes. When one of them is blocked, the water lands beside your foundation instead.
+
+=== Watch it in the rain
+Stand at a window with your phone during a good shower. Where the water goes tells us what to bring.
+| What the water does | What is likely wrong |
+| Pours over in one place | A clog, or the gutter sags there |
+| Pours over along the whole front | The downspout is blocked, or there are too few |
+| Drips from a corner between storms | The seam has opened |
+| Runs behind the gutter | It has pulled away, or the metal edge under the shingles is missing |
+| Shoots past the gutter from a valley | Too much water in one spot. It needs a splash guard or a bigger downspout |
+| Pools by the wall | The pipe ends too close to the house |
+
+=== What we do on a visit
+1. Scoop. | By hand and into a bag, not blown across your beds and cars.
+2. Flush. | Water goes through every downspout until it runs clear at the bottom.
+3. Fix. | Tighten or add hangers, seal seams, put elbows back, straighten the slope.
+4. Show. | Photos from the ladder, along with any shingle or flashing trouble we can see from there.
+
+=== How a gutter should be set up
+The energy department's building guide calls for <a href="https://basc.pnnl.gov/resource-guides/gutters-and-downspouts">a fall of at least 1/16 inch for every foot, and a downspout every 20 to 50 feet</a>. The water should come out at least 5 feet from the house. Go outside and check that last one. A splash block tight against the brick is not 5 feet, and it is the cheapest thing on this page to put right.
+If water still sits in the yard once the pipes are longer, look at <a href="/services/yard-drainage">yard drainage</a>. If it has been going under the house for years, have someone read the damp in the <a href="/services/crawl-space-encapsulation">crawl space</a>, but do the gutters first. They cost a lot less.
+
+=== [fact] Raleigh changed its leaf rules in 2026
+The truck that sucked up loose leaves is gone. Since September 8, 2026, the city collects <a href="https://raleighnc.gov/landfill-and-reuse/services/leaf-collection-options">leaves with the weekly yard waste</a>: in the cart, plus up to 15 bags beside it. What comes out of your gutters goes the same way, never into the street or a storm drain. Tell us if you would like it bagged at the curb or hauled off.
+
+=== When to book it
+Once in late fall, after the last oak lets go, does most of the work. If you live under pines, plan on another look, because needles drop at odd times and lie flat over the outlets. Spring brings oak strings and pollen that pack like felt. A house with no trees near it may need very little. We will tell you if you called too soon.
+
+=== When it is not worth cleaning
+Gutters that are split, crushed or full of old patches are better replaced in that section. If the board behind them is rotted, new screws won't hold, and we don't repair fascia or soffit. That has to be done before we hang anything on it. Overflow that has already stained the wall may need <a href="/services/house-pressure-washing">a wash</a>, and peeling boards want <a href="/services/house-painting">paint</a>. If the stain is on a ceiling inside, start with <a href="/services/roof-repair">roof repair</a>.
+---
+Q: Should I buy gutter guards?
+A: They cut down on scooping, but they don't end it. Pine needles and grit still collect on top, and somebody has to clear them. Ask how a guard comes off for cleaning before you pay for it.
+Q: Do I need to be home?
+A: Not if we can reach every side of the house and an outdoor tap. Unlock the gate and keep the dog in.
+Q: Can I do it myself?
+A: On one floor with firm, level ground, many people do. Have someone hold the ladder, don't lean it on the gutter, and look for power lines before you raise it. Two floors or a slope is a good reason to call.
+Q: What drives the price?
+A: Height, length, how packed they are and how hard it is to set a ladder. Repairs are listed apart from cleaning, so you can say yes to one and not the other.

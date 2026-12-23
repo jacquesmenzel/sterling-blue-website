@@ -1,0 +1,49 @@
+path: /services/attic-insulation
+crumb: Attic insulation
+title: Attic Insulation in Raleigh, NC | Seal First, Then Insulate
+desc: Hot upstairs and thin fluff in the attic? We measure it, seal the leaks and add what is missing. Free look. Call (919) 704-7447.
+h1: Attic insulation in Raleigh and Durham
+lede: The upstairs is ten steps higher and feels like another state. Take a ruler up the attic ladder. Two minutes will tell you whether to call us.
+service: Attic insulation and air sealing
+photos: one attic with a ruler in it, before and after
+req: What did the ruler say?
+reqtext: Tell us the depth in inches, the color, and whether you can see the tops of the wood joists.
+---
+=== [diagram] What good looks like
+<svg viewBox="0 0 360 220" role="img" aria-label="Cross section of an attic floor with deep insulation, a clear air path at the eave, a ruler and a sealed hole"><path class="l" d="M8 168L250 12l102 66"/><path class="l" d="M8 176h344"/><path class="p" d="M58 100h290v68H58z"/><path class="a" d="M26 164L58 142v-44l60-36v8L66 104v64H26z"/><path class="s" d="M100 148h14v28h-14zM180 148h14v28h-14zM260 148h14v28h-14z"/><path class="l" d="M222 70h12v98h-12zM222 84h6M222 98h6M222 112h6M222 126h6M222 140h6M222 154h6"/><path class="a" d="M308 166h18v14h-18z"/><g class="c"><circle cx="146" cy="122" r="12"/><circle cx="58" cy="74" r="12"/><circle cx="252" cy="82" r="12"/><circle cx="317" cy="198" r="12"/></g><g class="n"><text x="146" y="126">1</text><text x="58" y="78">2</text><text x="252" y="86">3</text><text x="317" y="202">4</text></g></svg>
+<ol class="legend"><li><b>Even depth,</b> high enough to bury the joists.</li><li><b>Clear path</b> for outside air at the edge, so vents aren't smothered.</li><li><b>A ruler</b> left standing in it, so you can check the depth yourself.</li><li><b>Sealed holes</b> where pipes and wires come up, done before the insulation.</li></ol>
+
+=== How much should you have?
+Energy Star gives its advice by climate zone. The 2021 map <a href="https://www.osti.gov/servlets/purl/1893981">puts Wake, Durham and Johnston counties in zone 3</a>. Some older charts still show Wake and Durham in zone 4, which asks for more.
+| Your attic now | Zone 3 advice | Zone 4 advice |
+| No insulation | R49 | R60 |
+| 3 to 4 inches already there | Add R38 | Add R49 |
+Source: <a href="https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values">Energy Star's table for existing homes</a>. R is how well it slows heat, and more is better. If you can see the tops of the joists, you are short.
+
+=== Seal it before you bury it
+Insulation slows heat, but air blows right through the loose kind. The government's advice is <a href="https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project">to seal the attic floor first</a> and insulate second. The worst holes are big ones: above dropped ceilings, around pipes and flues, and the hatch itself. Dirty gray streaks in old fluff show where air has been coming through. We close those while we can still see them.
+
+=== [fact] Stop if you see any of these
+- **Pebbles, shiny and gray brown or silver gold.** That may be vermiculite. The EPA says to <a href="https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation">assume it is contaminated with asbestos and leave it alone</a>. We won't work in that attic until trained people have dealt with it.
+- **Old wires on white china knobs.** They can be <a href="https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project">a fire hazard when insulation touches them</a>. A licensed electrician comes first.
+- **Can lights not marked IC.** Insulation has to <a href="https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project">stay at least 3 inches away</a>, because of the heat.
+- **A bath fan or dryer that blows into the attic.** That air has to go outdoors before anything gets covered.
+- **Dark, damp or soft wood.** Look for a leak and start with <a href="/services/roof-repair">roof repair</a>.
+
+=== Your receipt is protected by law
+A federal rule says the installer must <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-460/section-460.17">give you a contract or receipt that shows what went in</a>. For blown insulation it has to list the area covered, the thickness on day one, the thickness after settling, the R value and the number of bags. Hold on to it. It is also the easiest way to compare two bids: ask both for the bag count.
+
+=== Rebate, yes. Tax credit, no
+If Duke Energy is your power company, it lists <a href="https://www.duke-energy.com/home/products/home-energy-improvement/attic-insulation-upgrade">attic rebates of up to $800</a> for houses that start at R19 or less and end at R38 or more. You need its free home energy check first, and the work has to be done by a contractor on its approved list. If the rebate matters to you, ask whether the company is on that list before you sign. The federal credit covered insulation put in <a href="https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit">through December 31, 2025</a>.
+
+=== Attic, or somewhere else?
+Hot upstairs points up. Cold floors point down, to <a href="/services/crawl-space-insulation">crawl space insulation</a>. Chilly only beside the glass? Read about <a href="/services/window-replacement">window replacement</a>. If boxes cover the attic floor, clear them first, because we can't insulate under them. We don't work on ducts, heating or air conditioning, but we will tell you if we see a duct that has come apart.
+---
+Q: Do you have to take the old insulation out?
+A: Usually not. New can go over old if it is dry and clean. It should come out if it is wet, full of droppings, or in the way of sealing.
+Q: Batts or blown?
+A: Blown fills odd corners and goes over old material well. Batts are neat in an open attic with even spaces. Badly cut batts leave gaps, so ask to see the finished floor.
+Q: Can I still store things up there?
+A: Yes, on a raised platform. Boards laid flat on deep insulation crush it, and crushed insulation does less. Tell us how much floor you need.
+Q: Will it save me money?
+A: It should help most if you have very little now. We won't quote you a percentage, because it depends on the house and how you live in it.

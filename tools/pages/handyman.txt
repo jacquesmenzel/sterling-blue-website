@@ -1,0 +1,62 @@
+path: /services/handyman
+crumb: Handyman
+title: Home Handyman in Raleigh, NC | One Call, Whole List
+desc: Shelves, TVs, doors that stick, blinds, grab bars, caulk and trim for homes in Raleigh and Durham. Free walkthrough and estimate. Call (919) 704-7447.
+h1: Home handyman in Raleigh for the list on your fridge
+lede: The towel bar fell off again, the bedroom door won't latch and the new shelves are still in the box. None of it is worth a day off work. All of it together is worth one phone call.
+service: Handyman services for homes
+photos: one home's list, with each item before and after
+req: What is on the list?
+reqtext: Type it the way you would say it. Mark the one that annoys you most.
+---
+=== [paper] Walk the house with this
+<dl class="paper">
+<div><dt>Front door</dt><dd>Does it latch without a shove? Can you see daylight around it?</dd></div>
+<div><dt>Kitchen</dt><dd>Crooked cabinet doors, drawers that jump the track, cracked caulk at the sink</dd></div>
+<div><dt>Bathrooms</dt><dd>Loose towel bars, black caulk, a spot that needs a grab bar</dd></div>
+<div><dt>Bedrooms</dt><dd>Doors that rub, blinds that won't stay up, closet rods that sag</dd></div>
+<div><dt>Hall</dt><dd>Date on the back of each smoke alarm</dd></div>
+<div><dt>Garage</dt><dd>Shelves, hooks and anything still in its box</dd></div>
+</dl>
+
+=== Ten minutes, or half a day?
+From the outside these look alike. Knowing which is which helps you plan.
+| On your list | Usually quick when | Slower when |
+| Door that sticks | A hinge screw has worked loose | The frame has moved and the door needs trimming and paint |
+| Towel bar on the floor | We can move it over to a stud | The holes are torn open and need patching first |
+| Hanging a TV | There are studs and an outlet where you want it | The wall is brick, or you want the wires hidden |
+| New caulk at the tub | The old bead peels off clean | There are three old layers under it |
+| Blinds | They fit inside the window | The wall above is all metal corner and drywall |
+
+=== When a small thing is a clue
+A door that suddenly sticks on the first floor can mean the floor under it has dropped. Check the <a href="/services/crawl-space-encapsulation">crawl space</a> before anyone planes the door. Caulk that splits in the same corner twice is telling you something moves. A brown ring on the ceiling needs a <a href="/services/roof-repair">roof repair</a> before it needs paint. We would sooner point that out than fix the same thing again next spring.
+
+=== [fact] Look at the date on your smoke alarms
+The U.S. Fire Administration says to <a href="https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/">replace the whole alarm 10 years from the date it was made</a>, and to put one inside every bedroom, outside each sleeping area and on every level. We can swap the battery kind while we are there with a ladder. Alarms wired into the house are electrical work.
+
+=== What North Carolina keeps for licensed people
+Anyone who installs or repairs <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-43.html">electric wiring, devices or equipment as a business needs an electrical license</a>. That takes in lights, switches and outlets, so be careful with a handyman who offers to swap them on the side. New pipes and moved drains belong to a licensed plumber. And a job of $40,000 or more needs a <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html">licensed general contractor</a>. Your towel bar is safe.
+
+=== What we do
+- Hang shelves, mirrors, TVs, curtain rods and heavy pictures
+- Adjust doors, latches, hinges, cabinet doors and drawers
+- Fit grab bars into studs or solid blocking, never into drywall alone
+- Cut out old caulk and run new at tubs, sinks and windows
+- Repair inside trim, closet shelving and weatherstrip
+- Put together furniture, and fasten tall pieces to the wall
+
+=== When it is bigger than the list
+One hole behind a door knob fits in a handyman visit. A ceiling full of cracks is <a href="/services/drywall-repair">drywall repair</a>. A door that is split, or hung in a frame that has moved, may need <a href="/services/door-installation">replacing</a>. Touching up a hallway is quick, but three rooms belong with <a href="/services/house-painting">house painting</a>. A garage you can't walk through has to be cleared before we can reach the wall. If the list is for an office or a shop, see our <a href="/services/commercial-handyman">commercial handyman</a> page.
+Outside, we don't take on railings, stairs, balconies or rotted wood.
+
+=== How to spend less
+Buy the fixtures first, and open the boxes to check that every part is there. Put everything in one room. Clear the floor below each spot. Then add the small things you had given up on, because the trip is already paid for.
+---
+Q: Is one small job enough to call about?
+A: Yes, though you get more for your money with five. The estimate is free either way, and we tell you if there is a minimum before you agree to anything.
+Q: Do I need to be home?
+A: Be there at the start so we can walk the list together. After that it is up to you, as long as we can reach you with a question.
+Q: Can you hang something heavy where there is no stud?
+A: Often, with an anchor rated for the weight. For a big TV or a grab bar we would open the wall and add wood behind it. Send a photo of the wall and the weight printed on the box.
+Q: I bought the wrong part. Now what?
+A: Keep the receipt and show us. If it can't be made to work, you will know what to order before the visit.

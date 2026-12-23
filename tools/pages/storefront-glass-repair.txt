@@ -1,0 +1,57 @@
+path: /services/storefront-glass-repair
+crumb: Storefront glass
+title: Storefront Glass Repair in Raleigh and Durham, NC
+desc: Cracked shop windows, broken door glass and foggy double panes measured, ordered and replaced. Free walkthrough and estimate. Call (919) 704-7447.
+h1: Storefront glass repair and replacement
+lede: You came in to a crack across the front window, or to glass on the floor. Block off the area, take one photo from outside and call. We will get to the measurements next.
+service: Storefront glass repair and replacement
+photos: one storefront pane before, boarded and replaced
+req: Which piece of glass is it?
+reqtext: Door or window, rough size, and whether the opening is safe and closed right now.
+---
+=== The first ten minutes
+Keep customers and staff away from both sides of the pane. A cracked sheet can hang in its frame for days and then let go when a truck rolls by.
+Wear shoes and heavy gloves, and sweep up only what is already on the floor. Do not pull loose pieces from the frame. If it was a break in, ask the police before you clean anything. Then take three photos: the whole front, the break up close and the corner of the pane.
+
+=== [fact] Door glass has to be safety glass
+Federal rules cover <a href="https://www.law.cornell.edu/cfr/text/16/1201.1">glass used in doors</a>, including the ones in shops, schools and restaurants. It has to be made to lower the chance of serious injury when a person falls into it. So a piece of plain window glass cut to fit your door is not a repair.
+Building rules can ask for safety glass in other places too, such as large panes close to the floor or beside a door.
+
+=== Know your glass by how it broke
+| How it broke | What it was | Can it be cut to size later? |
+| Long, sharp pieces like knives | Plain glass | Yes |
+| A pile of small cubes | Tempered glass | No. It is made to size, then heated |
+| Cracked all over but still in one sheet | Laminated glass, with plastic in the middle | Often |
+| Cracked around a wire grid | Wired glass, sometimes there because of fire rules | Ask before replacing it |
+| Not broken, just cloudy inside | A sealed double pane that has lost its seal | No, the whole unit is replaced |
+
+=== Why it takes two visits
+Most people expect a new pane the same day. For tempered glass that is rarely possible. By the federal definition, it <a href="https://www.law.cornell.edu/cfr/text/16/1201.2">can't be cut, drilled or ground after it is treated</a> without breaking. It has to be measured, ordered and made.
+1. Make it safe. | Loose glass comes out and the opening is closed with a panel cut to fit.
+2. Measure. | Width, height, thickness, tint and how deep the frame grips it. A quarter inch wrong means starting over.
+3. Order. | You approve the price and the tint before anything is made.
+4. Set the glass. | Old sealant is cleaned out, the pane sits on small blocks, and the seals go back in.
+5. Clean and check. | We look for daylight at the edges and show you where not to scrape.
+
+=== What the price depends on
+Size is only the start. Thickness, tint, coatings, polished edges and holes for door handles all add to it. A pane behind built in shelves takes longer than one you can walk up to. Lettering and window film are lost with the old glass, so ask your sign company for a quote at the same time.
+Check your lease too. Some leases make the tenant responsible for storefront glass, and some insurance policies have a separate line for it.
+
+=== Is it the glass or the frame?
+A pane that cracks from the same corner twice is being squeezed. The frame may be bent, or the building may have moved. A door that drags can crack its own glass, so we look at the hinges as well, and our <a href="/services/commercial-door-repair">commercial door page</a> explains what a dragging door means. If rain comes in and the glass is whole, the joints around the frame are the place to start, which is <a href="/services/commercial-caulking-waterproofing">caulking work</a>.
+
+=== Other glass
+Keep a new pane looking new with the advice on our <a href="/services/commercial-window-cleaning">window cleaning page</a>. If cars park nose first at your window, read about <a href="/services/commercial-fence-gate-repair">bollards</a> before you pay for the same pane again. For windows in a house, go to <a href="/services/window-replacement">window replacement</a>.
+x Automatic sliding doors
+x Glass above the reach of a ladder
+x Car glass, mirrors and shower doors
+x Fire rated glass without its original paperwork
+---
+Q: Can a crack be repaired instead?
+A: A chip sometimes. A crack that runs to the edge, no. It weakens the whole pane and it will keep growing.
+Q: Can we just tape it?
+A: Tape helps hold small pieces while you wait. It does not make the pane safe. Keep the area blocked off.
+Q: Can you match our tint?
+A: Close, if we have a piece or can see the pane beside it. Older tints may no longer be made, and next to a sun faded pane a new one can look different.
+Q: Our double pane window is foggy. Is that urgent?
+A: No. It means the seal has failed. It is ugly and it insulates less, but it won't fall out. Group several together and do them in one order.

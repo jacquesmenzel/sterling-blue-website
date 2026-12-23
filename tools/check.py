@@ -3,8 +3,7 @@
 
     python3 tools/check.py                              the files
     python3 tools/check.py --url http://localhost:8788  also ask a running local server for every address
-    python3 tools/check.py --need-links                 fail when a service page gets under 2 in-sentence links
-                                                        (or set NEED_LINKS = True below to make it permanent)
+A service page needs at least 2 links from inside sentences on other pages (NEED_LINKS below).
 """
 import html
 import json
@@ -17,7 +16,7 @@ from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sterlingblueconstruction.com"
-NEED_LINKS = False
+NEED_LINKS = True
 
 # Every address in the sitemap before the December 2026 redesign. They must answer forever.
 OLD = """/ /commercial/ /services/commercial-handyman /services/commercial-door-repair /services/commercial-painting
@@ -36,12 +35,12 @@ BANNED = [
     r"\bwe are licensed\b", r"we.re licensed", r"\bbonded\b", r"\bour (license|insurance)\b", r"years in business", r"years of experience", r"since (19|20)\d\d, we",
     r"guarantee", r"satisfaction", r"\b911\b", r"\btestimonial", r"five.star", r"5.star", r"top.rated", r"of our clients",
     r"charge to come out", r"\billustrations?\b", r"stock (photo|picture|image)", r"(sample|example) (photo|picture|image)", r"not our work",
-    r"photos? (to come|coming)", r"our (recent|finished|completed) (work|deck|job)", r"use the chat", r"\blive chat\b", r"chat with us", r"lorem ipsum", r"\{\{", r"\bundefined\b",
+    r"photos? (to come|coming)", r"our (recent|finished|completed) (work|deck|job)", r"use the chat", r"\blive chat\b", r"chat with us", r"junk.removal", r"\bwe have (built|fixed|installed|repaired|replaced)\b", r"we.ve (built|fixed|installed|repaired|replaced|done|seen)", r"our past", r"we are certified", r"handyman is a better", r"lorem ipsum", r"\{\{", r"\bundefined\b",
 ]
 # Work we never offer. Allowed in a "not offered" list, or in a sentence listed here that says no or states a plain fact.
 NOT_OFFERED = r"balcon|\brailings?\b|\bstairs?\b|\bwood repair\b|deck repair"
 NOT_OFFERED_OK = ["we don't take on separate stair, railing or balcony jobs", "Exterior wood repair is not part of this service",
-                  "stairwells", "Steps, railings and platforms", "Occupied apartment balconies and patios"]
+                  "stairwells", "Steps, railings and platforms", "we don't take on railings, stairs, balconies or rotted wood", "We don't build separate stairs, railings or balconies", "Occupied apartment balconies and patios"]
 DASHES_OK = {"/blog/composite-vs-wood-decking"}  # its words are kept as they are
 INDEXES = {"/", "/commercial/", "/services", "/areas", "/blog/"}
 

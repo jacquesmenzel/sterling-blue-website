@@ -38,14 +38,14 @@ Walk the space the day the keys come back. These are the items that get missed a
 - Every door: closer, latch, lock and stop
 - Restroom latches, dispensers and mirrors
 - Bulbs, blinds and the thermostat cover
-We can price it as a list, so you can strike the lines the new tenant will demolish anyway. Details are under <a href="/services/commercial-painting">painting</a>, <a href="/services/commercial-flooring">flooring</a> and <a href="/services/commercial-door-repair">doors</a>.
+We can price it as a list, so you can strike the lines the new tenant will <a href="/services/interior-demolition">demolish anyway</a>. Details are under <a href="/services/commercial-painting">painting</a>, <a href="/services/commercial-flooring">flooring</a> and <a href="/services/commercial-door-repair">doors</a>.
 
 === [split] Something to show the owner
 An owner who hasn't seen the building in a year reads "door repair" and wonders why it cost that much. Our notes say it in full: the hinge screws had pulled out of the frame, the frame was rebuilt, longer screws were set and the latch was adjusted. Forward it as it is.
 
 === Repeat problems
 If the same door is on its third work order, patching it is costing more than replacing it. We will tell you so and give both prices.
-Some managers like a walk of each property every quarter, with a short photo list sorted into "now," "this year" and "watch." Ask about it once we have done a few jobs together.
+Some managers like a walk of each property every quarter, <a href="/services/stormwater-pond-maintenance">pond and drains</a> included, with a short photo list sorted into "now," "this year" and "watch." Ask about it once we have done a few jobs together.
 Walk the outside at the same time. Faded lines and potholes go under <a href="/services/parking-lot-striping-repair">parking lots</a>, a washed out bank under <a href="/services/erosion-control">erosion control</a>, and worn swings or thin mulch under <a href="/services/playground-repair">playground repair</a>.
 Before any of this, your accounting team may want paperwork. Send them to <a href="/commercial/vendor-information">vendor information</a>.
 ---

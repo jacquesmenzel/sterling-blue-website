@@ -1,0 +1,55 @@
+path: /services/drywall-repair
+crumb: Drywall repair
+title: Home Drywall Repair in Raleigh, NC | Holes and Cracks
+desc: Doorknob holes, ceiling stains, nail pops and cracks fixed and made ready for paint in your home. Free walkthrough and estimate. Call (919) 704-7447.
+h1: Home drywall repair in Raleigh and Durham
+lede: A hole is easy. A crack that keeps coming back is a message. We fix both, and we tell you when the wall isn't the real problem.
+service: Home drywall repair
+photos: one ceiling and one wall, from damage to finished paint
+req: What happened to the wall?
+reqtext: Send a photo from across the room, one up close, and tell us what is on the other side.
+---
+=== Read the damage
+| What you see | What it usually means | What we do |
+| Small round bumps in a row | Nail pops. The framing dried and moved | Add screws, set the nail, coat and sand |
+| Straight crack along a seam | The tape has let go | Cut out the loose tape and tape it again |
+| Diagonal crack from a door corner | The wall is moving a little | Watch it first, then tape and coat |
+| Brown ring on the ceiling | Water, now or years ago | Find out which before closing anything |
+| Ceiling that sags or feels soft | Wet or loose board | Keep out of the room until it is looked at |
+| Long crack between wall and ceiling that opens in winter | Roof framing that moves with the seasons | A flexible joint. Plain mud will crack again |
+
+=== When the crack comes back
+Draw a pencil line across the end of the crack and write the date. Check in a month. If it has grown past the line, or if doors nearby have started to stick, the trouble may be under the floor. In this area that often means a damp crawl space, so we look at whether <a href="/services/crawl-space-encapsulation">the crawl space needs drying out</a> before we make your wall pretty. A crack you could slide a coin into, or one that runs through brick outside as well, needs an engineer first.
+
+=== [fact] Wet drywall has a clock on it
+The EPA says that if wet materials are dried <a href="https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home">within 24 to 48 hours</a>, in most cases mold will not grow. After that the odds change. Turn off the water if it is a pipe, then get air moving.
+Next comes the source. A licensed plumber fixes a pipe. If the stain grows when it rains, start with <a href="/services/roof-repair">roof repair</a>. If it sits below an outside corner, check for <a href="/services/gutter-cleaning-repair">gutters that spill over</a>. We close the ceiling when the board and the wood behind it are dry, not before.
+
+=== Older house? Ask before you sand
+Two things can hide in an old wall, and sanding spreads both.
+- **Asbestos.** The state lists <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos-hazard-management/renovating-your-home-what-know-about-asbestos">joint compound and textured ceilings</a> among the places it is found in homes, and says testing should come before planned renovation. If you have a bumpy ceiling, read about <a href="/services/popcorn-ceiling-removal">popcorn ceiling removal</a> before anyone scrapes a test patch.
+- **Lead paint.** In homes built before 1978, federal rules say anyone paid to disturb painted surfaces <a href="https://www.epa.gov/lead/lead-renovation-repair-and-painting-program">must be certified in lead safe work</a>.
+Tell us the year the house was built when you call.
+
+=== Why you can still see some patches
+Light. A lamp shining along a wall, or a big window at the end of a hall, shows every ridge. National Gypsum, which makes the board, describes <a href="https://nationalgypsum.com/ngconnects/blog/building-knowledge/level-4-vs-level-5-drywall-finish-differences">two finish levels that matter at home</a>. Level 4 suits flat paint and ordinary light. Level 5 adds a thin coat over the whole surface, for strong side light, shiny paint or dark colors.
+So we look at your windows and ask about the paint before we price a patch.
+
+=== How a visit goes
+1. Cover up. | Floors, furniture and the doorway. Dust gets everywhere if you let it.
+2. Cut to something solid. | Loose edges and soft board come out.
+3. Back it, tape it, coat it. | Thin coats, dried between. Small holes may take one trip. Bigger ones need a second.
+4. Match the texture. | We try it on a scrap first.
+5. Prime. | Bare mud soaks up paint and leaves a dull spot if this step is skipped.
+We can stop at primer or go on to paint. For whole rooms, see <a href="/services/house-painting">house painting</a>.
+
+=== Save money with a list
+The first patch pays for the trip, the setup and the drying time. Walk through the house with a roll of tape and mark every dent, pop and old anchor hole. Add the loose doorknob that made the hole, or it will make another. Small things like that fit a <a href="/services/handyman">handyman visit</a>. For an office or a shop, use our <a href="/services/commercial-drywall-repair">commercial drywall page</a>.
+We don't remove mold or asbestos. If we find something that looks like either, we stop and show you.
+---
+Q: Do you paint the patch?
+A: Yes, if you want. Leftover paint helps, but it may have faded on the wall. The safest match is to paint from corner to corner.
+Q: Is a brown stain always an active leak?
+A: No. Trace its edge in pencil and check after the next hard rain. A stain that stays inside the line may be old. It still needs a stain blocking primer, or it will bleed through new paint.
+Q: Can you fix a plaster wall?
+A: Small areas, often. If the plaster has come loose from the wood strips behind it, a new layer of board may be the better buy. Knock on it. A hollow sound means loose.

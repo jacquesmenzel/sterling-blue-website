@@ -15,7 +15,7 @@ reqtext: Tell us the surfaces, the worst stain and where the nearest outdoor spi
 That order follows Raleigh's guidance. The city tells professionals to <a href="https://raleighnc.gov/stormwater/services/spot-report-and-stop-water-pollution/detergents-and-soaps">sweep first, skip soaps and chemicals on pavement, and collect the wash water</a>. Where it can't be collected, the city points to a drain seal, filter sock or similar method.
 
 === [fact] Why you should ask every bidder about this
-It can come back to the customer. Carrboro says a business that hires a washing contractor <a href="https://www.carrboronc.gov/2537/Outdoor-Washing">may be subject to enforcement</a> if that contractor dumps wastewater into the storm system. Rules differ between towns. Get the plan in writing whichever company you use.
+It can come back to the customer. Carrboro says a business that hires a washing contractor <a href="https://www.carrboronc.gov/2537/Outdoor-Washing">may be subject to enforcement</a> if that contractor dumps wastewater into the storm system. Rules differ between towns. Get the plan in writing whichever company you use. If your drains run to a pond on the property, that dirt is also your problem at <a href="/services/stormwater-pond-maintenance">report time</a>.
 
 === Surface by surface
 | Surface | How it is washed | What to expect |
@@ -26,7 +26,7 @@ It can come back to the customer. Carrboro says a business that hires a washing 
 | Brick | Low to moderate pressure | Soft mortar is left alone |
 
 === Hours and water
-Store and restaurant walks are best done early, before the first customer. Pads are done right after a pickup, when the container is empty and can be rolled. Evening and weekend visits are by appointment.
+Store and restaurant walks are best done early, before the first customer, with <a href="/services/commercial-window-cleaning">the windows cleaned</a> after the walls and walks are rinsed. Pads are done right after a pickup, when the container is empty and can be rolled. That is also the time to look at <a href="/services/commercial-fence-gate-repair">a dumpster gate that drags</a>. Evening and weekend visits are by appointment.
 Most jobs use your outdoor spigot. If it is locked, shut off for winter or on a tenant's meter, tell us in advance.
 
 === Once, or on a schedule
@@ -35,10 +35,10 @@ Every visit ends with photos of what was washed, along with anything we saw that
 
 === What is not included
 x Washing roofs, and work that needs a lift
-x Windows
+x Windows, which are priced as <a href="/services/commercial-window-cleaning">window cleaning</a>
 x Oil that has soaked into asphalt. For lines, cracks and potholes, see <a href="/services/parking-lot-striping-repair">parking lots</a>
 x Occupied apartment balconies and patios
-Housing is a different job with different notice. See <a href="/services/apartment-pressure-washing">apartment pressure washing</a>. We also cover the rest of the building for <a href="/commercial/retail-stores">stores</a>, <a href="/commercial/restaurants">restaurants</a> and <a href="/commercial/property-managers">property managers</a>.
+Apartments are a different job with different notice, and a single home has its own page for <a href="/services/house-pressure-washing">house pressure washing</a>. See <a href="/services/apartment-pressure-washing">apartment pressure washing</a>. We also cover the rest of the building for <a href="/commercial/retail-stores">stores</a>, <a href="/commercial/restaurants">restaurants</a> and <a href="/commercial/property-managers">property managers</a>.
 ---
 Q: Will washing damage our building?
 A: It can, if someone uses high pressure on the wrong surface. It scars wood, cuts mortar and drives water behind siding. That is why walls get low pressure and a test spot.

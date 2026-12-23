@@ -1,0 +1,58 @@
+path: /services/bathroom-remodeling
+crumb: Bathroom remodeling
+title: Bathroom Remodel in Raleigh, NC | Tubs, Showers, Tile
+desc: Tub to shower changes, new tile, floors, vanities and fans for Raleigh and Durham homes. Know what needs a permit first. Free walkthrough. (919) 704-7447.
+h1: Bathroom remodeling in Raleigh and Durham
+lede: You will look at the tile every day. What keeps the room alive is the part behind it. We plan the waterproofing, the fan and the order of work before anyone picks a color.
+service: Bathroom remodeling
+photos: one bathroom before, with the waterproofing showing, and finished
+req: What bothers you about the bathroom?
+reqtext: Tell us the size, the year the house was built, whether it is your only bathroom and what is under it.
+---
+=== [diagram] Behind the tile
+<svg viewBox="0 0 360 210" role="img" aria-label="Layers of a shower wall from the wood studs to the tile"><rect class="p" x="10" y="20" width="60" height="170"/><path class="g" d="M26 20v170M44 20v170M58 20v170"/><rect class="p2" x="82" y="20" width="56" height="170"/><rect class="a" x="150" y="20" width="14" height="170"/><rect class="s" x="176" y="20" width="26" height="170"/><path class="p2" d="M214 20h56v50h-56zM214 76h56v50h-56zM214 132h56v58h-56z"/><path class="g" d="M300 30v24M314 40v24M328 28v24M300 80v24M314 92v24M328 82v24M300 136v24M314 146v24"/><g class="c"><circle cx="40" cy="105" r="12"/><circle cx="110" cy="105" r="12"/><circle cx="157" cy="60" r="12"/><circle cx="189" cy="140" r="12"/><circle cx="242" cy="101" r="12"/></g><g class="n"><text x="40" y="109">1</text><text x="110" y="109">2</text><text x="157" y="64">3</text><text x="189" y="144">4</text><text x="242" y="105">5</text></g></svg>
+<ol class="legend"><li><b>Studs.</b> Checked for rot, and blocked where a grab bar may go.</li><li><b>Tile backer.</b> Made for wet walls. Ordinary drywall is not.</li><li><b>Waterproof layer.</b> The part that keeps the house dry.</li><li><b>Mortar.</b> Holds the tile up.</li><li><b>Tile and grout.</b> What you see.</li></ol>
+The Ceramic Tile Education Foundation calls it <a href="https://www.ceramictilefoundation.org/blog/installing-tile-in-wet-areas">a misconception that tile is waterproof</a>. Some makers put the waterproof layer behind the backer or build it in. Ask any bidder where theirs is.
+
+=== What needs a permit?
+State law <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">spells this out for homes</a>. In plain words:
+| Your plan | Permit? |
+| New vanity, toilet or tub in the same place, same size | Not usually, if the whole job is $40,000 or less |
+| New tile, floor or paint | Not usually, same limit |
+| Moving the toilet, or a drain in a new place | Yes |
+| A new outlet, a new light or a fan where there was none | Yes |
+| Taking out a wall that holds something up | Yes |
+| Any job over $40,000 | Yes |
+When a permit is needed for plumbing or wiring, the same law says it can only be issued to someone licensed for that work. A licensed plumber and a licensed electrician do those parts, and the price shows them as separate lines.
+
+=== Tub, shower or both?
+A walk in shower is easier on the knees and easier to clean. A tub is easier for small children, and some buyers want at least one in the house. If you have two bathrooms, keep one tub. If you have one, think about who will use it in ten years.
+Changing a tub to a shower often means moving or enlarging the drain. That takes the job from the second row of the table to the third, so decide early.
+
+=== The fan is not a detail
+Steam that stays in the room peels paint and feeds mold. The national model code asks for a fan that moves <a href="https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans">at least 50 cubic feet of air a minute, or 20 if it runs all the time</a>, and it should blow outdoors. We check where the old one ends. If it stops in the attic, the damp air has been landing on your <a href="/services/attic-insulation">attic insulation</a>.
+
+=== [fact] Two questions for an older bathroom
+**Was the house built before 1978?** Then paid work that disturbs painted surfaces has to be done by a firm <a href="https://www.epa.gov/lead/lead-renovation-repair-and-painting-program">certified in lead safe work</a>. That is a federal rule.
+**Is there old vinyl or a textured ceiling?** The state names <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos-hazard-management/renovating-your-home-what-know-about-asbestos">vinyl flooring, joint compound and textured ceilings</a> as places asbestos is found in homes. It says to test before planned renovation.
+
+=== The order that saves money
+1. Choose everything. | Tile, valve, vanity, toilet, fan. One late faucet can stop a finished room.
+2. Take it out. | We see the floor and studs, and show you any rot before we go on.
+3. Rough in. | Pipes and wires, then the inspection if there is a permit.
+4. Close and waterproof. | Backer, waterproof layer and <a href="/services/drywall-repair">drywall</a>. Ask to see it before the tile.
+5. Tile and floor. | If the hall is getting new <a href="/services/flooring-installation">flooring</a> too, plan both now so the heights meet at the door. If bedrooms are next, ask for <a href="/services/home-renovation">one plan for the whole floor</a>.
+6. Set and finish. | Vanity, toilet, glass, <a href="/services/house-painting">paint</a>, then the last caulk line.
+
+=== What drives the price
+Moving drains costs more than almost anything you can buy in a showroom. After that come tile size and pattern, a custom shower floor, glass, and what the old floor hides. We price hidden damage as its own line when we find it, with a photo, and you decide.
+Soft spots near the toilet or tub may go all the way down. We look from below too, because a wet floor above and a damp <a href="/services/crawl-space-encapsulation">crawl space</a> below can rot the same board from both sides.
+---
+Q: We only have one bathroom. How do we live through it?
+A: Tell us first. The toilet can sometimes be set back in place at the end of the day, but not while the floor is being tiled. Plan a few nights somewhere else and we will name them in the schedule.
+Q: Can you reuse my vanity or tub?
+A: Often. A vanity in good shape can be taken out and put back. An old tub is harder to remove whole, so we look at how it was set before saying yes.
+Q: Can I buy the tile and fixtures myself?
+A: Yes. Order about a tenth more tile than the room needs, open the boxes and check the color numbers match. The shower valve should be on site before the wall is opened.
+Q: My shower grout is cracked. Do I need a remodel?
+A: Maybe not. If the tile is tight and the wall is hard, new caulk and grout may do, and that is a <a href="/services/handyman">handyman job</a>. If a tile moves when you press it, water is probably behind it.
