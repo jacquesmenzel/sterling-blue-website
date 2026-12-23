@@ -626,7 +626,7 @@ def schema(meta):
     url = SITE + meta["path"]
     area = [{"@type": "City", "name": f"{t}, NC"} for t in TOWNS]
     graph = [{"@type": "GeneralContractor", "@id": SITE + "/#business", "name": "Sterling Blue Construction LLC", "url": SITE + "/",
-              "logo": SITE + "/images/share.png", "image": SITE + "/images/share.png", "telephone": "+19197047447", "areaServed": area,
+              "logo": SITE + "/images/logo-512.png", "image": SITE + "/images/share.png", "telephone": "+19197047447", "areaServed": area,
               "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
                                             "opens": "08:00", "closes": "18:00"}}]
     if meta["path"] != "/":
@@ -686,7 +686,7 @@ def render(meta):
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12324F">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/images/icon-96.png" sizes="96x96" type="image/png"><link rel="icon" href="/images/icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css?v={VERSION}">
 <script>document.documentElement.className="js"</script>
