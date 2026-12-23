@@ -402,9 +402,10 @@ def articles():
 
 # ---------------------------------------------------------------- header and footer
 
-LOGO = ('<a href="/" class="logo"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#12324F"/>'
-        '<path d="M14 12h36v9H23v7h-9z" fill="#fff"/><path d="M50 52H14v-9h27v-7h9z" fill="#fff"/><path d="M8 28.5h48v7H8z" fill="#5BB0F5"/></svg>'
+LOGO = ('<a href="/" class="logo"><img src="/images/logo-mark-112.webp" width="48" height="48" alt="Hammer and level logo">'
         '<span><b>Sterling Blue</b> <small>Construction</small></span></a>')
+BADGE = ('<a href="/" class="badge"><img src="/images/logo-badge-400.webp" width="168" height="168" loading="lazy" '
+         'alt="Sterling Blue Construction, quality craftsmanship"></a>')
 CARET = '<svg class="caret" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>'
 
 
@@ -441,7 +442,7 @@ def footer():
              ("/blog/", "Articles"), ("/about", "About")]
     q = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' for u, n in quick)
     a = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' if u in EXIST else f"<li><span>{n}</span></li>" for u, n in AREAS)
-    return f"""<footer class="footer dark"><div class="wrap foot"><div>{LOGO}
+    return f"""<footer class="footer dark"><div class="wrap foot"><div>{BADGE}
 <p>Facility maintenance and repairs for stores, offices, restaurants and apartments. For homeowners, roofing, decks, crawl spaces, painting and renovations. Raleigh, Durham and the towns around them.</p></div>
 <ul class="foot-quick">{q}</ul>
 <div><a class="display link foot-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><p>Monday to Friday, 8 am to 6 pm.<br>Closed Saturday and Sunday.</p><ul class="foot-towns">{a}</ul></div></div>

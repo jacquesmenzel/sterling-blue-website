@@ -72,7 +72,9 @@ strong { font-weight: 700; }
 .header { position: relative; z-index: 30; background: #fff; border-bottom: 1px solid var(--rule); }
 .bar { position: relative; display: flex; align-items: center; gap: 16px; height: var(--head); }
 .logo { display: inline-flex; align-items: center; gap: 12px; margin-right: auto; }
-.logo svg { width: 44px; height: 44px; flex: none; }
+.logo img { width: 48px; height: 48px; flex: none; }
+.badge { display: inline-block; border-radius: 50%; }
+.badge img { display: block; width: 168px; height: 168px; }
 .logo span { display: flex; flex-direction: column; line-height: 1; }
 .logo b { font-size: 1.1875rem; font-weight: 800; font-stretch: 108%; letter-spacing: -.02em; }
 .logo small { margin-top: 4px; font-size: .8125rem; font-weight: 500; }
@@ -351,7 +353,6 @@ ol.paper b { display: block; }
 /* ---- Footer and phone bar ---- */
 .footer { background: var(--deep); color: #fff; padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
 .foot { display: grid; gap: 40px 48px; padding-block: 48px; }
-.footer .logo svg { border-radius: 4px; box-shadow: 0 0 0 1px rgb(255 255 255 / .4); }
 .foot p { margin-top: 24px; max-width: 48ch; }
 .foot-quick a { display: inline-flex; min-height: 44px; align-items: center; margin-bottom: 4px; }
 .foot-tel { display: block; font-size: clamp(1.75rem, 1rem + 1.6vw, 2.5rem); }
