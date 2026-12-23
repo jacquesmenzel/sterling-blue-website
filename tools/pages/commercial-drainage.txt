@@ -1,0 +1,65 @@
+path: /services/commercial-drainage
+crumb: Site drainage
+title: Commercial Site Drainage and Catch Basins | Raleigh NC
+desc: Water standing in the lot, clogged catch basins, short downspouts and puddles at the door fixed in Raleigh and Durham. Free walkthrough. (919) 704-7447.
+h1: Commercial site drainage repair in Raleigh and Durham
+lede: Water standing in the parking lot, running at the front door or washing out the edge of the walk. We find where it starts and give it somewhere to go.
+service: Commercial site drainage repair
+photos: one lot in the rain and dry, and one catch basin before and after
+req: Where does the water stand?
+reqtext: Tell us the spot, how long it stays after rain, and send a photo taken while it is wet.
+---
+=== What we do
+- Downspouts extended, reconnected and moved away from doors
+- Area drains and catch basins cleared of leaves, silt and trash
+- Broken grates and frames replaced
+- Low spots filled so water stops ponding
+- Water at a doorway sent somewhere else
+- Swales cut or cleaned out so water follows them
+- French drains and drain pipe laid outside
+- Washed out edges filled, packed and covered
+
+=== What the water is telling you
+| What you see | Likely cause | Try this first |
+| A puddle in the lot with a drain in it | The grate or the basin is clogged | Clear it and watch the next rain |
+| A puddle in the lot with no drain near | The pavement has sunk | Fill or patch the low spot |
+| Water at the front door | The walk tips toward the building, or a downspout ends there | Move the downspout, then look at the walk |
+| Mulch and dirt across the walk | Fast water off a slope | Slow it with a swale and cover the ground |
+| A hole beside a basin or curb | Soil washing out below | Keep cars off it and call |
+| Water inside after wind and rain | The wall, not the ground | Check the joints and windows |
+
+=== Look while it is raining
+Ten minutes with an umbrella tells you more than an hour on a dry day.
+1. Find the start. | Roof, slope, street or the neighbor's lot.
+2. Follow it down. | Take a photo each time it turns or stops.
+3. Check the outlet. | A clear pipe helps nobody if its far end is buried in leaves.
+4. Mark the edge. | Chalk around the puddle, then see what is left the next day.
+Send us the photos. They often settle the plan before the walkthrough.
+
+=== [fact] Before anyone digs
+State law says whoever digs must <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html">give notice at least three full working days ahead</a>, so public lines can be marked. Private lines, such as power to lot lights and sprinkler pipe, <a href="https://nc811.org/education/private-lines.html">are not marked by that call</a>. Show us where yours run, or who would know.
+Whatever goes into a storm drain ends up in a creek. The leaves and silt we take out of a basin are hauled off, not washed down.
+
+=== Fix the cause before the surface
+A new patch over soft, wet ground sinks again. If the lot has potholes as well as puddles, drain it first and then see <a href="/services/parking-lot-striping-repair">parking lot repair</a>. A walk that has dropped or tipped is on the <a href="/services/concrete-trip-hazard-repair">concrete page</a>. Bare slopes that keep sending dirt into the drains need <a href="/services/erosion-control">erosion control</a>.
+
+=== What moves the price
+- **Digging or clearing.** Clearing a basin is a visit. Laying pipe is a project.
+- **Pavement in the way.** Cutting and patching asphalt costs more than crossing grass.
+- **The way out.** The farther the water has to travel to a good outlet, the more pipe it takes.
+- **Traffic.** A lot that has to stay open is done in halves.
+
+=== Not on this page
+x Sewer lines and pipes inside the building
+x Storm pipes under the public street
+x New storm water designs, which need an engineer
+If your property has a pond or another device the city tracks, see <a href="/services/stormwater-pond-maintenance">stormwater ponds</a>. For a house, go to <a href="/services/yard-drainage">yard drainage</a>.
+---
+Q: How often should catch basins be cleared?
+A: It depends on the trees and the slope. Look at them before leaf season, after it and after a big storm. If the silt is close to the pipe, it is time.
+Q: Is a puddle always a problem?
+A: No. A shallow one that dries the same day can wait. One at a door, on an accessible route or over soft pavement should not.
+Q: Can you work while we are open?
+A: Usually, one half of the lot at a time. Tell us your delivery days and your quiet hours.
+Q: The water comes from next door. What can we do?
+A: Start with photos and a talk with the neighbor. We can show you what would help on your side of the line. We can't settle who is responsible.

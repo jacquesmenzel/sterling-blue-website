@@ -16,7 +16,7 @@ reqtext: Give us your hours, the rooms involved and the name of the person who o
 === What we repair in a practice
 - Walls scuffed by chairs and carts, with guards added where it keeps happening
 - Ceiling tile over reception and treatment rooms
-- Worn flooring and loose base
+- Worn flooring, loose base and waiting room <a href="/services/commercial-carpet">carpet</a> that has lifted
 - Doors that slam, stick or don't give privacy
 - Patient restroom latches, grab bars and dispensers
 - Cabinet hinges, counter edges and sealant around sinks
@@ -46,4 +46,4 @@ A: Low-odor paint and moving air help a great deal. Finish painting by Sunday mi
 Q: Do you do the final medical cleaning?
 A: No. We remove our dust and debris. Disinfecting the room to your clinical standard is for your staff or cleaning company.
 Q: Who handles a sink or an outlet that has to move?
-A: A licensed plumber or electrician, scheduled ahead of the wall repair.
+A: Electrical and plumbing work is licensed work in North Carolina. It is scheduled ahead of the wall repair.

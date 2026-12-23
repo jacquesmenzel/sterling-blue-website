@@ -1,17 +1,26 @@
 path: /commercial/retail-stores
 crumb: Retail stores
-title: Retail Store Repairs and Maintenance | Raleigh NC
-desc: Store entrances, fitting rooms, paint, flooring and signs of wear repaired before open or after close, with check-in and photos. (919) 704-7447.
-h1: Retail store repairs, before you open
-lede: The front door drags, a fitting room lock is gone, and corporate just sent you a work order number. Give us the number and a time when the sales floor is empty.
+title: Retail Store Maintenance and Repairs | Raleigh NC
+desc: Painting, carpet, doors, drywall, restrooms and parking lots for stores in Raleigh and Durham, before open or after close. (919) 704-7447.
+h1: Retail store maintenance and repairs in Raleigh and Durham
+lede: Painting, carpet, doors, drywall, restrooms and parking lots, before you open or after you close. Send the store number and the work order.
 service: Retail store repair and maintenance
 photos: one storefront job
 req: Store number and problem, please
 reqtext: Add the work order number and approval limit if corporate gave you one.
 ---
-=== [diagram] A lap around the store
-<svg viewBox="0 0 360 210" role="img" aria-label="Storefront drawing with five numbered places that wear out"><path class="g" d="M6 190h348"/><path class="l" d="M24 190V40h312v150"/><rect class="s" x="24" y="40" width="312" height="30"/><rect class="p" x="36" y="82" width="98" height="96"/><rect class="p" x="226" y="82" width="98" height="96"/><path class="l" d="M146 190V82h34v108M180 82h34v108"/><path class="a" d="M172 126v26M188 126v26M142 186h76v6h-76z"/><path class="g" d="M56 178v-40h18v40M90 178v-52h18v52M250 178v-46h20v46"/><g class="c"><circle cx="163" cy="100" r="12"/><circle cx="180" cy="178" r="12"/><circle cx="82" cy="112" r="12"/><circle cx="290" cy="150" r="12"/><circle cx="180" cy="55" r="12"/></g><g class="n"><text x="163" y="104">1</text><text x="180" y="182">2</text><text x="82" y="116">3</text><text x="290" y="154">4</text><text x="180" y="59">5</text></g></svg>
-<ol class="legend"><li><b>Entrance doors.</b> Drag, slam, or won't lock at closing.</li><li><b>Threshold and mat area.</b> The first place anyone trips.</li><li><b>Wall fixtures.</b> Standards and shelves pulling loose.</li><li><b>Fitting rooms.</b> Latches, hooks, benches and mirrors.</li><li><b>Above the ceiling line.</b> Stained tile and scuffed bulkheads.</li></ol>
+=== What we fix in a store
+- <a href="/services/commercial-painting">Painting</a>: sales floor, fitting rooms, stock room and outside walls
+- <a href="/services/commercial-carpet">Carpet</a> and <a href="/services/commercial-flooring">flooring</a>: loose edges, worn paths and broken tile
+- <a href="/services/commercial-door-repair">Entrance doors</a> and <a href="/services/storefront-glass-repair">storefront glass</a>
+- <a href="/services/commercial-drywall-repair">Drywall</a> and <a href="/services/ceiling-tile-replacement">ceiling tile</a>
+- <a href="/services/commercial-restroom-repair">Restrooms</a>: stall doors, dispensers and grab bars
+- <a href="/services/commercial-handyman">Shelves, hooks and small repairs</a>
+- <a href="/services/parking-lot-striping-repair">Parking lots</a>, <a href="/services/concrete-trip-hazard-repair">sidewalks</a> and <a href="/services/commercial-pressure-washing">pressure washing</a>
+
+=== If you look after many stores
+Send the store numbers and addresses in one list. We tell you which ones we can reach. Each store gets its own work order, photos and invoice, so the cost lands in the right place.
+Set one spending limit for all of them, or a different one for each. If the same repairs keep coming back, ask about regular visits.
 
 === If corporate sent you a work order
 1. Forward the whole ticket. | The rules on check-in, photos and approval are usually at the bottom.
@@ -29,16 +38,18 @@ Early morning suits most stores, for repairs and for <a href="/services/commerci
 Fixtures on wheels can be rolled out of the way by your team the night before. We cover the stock that stays. Tell us about delivery days, floor sets and sale weekends, so we don't land in the middle of one, and mention it if <a href="/services/commercial-overhead-door-repair">the receiving door</a> sticks.
 Aisles and exits stay clear while we work. OSHA requires exit routes to be <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.37">free and unobstructed</a>, and that includes our ladders and your boxes.
 
+=== [diagram] Five places to check on a lap of the store
+<svg viewBox="0 0 360 210" role="img" aria-label="Storefront drawing with five numbered places that wear out"><path class="g" d="M6 190h348"/><path class="l" d="M24 190V40h312v150"/><rect class="s" x="24" y="40" width="312" height="30"/><rect class="p" x="36" y="82" width="98" height="96"/><rect class="p" x="226" y="82" width="98" height="96"/><path class="l" d="M146 190V82h34v108M180 82h34v108"/><path class="a" d="M172 126v26M188 126v26M142 186h76v6h-76z"/><path class="g" d="M56 178v-40h18v40M90 178v-52h18v52M250 178v-46h20v46"/><g class="c"><circle cx="163" cy="100" r="12"/><circle cx="180" cy="178" r="12"/><circle cx="82" cy="112" r="12"/><circle cx="290" cy="150" r="12"/><circle cx="180" cy="55" r="12"/></g><g class="n"><text x="163" y="104">1</text><text x="180" y="182">2</text><text x="82" y="116">3</text><text x="290" y="154">4</text><text x="180" y="59">5</text></g></svg>
+<ol class="legend"><li><b>Entrance doors.</b> Drag, slam, or won't lock at closing.</li><li><b>Threshold and mat area.</b> The first place anyone trips.</li><li><b>Wall fixtures.</b> Standards and shelves pulling loose.</li><li><b>Fitting rooms.</b> Latches, hooks, benches and mirrors.</li><li><b>Above the ceiling line.</b> Stained tile and scuffed bulkheads.</li></ol>
+
 === Two lists worth keeping
 **Fix this week:** a door that won't lock, a lifted floor edge, a shelf that moves, a cracked mirror.
 **Save for one visit:** scuffed paint, a tired cash wrap, missing base, stained tile, squeaky fitting room hinges.
 Hand the second list over when it fills a morning. If the lines out front are faded too, we can <a href="/services/parking-lot-striping-repair">stripe the parking lot</a> on a slow day. Start with <a href="/services/commercial-door-repair">doors</a>, <a href="/services/commercial-painting">paint</a> or <a href="/services/commercial-pressure-washing">washing the front walk</a>.
 ---
-Q: We have five stores. Can one order cover all of them?
-A: One conversation can. Each store still gets a separate work order and invoice, so the cost lands on the right location.
 Q: Do you build out new stores?
 A: Ask us about smaller changes, such as moving a wall or refreshing a sales floor. We price those in writing after a site visit.
 Q: What if the store manager isn't there?
 A: Tell the opener we are coming and who can approve extra cost. We won't start if nobody on site knows about the visit.
 Q: Can you fix the sign?
-A: A loose panel or bracket, possibly. Anything lit is electrical work and goes to a licensed electrician or a sign company.
+A: A loose panel or bracket, possibly. Anything lit is electrical. Electrical and plumbing work is licensed work in North Carolina.

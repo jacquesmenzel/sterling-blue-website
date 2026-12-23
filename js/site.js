@@ -73,8 +73,9 @@
       ['Within a week or two', 'Urgent: unsafe or can\'t lock up', 'This month', 'Planning ahead'].map(function (t, n) {
         return pick('soon', t, n === 0) + t + '</label>';
       }).join('') + '</div></fieldset>' +
+      '<p class="rf-call rf-w" role="status" hidden></p>' +
       '<div hidden aria-hidden="true"><label>Leave this empty<input name="hp" tabindex="-1" autocomplete="off"></label></div>' +
-      '<div class="rf-w"><button type="submit" class="btn">Send request</button></div>' +
+      '<div class="rf-w"><button type="submit" class="btn">Send request</button><p class="rf-note">What we do with this: <a href="/privacy">privacy</a></p></div>' +
       '<div class="rf-msg rf-w" role="alert" tabindex="-1" hidden></div>';
     spot.replaceChildren(form);
 
@@ -83,6 +84,12 @@
       form.querySelector('[data-f=company]').hidden = !biz;
       form.querySelector('[data-f=name]').classList.toggle('rf-w', !biz);
       form.classList.toggle('is-home', !biz);
+      var urgent = form.elements.soon.value.indexOf('Urgent') === 0;
+      var call = form.querySelector('.rf-call');
+      if (urgent === call.hidden) {
+        call.hidden = !urgent;
+        call.innerHTML = urgent ? '<a href="' + TEL + '">Please call.</a> Outside Monday to Friday, 8 to 6, leave a message, and have someone stay with the building.' : '';
+      }
     }
     form.addEventListener('change', sync);
     form.addEventListener('input', function (e) { if (e.target.getAttribute('aria-invalid') === 'true') mark(form, e.target.name, ''); });

@@ -25,9 +25,13 @@ related (up to 5 paths with commas; otherwise neighbors in its group). In the bo
 A diagram or paper section that comes first is placed beside the page heading.
 
 In tools/site files (and in "key: value" lines) these also work:
-  {{photo name|class|sizes|first}}   {{cta}}   {{closing}}   {{form}}   {{faq Heading}}   {{related}}
+  {{photo name|class|sizes|first}}   {{cta}}   {{closing}}   {{form}}   {{faq}}   {{related}}
   {{draw deck}} (deck, crawl, pond, suite)   {{reviews}}   {{business index}}   {{home index}}   {{towns}}   {{articles}}
   {{if /some/path}}shown when that page exists{{else}}shown when it does not{{end}}
+
+REQUEST FORM: /request-form.json is the one switch for every page. false shows the call panel and _worker.js
+refuses leads. Keep it true only while Sterling Blue has its own CRM account (STERLINGBLUE_TENANT_ID on the
+server); without it the CRM would file these leads under another company.
 
 REVIEWS: tools/reviews.json, a list of {name, date, stars, text}. Shown word for word on the home
 page. No file or an empty list: no reviews section.
@@ -61,9 +65,10 @@ REPAIRS = [
     ("/services/commercial-overhead-door-repair", "Overhead and dock doors", "Roll up, sectional and dock doors that stick, drop or hang crooked."),
 ]
 INSIDE = [
-    ("/services/commercial-painting", "Commercial painting", "Offices, shops and suites, painted in sections around your hours."),
+    ("/services/commercial-painting", "Commercial painting", "Walls, ceilings, doors and outside walls, in sections so you can stay open."),
+    ("/services/commercial-carpet", "Commercial carpet", "Carpet and carpet tile replaced, patched, stretched and glued back down."),
+    ("/services/commercial-flooring", "Commercial flooring", "Vinyl plank, vinyl tile, wall base and worn edges."),
     ("/services/commercial-drywall-repair", "Commercial drywall repair", "Holes, dents and leak damage, taken through to finished paint."),
-    ("/services/commercial-flooring", "Commercial flooring", "Carpet tile, vinyl plank, wall base and worn transitions."),
     ("/services/ceiling-tile-replacement", "Ceiling tile", "Stained tile swapped for a match, sagging grid pulled level."),
     ("/services/drop-ceiling-installation", "Drop ceilings", "New grid and tile, laid out level."),
     ("/services/epoxy-floor-coating", "Epoxy floors", "Shop, kitchen and garage floors tested, ground and coated."),
@@ -85,18 +90,21 @@ SHELL = [
 GROUNDS = [
     ("/services/parking-lot-striping-repair", "Parking lots", "Potholes and cracks fixed first, then fresh lines and accessible spaces laid out right."),
     ("/services/concrete-trip-hazard-repair", "Concrete and trip hazards", "Raised edges ground, sunken slabs lifted, broken squares replaced."),
+    ("/services/commercial-drainage", "Site drainage", "Standing water, clogged catch basins, short downspouts and washed out edges."),
     ("/services/commercial-fence-gate-repair", "Fences, gates and bollards", "Dumpster gates, chain link and steel posts repaired or set."),
     ("/services/playground-repair", "Playgrounds", "Mulch brought back to depth, and worn swings, bolts and panels replaced."),
     ("/services/erosion-control", "Erosion control", "Silt fence put in and repaired, and bare slopes covered."),
     ("/services/stormwater-pond-maintenance", "Stormwater ponds", "Banks cut, drains cleared and washouts fixed before the yearly report is due."),
 ]
 BUSINESS = [
-    ("Repairs", REPAIRS),
-    ("Paint, walls, ceilings and floors", INSIDE),
-    ("Between tenants", TENANTS),
+    ("Painting, carpet, floors and walls", INSIDE),
+    ("Doors, restrooms and small repairs", REPAIRS),
     ("Roof, outside walls and washing", SHELL),
     ("Parking lots and grounds", GROUNDS),
+    ("Between tenants", TENANTS),
 ]
+# A plain line at the end of a group on /commercial/, for work that has no page.
+GROUP_NOTE = {"Doors, restrooms and small repairs": "Clogged drains and worn parts such as flappers and washers. New pipes and water heaters are licensed plumbing work."}
 HOME = [
     ("Roof, siding, windows and doors", [
         ("/services/roof-repair", "Roof repair", "Lost shingles, cracked pipe collars and loose flashing, shown in photos."),
@@ -141,10 +149,10 @@ HOME_PHOTO = {"Roof, siding, windows and doors": "raleigh-street", "Decks and po
 
 # Menus. The names come from the lists above.
 _ROW = {r[0]: r for _, rows in BUSINESS + HOME for r in rows}
-START = [_ROW[p] for p in ("/services/commercial-handyman", "/services/commercial-door-repair", "/services/commercial-painting", "/services/commercial-drywall-repair",
-                           "/services/commercial-roof-repair", "/services/commercial-pressure-washing", "/services/apartment-turns", "/commercial/suite-make-ready")]
-TRADES = [_ROW[p] for p in ("/services/commercial-flooring", "/services/ceiling-tile-replacement", "/services/commercial-restroom-repair", "/services/storefront-glass-repair",
-                            "/services/commercial-overhead-door-repair", "/services/parking-lot-striping-repair")]  # header() adds "All commercial services" to this column
+START = [_ROW[p] for p in ("/services/commercial-painting", "/services/commercial-carpet", "/services/commercial-flooring", "/services/commercial-drywall-repair",
+                           "/services/commercial-door-repair", "/services/commercial-handyman", "/services/commercial-restroom-repair", "/services/commercial-roof-repair")]
+TRADES = [_ROW[p] for p in ("/services/parking-lot-striping-repair", "/services/concrete-trip-hazard-repair", "/services/ceiling-tile-replacement", "/services/storefront-glass-repair",
+                            "/services/commercial-pressure-washing", "/services/apartment-turns", "/commercial/suite-make-ready")]  # header() adds "All commercial services" to this column
 BUSINESS_MENU = [("Repairs and maintenance", START), ("More services", TRADES), ("Your building", BUILDINGS)]
 HOME_MENU = ["/services/roof-repair", "/services/roof-replacement", "/services/deck-building", "/services/screen-porches", "/services/crawl-space-encapsulation",
              "/services/home-renovation", "/services/house-painting", "/services/drywall-repair", "/services/window-replacement", "/services/siding-replacement"]
@@ -155,7 +163,7 @@ AREAS = [("/areas/raleigh-nc", "Raleigh"), ("/areas/durham-nc", "Durham"), ("/ar
          ("/areas/holly-springs-nc", "Holly Springs"), ("/areas/clayton-nc", "Clayton")]
 OTHER = [("/", "Home"), ("/commercial/", "Commercial services"), ("/services", "Residential services"),
          ("/areas", "Towns we serve"),
-         ("/about", "About"), ("/contact", "Request service"), ("/blog/", "Articles"),
+         ("/about", "About"), ("/contact", "Request service"), ("/privacy", "Privacy"), ("/blog/", "Articles"),
          ("/blog/deck-cost-raleigh-nc", "Deck cost guide"), ("/blog/composite-vs-wood-decking", "Composite vs wood decking"),
          ("/blog/best-time-build-deck-nc", "Best time to build a deck"),
          ("/blog/crawl-space-encapsulation-signs", "Signs a crawl space needs work"),
@@ -169,17 +177,17 @@ HOME_PATHS = {row[0] for _, rows in HOME for row in rows}
 # Shown as links near the end of a page. A page not listed here gets the next pages in its group.
 RELATED = {
     "/services/commercial-door-repair": ["/services/commercial-handyman", "/services/apartment-turns", "/commercial/retail-stores", "/commercial/restaurants"],
-    "/services/commercial-painting": ["/services/apartment-turns", "/commercial/suite-make-ready", "/services/commercial-drywall-repair", "/services/commercial-flooring"],
+    "/services/commercial-painting": ["/services/commercial-carpet", "/services/commercial-drywall-repair", "/services/apartment-turns", "/commercial/suite-make-ready"],
     "/services/commercial-drywall-repair": ["/services/commercial-painting", "/services/ceiling-tile-replacement", "/services/apartment-turns", "/commercial/suite-make-ready"],
     "/services/ceiling-tile-replacement": ["/services/commercial-drywall-repair", "/commercial/suite-make-ready", "/commercial/medical-dental-offices", "/areas/cary-nc"],
-    "/services/commercial-flooring": ["/services/commercial-painting", "/services/apartment-turns", "/commercial/suite-make-ready", "/commercial/medical-dental-offices"],
+    "/services/commercial-flooring": ["/services/commercial-carpet", "/services/commercial-painting", "/services/apartment-turns", "/commercial/suite-make-ready", "/commercial/medical-dental-offices"],
     "/services/commercial-restroom-repair": ["/services/commercial-handyman", "/commercial/restaurants", "/services/commercial-door-repair", "/commercial/property-managers"],
     "/services/commercial-pressure-washing": ["/services/apartment-pressure-washing", "/commercial/retail-stores", "/commercial/restaurants", "/areas/raleigh-nc"],
     "/services/apartment-pressure-washing": ["/services/apartment-turns", "/services/commercial-pressure-washing", "/commercial/property-managers", "/areas/durham-nc"],
     "/commercial/property-managers": ["/services/apartment-turns", "/commercial/vendor-information", "/services/commercial-handyman", "/services/apartment-pressure-washing"],
     "/commercial/medical-dental-offices": ["/services/commercial-flooring", "/services/ceiling-tile-replacement", "/services/commercial-painting", "/commercial/suite-make-ready"],
     "/commercial/restaurants": ["/services/restaurant-hood-cleaning", "/services/commercial-door-repair", "/services/commercial-restroom-repair", "/services/commercial-pressure-washing", "/commercial/vendor-information"],
-    "/commercial/retail-stores": ["/services/commercial-door-repair", "/services/commercial-painting", "/services/commercial-pressure-washing", "/commercial/vendor-information"],
+    "/commercial/retail-stores": ["/services/commercial-painting", "/services/commercial-carpet", "/services/commercial-door-repair", "/commercial/vendor-information"],
     "/services/stormwater-pond-maintenance": ["/services/erosion-control", "/commercial/property-managers", "/services/parking-lot-striping-repair", "/areas/raleigh-nc", "/areas/durham-nc"],
     "/services/parking-lot-striping-repair": ["/services/commercial-pressure-washing", "/services/stormwater-pond-maintenance", "/commercial/retail-stores", "/commercial/property-managers"],
     "/services/interior-demolition": ["/commercial/suite-make-ready", "/services/commercial-drywall-repair", "/services/ceiling-tile-replacement", "/commercial/restaurants"],
@@ -213,6 +221,8 @@ RELATED = {
     "/services/fence-installation": ["/services/stump-grinding", "/services/deck-building", "/services/yard-drainage", "/services/concrete-driveways-patios"],
     "/services/yard-drainage": ["/services/gutter-cleaning-repair", "/services/crawl-space-encapsulation", "/services/concrete-driveways-patios", "/services/erosion-control"],
     "/services/stump-grinding": ["/services/fence-installation", "/services/concrete-driveways-patios", "/services/yard-drainage", "/services/deck-building"],
+    "/services/commercial-carpet": ["/services/commercial-flooring", "/services/commercial-painting", "/services/apartment-turns", "/commercial/suite-make-ready", "/commercial/retail-stores"],
+    "/services/commercial-drainage": ["/services/parking-lot-striping-repair", "/services/erosion-control", "/services/concrete-trip-hazard-repair", "/commercial/property-managers"],
     "/commercial/vendor-information": ["/commercial/", "/commercial/property-managers", "/commercial/retail-stores", "/services/commercial-handyman"],
 }
 
@@ -248,7 +258,8 @@ PHOTO_FOR = {  # pictures for the .txt pages; a "photo:" line in the .txt does t
     "/services/gutter-cleaning-repair": "raleigh-street",
     "/services/house-pressure-washing": "pressure-wash",
     "/services/fence-installation": "deck-yard",
-    "/services/interior-demolition": "vacant-unit", "/services/commercial-caulking-waterproofing": "brick-row",
+    "/services/interior-demolition": "vacant-unit", "/services/commercial-drainage": "pond-bank",
+    "/services/commercial-caulking-waterproofing": "brick-row",
     "/commercial/property-managers": "brick-row", "/commercial/retail-stores": "brick-row",
 }
 
@@ -352,15 +363,15 @@ def reviews():
     return f'<section class="sec reviews b-steel-l"><div class="wrap"><h2 class="display h2">What customers wrote</h2><p class="mt3">From Google</p><ul>{out}</ul></div></section>'
 
 
-def fix_list(rows):
-    return '<ul class="fixes">' + "".join(f'<li><a class="link" href="{u}">{n}</a><span>{line}</span></li>' for u, n, line in rows if u in EXIST) + "</ul>"
+def fix_list(rows, note=""):
+    return '<ul class="fixes">' + "".join(f'<li><a class="link" href="{u}">{n}</a><span>{line}</span></li>' for u, n, line in rows if u in EXIST) + (f'<li class="note"><span>{note}</span></li>' if note else "") + "</ul>"
 
 
 def business_index():
     out, tones = "", ["b-steel-l", ""]
     for title, rows in BUSINESS:
         if any(r[0] in EXIST for r in rows):
-            out += f'<section class="sec {tones[0]}"><div class="wrap"><h2 class="display h2">{title}</h2>{fix_list(rows)}</div></section>'
+            out += f'<section class="sec {tones[0]}"><div class="wrap"><h2 class="display h2">{title}</h2>{fix_list(rows, GROUP_NOTE.get(title, ""))}</div></section>'
             tones.reverse()
     return out
 
@@ -425,16 +436,16 @@ def header():
 
 
 def footer():
-    quick = [("/commercial/", "Commercial services"), ("/services", "Residential services"), ("/services/commercial-handyman", "Commercial small repairs"),
-             ("/services/commercial-door-repair", "Commercial door repair"), ("/services/roof-repair", "Roof repair"), ("/services/deck-building", "Deck building"),
+    quick = [("/commercial/", "Commercial services"), ("/services", "Residential services"), ("/services/commercial-painting", "Commercial painting"),
+             ("/services/commercial-handyman", "Commercial small repairs"), ("/services/roof-repair", "Roof repair"), ("/services/deck-building", "Deck building"),
              ("/blog/", "Articles"), ("/about", "About")]
     q = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' for u, n in quick)
     a = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' if u in EXIST else f"<li><span>{n}</span></li>" for u, n in AREAS)
     return f"""<footer class="footer dark"><div class="wrap foot"><div>{LOGO}
-<p>Sterling Blue Construction repairs and maintains apartments, offices, shops and restaurants. For homeowners, roofing, decks, crawl spaces, painting and renovations. Raleigh, Durham and the towns around them.</p></div>
+<p>Facility maintenance and repairs for stores, offices, restaurants and apartments. For homeowners, roofing, decks, crawl spaces, painting and renovations. Raleigh, Durham and the towns around them.</p></div>
 <ul class="foot-quick">{q}</ul>
 <div><a class="display link foot-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><p>Monday to Friday, 8 am to 6 pm.<br>Closed Saturday and Sunday.</p><ul class="foot-towns">{a}</ul></div></div>
-<div class="wrap foot-end"><p>&copy; 2026 Sterling Blue Construction LLC</p></div></footer>
+<div class="wrap foot-end"><p>&copy; 2026 Sterling Blue Construction LLC</p><p><a class="link" href="/privacy">Privacy</a></p></div></footer>
 <nav class="phone-bar dark" aria-label="Call or request"><a href="{TEL}">Call</a><a href="/contact">Request</a></nav>"""
 
 
@@ -543,7 +554,7 @@ def txt_main(meta):
                 pic, picture = photo(picture, "mt8", "(min-width:1024px) 40vw, 70vw"), None
             inner = f'<div class="wrap g c57"><div>{h2}{pic}</div><div class="flow">{body}</div></div>'
         out.append(f'<section class="sec {tone}">{inner}</section>')
-    out.append(questions("Questions we get", meta["faq"]))
+    out.append(questions("Common questions", meta["faq"]))
     out.append(related(meta))
     out.append(closing(meta))
     return "\n".join(out)
@@ -579,7 +590,7 @@ def site_main(meta):
         if name == "draw":
             return drawings.ALL[arg]()
         if name == "faq":
-            return questions(arg or "Questions we get", meta["faq"])
+            return questions("Common questions", meta["faq"])
         return {"cta": lambda: CTA, "closing": lambda: closing(meta), "form": lambda: request_box(meta), "related": lambda: related(meta),
                 "reviews": reviews, "business": business_index, "home": home_index, "towns": towns, "articles": articles,
                 "buildings": lambda: "".join(f'<li><a class="link h3" href="{u}">{n}</a><p>{line}</p></li>' for u, n, line in BUILDINGS if u in EXIST)}[name]()

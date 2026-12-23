@@ -1,0 +1,68 @@
+path: /services/commercial-carpet
+crumb: Commercial carpet
+title: Commercial Carpet Repair and Replacement | Raleigh NC
+desc: Office and store carpet replaced, patched, stretched and glued back down in Raleigh and Durham, done in sections. Free walkthrough. (919) 704-7447.
+h1: Commercial carpet repair and replacement in Raleigh and Durham
+lede: Carpet tile, broadloom, patches, open seams and ripples. For offices, stores, apartments and shared halls, done in sections so people can keep working.
+service: Commercial carpet repair and replacement
+photos: one patched seam and one replaced floor, before and after
+req: What is wrong with the carpet?
+reqtext: Tell us tile or roll carpet, the rough size, and whether anyone is tripping on it.
+---
+=== What we do
+- New carpet tile and new roll carpet
+- Single carpet tiles swapped
+- Burns, stains and tears patched
+- Open seams closed
+- Ripples stretched out
+- Loose edges and corners glued back down
+- Metal and rubber strips at doorways
+- Old carpet pulled up and hauled away
+
+=== Repair it or replace it?
+| What you see | Try this first | Replace when |
+| A few stained or lifting tiles | Swap those squares | The rest is worn flat beside them |
+| An open seam | Trim it, tape it or glue it again | The edges have frayed too far to meet |
+| Ripples in roll carpet | Stretch it and trim the extra | The backing has come apart |
+| A burn or a small tear | Cut in a patch from a closet | No matching piece is left |
+| A worn path down the hall | Move good tiles into the path | The path is roll carpet |
+| A smell after a leak | Find the water, then look below | The pad or the backing stayed wet |
+
+=== Carpet tile or roll carpet
+**Carpet tile** costs more to buy and less to live with. One bad square comes up and a new one goes down, and desks can be done one at a time. It is the usual choice for offices and stores.
+**Roll carpet** has fewer seams and suits apartments, halls and rooms where nobody rolls a chair. A bad spot means a patch, and a patch can show.
+Whichever you pick, keep a box or a spare piece. The color you bought today will be hard to find in three years.
+
+=== [fact] When carpet becomes a trip hazard
+Federal accessibility standards want carpet <a href="https://www.ada.gov/law-and-regs/design-standards/2010-stds/">securely attached, with a pile no higher than half an inch and exposed edges fastened down</a>. Walk the doorways first. A lifted edge there catches wheels and toes, and it is often the smallest repair on the list. Mark it with a chair or a cone until it is fixed.
+
+=== Keeping the store or office open
+1. Pick the order. | One room, one aisle or one row of desks at a time, with a clear way to the exit.
+2. Clear the section. | Small things come off the floor before we arrive. We move the furniture listed in the price.
+3. Pull and prep. | Old carpet up, old glue scraped, low spots filled. This is the loud part, so it goes early or late in the day.
+4. Lay it. | The new section goes down and the edge is taped safe where it meets the old one.
+5. Give it back. | We tell you when chairs and carts can roll on it, because glue needs time.
+Evening and weekend work is by appointment. Tell us who has the keys and the alarm code.
+
+=== What moves the price
+- **Size and shape.** Many small rooms waste more carpet than one big one.
+- **What is underneath.** Scraping old glue can take longer than laying new tile.
+- **Furniture.** Full desks and shelves are slow. An empty room is quick.
+- **Hours.** Night work and many short visits cost more than one long day.
+- **Hauling.** Old carpet is heavy, and an upper floor means many trips.
+
+=== Before old floors come up
+Old tile and glue can hide under carpet, and some of it <a href="https://www.epa.gov/asbestos/learn-about-asbestos">contains asbestos</a>. State guidance says an accredited professional <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos/before-you-demo-or-renovate">must inspect a building before renovation starts</a>. Send us the report if you have one.
+
+=== What goes with it
+Paint before carpet, so nobody has to be careful of the new floor. See <a href="/services/commercial-painting">commercial painting</a>. For vinyl plank, vinyl tile and wall base, go to <a href="/services/commercial-flooring">commercial flooring</a>. Between tenants, we price carpet with the rest of the unit under <a href="/services/apartment-turns">apartment turns</a> or <a href="/commercial/suite-make-ready">suite make ready</a>.
+We don't clean carpet.
+---
+Q: We have two boxes of leftover carpet tile. Will they match?
+A: They match the day they were bought. The floor has faded since. We can spread the new squares around, or put them under desks and move the worn ones there.
+Q: Can new carpet go over the old?
+A: Usually not. Old carpet moves, and the new layer will ripple. Carpet tile needs a flat, clean floor below it.
+Q: Can you fix just the doorway?
+A: Yes. A loose edge or a broken strip at one door is a normal job. Ask us to look at the other doorways while we are there.
+Q: What do you need to give a price?
+A: Room sizes, a photo of each room and one close photo of the problem. We measure in person before the final number.

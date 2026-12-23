@@ -26,11 +26,11 @@ Already have a report? Send it. We need to see that it covers the rooms and the 
 
 === Permits and notices
 State law puts <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">demolition on the list of work that needs a permit</a>, with an exception for some smaller jobs. Raleigh has a permit for taking down <a href="https://raleighnc.gov/permits/services/commercial-demolition">part or all of a commercial building</a>, and a separate one for interior changes. If the new build out already has a permit, the demolition may be covered by it. Check before you book anything.
-The state also wants notice of a demolition at least 10 working days ahead, even when no asbestos was found. Ask early whether your job counts, because those two weeks are easy to forget.
+If anything that holds the building up is coming out, the state wants <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos/frequently-asked-questions">notice at least 10 working days ahead</a>, even with no asbestos. So does removing 160 square feet or more of regulated asbestos material.
 
 === How the job runs
 1. Walk it. | We mark what goes, what stays and which walls may be holding something up.
-2. Shut things off. | <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.850">Federal safety rules</a> call for power, gas, water and other lines to be shut off, capped or controlled first. Licensed electricians and plumbers do their part of that.
+2. Shut things off. | <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.850">Federal safety rules</a> call for power, gas, water and other lines to be shut off, capped or controlled first. That is licensed work.
 3. Protect the neighbors. | Plastic at the openings, covers on the vents, and mats along the path to the elevator.
 4. Take it out. | Top down: ceiling, walls, then floor.
 5. Haul and sweep. | You get an empty room and photos, with anything we found behind the walls. Dusting ledges and glass before you hand over keys is <a href="/services/post-construction-cleaning">a separate cleaning</a>.

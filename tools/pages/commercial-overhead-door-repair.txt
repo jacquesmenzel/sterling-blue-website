@@ -35,7 +35,7 @@ Most of the weight is held by springs. A federal building specification asks for
 - Springs, cables and drums
 - Dented panels and slats, when the maker still sells them
 - Bottom seals, side seals and weatherstrip
-- Locks, slide bolts and pull ropes
+- Slide bolts and pull ropes
 - Guards at the track where forklifts hit it
 
 === When there is a motor

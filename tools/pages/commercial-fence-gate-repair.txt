@@ -33,7 +33,7 @@ A bollard is a steel post in deep concrete that stops a car before your building
 - Beside a dumpster wall or gate post
 - At the corners of a loading bay
 - Next to gas meters, transformers and outdoor cooling units
-Leave room for wheelchairs. Federal standards want a door or gate opening to give <a href="https://www.ada.gov/law-and-regs/design-standards/2010-stds/">at least 32 inches of clear width</a>. A thin post bolted to the surface is a sign with a hat on. It guides careful drivers and stops nobody.
+Leave room for wheelchairs. Federal standards want <a href="https://www.ada.gov/law-and-regs/design-standards/2010-stds/">at least 36 inches of clear width</a> along a walking route, so measure the gap between posts before they are set. A thin post bolted to the surface is a sign with a hat on. It guides careful drivers and stops nobody.
 
 === Before anyone digs
 State law says whoever digs must <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html">give notice at least three full working days ahead</a>, so buried lines can be marked. That applies to one post hole as well as to fifty. The marks cover public lines. Your own lines to parking lot lights or sprinklers usually aren't on them, so show us where they run.

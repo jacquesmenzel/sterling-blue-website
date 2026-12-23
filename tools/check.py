@@ -31,7 +31,7 @@ REDIRECTS = {"/services/deck-repair": "/services/deck-replacement", "/services/c
 # Never on any page, in text, alt text, descriptions or labels for Google.
 BANNED = [
     r"subcontract", r"\bsub crew", r"\bour subs\b", r"partner compan", r"third.party", r"specialist we hire", r"right trade", r"in.house",
-    r"our own employees", r"line up (the|an) engineer", r"sort out the trades", r"\bfully licensed\b", r"licensed contractor", r"licensed and insured", r"we.re insured", r"we are insured",
+    r"our own employees", r"line up (the|an) engineer", r"done by (a )?licensed", r"questions we get", r"\bre.?key", r"locksmith", r"landscape contractor", r"plumbing services", r"\bmonthly\b", r"\bquarterly\b", r"once a quarter", r"licensed (plumbers|electricians) (and|do)", r"goes to a licensed",  r"sort out the trades", r"\bfully licensed\b", r"licensed contractor", r"licensed and insured", r"we.re insured", r"we are insured",
     r"\bwe are licensed\b", r"we.re licensed", r"\bbonded\b", r"\bour (license|insurance)\b", r"years in business", r"years of experience", r"since (19|20)\d\d, we",
     r"guarantee", r"satisfaction", r"\b911\b", r"\btestimonial", r"five.star", r"5.star", r"top.rated", r"of our clients",
     r"charge to come out", r"\billustrations?\b", r"stock (photo|picture|image)", r"(sample|example) (photo|picture|image)", r"not our work",
@@ -274,11 +274,11 @@ for old in OLD:
 
 # every page links out to three related pages
 for p in real:
-    if len(outgoing.get(p, set()) | {l[0] for l in pages[p].links if "nav" in raw[p] and l[0] in real and l[3] == "other" and f'<a class="link" href="{l[0]}"' in raw[p][raw[p].find("<main"):raw[p].find("</main>")]} - {p}) < 3 and p != "/contact":
+    if len(outgoing.get(p, set()) | {l[0] for l in pages[p].links if "nav" in raw[p] and l[0] in real and l[3] == "other" and f'<a class="link" href="{l[0]}"' in raw[p][raw[p].find("<main"):raw[p].find("</main>")]} - {p}) < 3 and p not in ("/contact", "/privacy"):
         bad(p, "links to fewer than three pages")
 
     block = re.search(r'<nav aria-labelledby="rel".*?</nav>', raw[p], re.S)
-    if p not in INDEXES | {"/contact"} and not (block and 3 <= block[0].count("<a ") <= 5):
+    if p not in INDEXES | {"/contact", "/privacy"} and not (block and 3 <= block[0].count("<a ") <= 5):
         bad(p, "the related block should have 3 to 5 links")
 
 # links from inside sentences

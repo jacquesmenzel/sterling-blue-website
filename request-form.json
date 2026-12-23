@@ -1,4 +1,3 @@
 {
-  "enabled": true,
-  "note": "One switch for the request form on every page. false shows the call panel and the proxy in _worker.js refuses leads. Set true only after Sterling Blue has its own CRM account (STERLINGBLUE_TENANT_ID), because without it the CRM files these leads under another company."
+  "enabled": true
 }

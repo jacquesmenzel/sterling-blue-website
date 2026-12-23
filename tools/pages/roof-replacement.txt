@@ -34,8 +34,8 @@ Roofers count in squares. One square is 100 square feet of roof. Your roof is bi
 So 2,000 square feet covered at a 6 inch rise is about 2,240 square feet, or a little over 22 squares. Include the eaves and the garage, and expect some extra for waste. If one bid says 23 and another says 34, somebody measured the wrong house.
 
 === [fact] Three things North Carolina says about it
-- **Two layers is the end.** The state code <a href="https://www.oah.nc.gov/residential-code-final-revised-rules-combined/open">won't allow another roof on top</a> when two are already there, or when the old one is soaked or worn out.
-- **Metal drip edge may be missing from the price.** The state requires it only when <a href="https://www.ncosfm.gov/2017-2022-approved-amendments-220315residential-code/open">the shingle maker's instructions do</a>. Ask for it by name.
+- **A replacement goes down to the wood.** The state code says a roof replacement <a href="https://www.ncosfm.gov/2017-2022-approved-amendments-220315residential-code/open">includes taking off the old layers down to the deck</a>. If a bid leaves the old shingles on, it is a different job.
+- **Metal drip edge may be missing from the price.** The same code requires it only when the shingle maker's instructions do. Ask for it by name.
 - **A permit depends on the cost.** At $40,000 or less, a replacement with <a href="https://www.ncosfm.gov/guidance-papers/gs-160d-1110c-application-construction-permit-exceptions/open">no more than 15 percent new decking</a> is usually exempt. Over that, it needs one, and the job also takes a <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html">licensed general contractor</a>.
 
 === Worth paying a little more for
@@ -57,7 +57,7 @@ New <a href="/services/siding-replacement">siding</a> on the list as well? Roof 
 The state insurance department calls <a href="https://www.ncdoi.gov/avoiding-predatory-roofing-scams">10 to 20 percent a normal deposit</a> and full payment up front a red flag. It also warns against signing over your insurance benefits. After hail or wind, talk to your insurer before you choose a roofer.
 ---
 Q: Can new shingles go over the old ones?
-A: Over a single sound layer, the code may allow it. We would still take the old roof off, because otherwise nobody sees the wood and old flashing stays where it is.
+A: Ask your inspections office what it allows on your house. We would still take the old roof off, because otherwise nobody sees the wood and old flashing stays where it is.
 Q: How long will it take?
 A: Size, slope, layers and weather decide. We put the expected days in writing and don't open a roof when rain is on the way.
 Q: Which color should I pick?

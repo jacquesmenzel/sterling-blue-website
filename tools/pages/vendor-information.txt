@@ -1,14 +1,33 @@
 path: /commercial/vendor-information
 crumb: Vendor information
 title: Vendor Information for Facility and AP Teams | Sterling Blue
-desc: What to send us to open a vendor account, how work orders, purchase orders and invoices are handled, and what to ask before you approve us. (919) 704-7447.
-h1: Set us up as a vendor
-lede: For the person in accounting or facilities who has to approve a contractor before the repair can happen. Here is what we need from you and what you can ask of us.
+desc: Our details, trades and area, how to send a work order, and how purchase orders and invoices are handled. Raleigh and Durham. (919) 704-7447.
+h1: Vendor information: set us up for work orders
+lede: Everything your facilities or accounts payable team needs to approve us. Send your packet or portal invitation and we will fill it in.
 service: 
 photos: sample certificate, sample invoice and sample photo report, names removed
 req: Start a vendor file
 reqtext: Have your vendor packet or portal invitation handy, plus the name of the person who approves it.
 ---
+=== [paper] Our details
+<dl class="paper">
+<div><dt>Legal name</dt><dd>Sterling Blue Construction LLC</dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+19197047447">(919) 704-7447</a></dd></div>
+<div><dt>Office hours</dt><dd>Monday to Friday, 8 am to 6 pm</dd></div>
+<div><dt>Trades</dt><dd>Painting, carpet and flooring, drywall, doors, restrooms, small repairs, roof repair, parking lots, pressure washing</dd></div>
+<div><dt>Area</dt><dd>Raleigh, Durham, Cary, Wake Forest, Apex, Garner, Holly Springs, Clayton</dd></div>
+<div><dt>Work orders</dt><dd>By phone, or with <a href="#request">the form on this page</a></dd></div>
+<div><dt>W-9</dt><dd>Sent to your accounts payable contact on request. We do not post it online.</dd></div>
+<div><dt>Insurance</dt><dd>Give us your required limits first. We will tell you in writing what we can provide before you open the account.</dd></div>
+<div><dt>License</dt><dd>Ask for the license name and number and we will send them with the packet.</dd></div>
+</dl>
+
+=== How to send a work order
+1. Call or use the form. | Call (919) 704-7447, or put the work order in the box at the bottom of this page.
+2. Give us five lines. | Property and suite, contact on site, the problem, the amount not to go over, and who to bill.
+3. Add your rules. | Check in steps, photos you need, and the work order or PO number.
+4. We confirm. | You hear from us about the time and the contact before anyone comes.
+
 === What to send us
 Every company has its own packet. Send yours as it is and we will fill in that one, not a form of our own.
 - Your vendor application or the portal invitation
@@ -17,16 +36,6 @@ Every company has its own packet. Send yours as it is and we will fill in that o
 - The legal name and address to bill
 - Your invoice email and anything that must appear on the bill
 - Who can approve extra cost, and up to how much
-
-=== [paper] Our side of the file
-<dl class="paper">
-<div><dt>Legal name</dt><dd>Sterling Blue Construction LLC</dd></div>
-<div><dt>Phone</dt><dd><a href="tel:+19197047447">(919) 704-7447</a></dd></div>
-<div><dt>Office hours</dt><dd>Monday to Friday, 8 am to 6 pm</dd></div>
-<div><dt>W-9</dt><dd>Sent to your accounts payable contact on request. We do not post it online.</dd></div>
-<div><dt>Insurance</dt><dd>Give us your required limits first. We will tell you in writing what we can provide before you open the account.</dd></div>
-<div><dt>License</dt><dd>Ask for the license name and number and we will send them with the packet.</dd></div>
-</dl>
 
 === Purchase orders and billing
 Give us the PO or work order number with the request. We put it on the invoice so it does not sit in someone's inbox waiting for a match.

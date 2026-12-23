@@ -19,15 +19,15 @@ reqtext: Put a ruler beside the worst one, take a photo, and tell us how many mo
 The standard applies to accessible routes, such as the walk from the parking space to the door.
 
 === Three repairs, and where each one fails
-**Grinding or cutting.** The high edge is taken down to meet the low one. The federal highway agency's sidewalk guide <a href="https://webarchive.library.unt.edu/web/20161101082119/http://safety.fhwa.dot.gov/ped_bike/tools_solve/fhwasa13037/chap5.cfm">recommends it as a lasting repair for edges between a quarter and half an inch</a>. It will not fix a slab that tilts sideways, and too much of it leaves the concrete thin.
+**Grinding or cutting.** The high edge is taken down to meet the low one. The federal highway agency's sidewalk guide <a href="https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/pg-63-80-guide-maintaining-pedestrian-facilities-enhanced">recommends it as a lasting repair for edges between a quarter and half an inch</a>. It will not fix a slab that tilts sideways, and too much of it leaves the concrete thin.
 **Lifting.** Holes are drilled and material is pumped under the slab until it rises. The same guide suggests it for slabs that have sunk more than half an inch. It warns that the slab can sag again if nobody finds out why it sank. The small filled holes stay visible.
 **Replacing.** Cut out one square, fix the ground, pour a new one. It costs the most for one spot and it is right for broken panels.
 A wedge of asphalt against the edge is a fourth choice. The guide calls it a temporary repair.
 
 === [split] Ask what moved it
 Concrete doesn't move by itself. If we fix the edge and leave the cause, you will be back.
-A downspout emptying beside the walk washes the soil out, so the slab sinks. A root grows, so the slab rises. A truck parks on a walk made for feet, so it cracks. A water pipe leaks, and the ground turns soft in dry weather. That last one needs a licensed plumber before it needs us.
-If water runs under the walk, look at <a href="/services/erosion-control">erosion control</a> for the slope beside it, or <a href="/services/yard-drainage">yard drainage</a> at a house. Cutting a big root can weaken the tree, so ask an arborist first.
+A downspout emptying beside the walk washes the soil out, so the slab sinks. A root grows, so the slab rises. A truck parks on a walk made for feet, so it cracks. A water pipe leaks, and the ground turns soft in dry weather. That last one has to be fixed before the concrete is. Electrical and plumbing work is licensed work in North Carolina.
+If water runs under the walk, start with <a href="/services/commercial-drainage">site drainage</a>, then look at <a href="/services/erosion-control">erosion control</a> for the slope beside it, or <a href="/services/yard-drainage">yard drainage</a> at a house. Cutting a big root can weaken the tree, so ask an arborist first.
 
 === Make a map, not a list of complaints
 Walk the whole property once with chalk, a ruler and a phone. Mark each edge over a quarter inch, photograph it with the ruler in the picture and number it on a site plan. Sort them:
