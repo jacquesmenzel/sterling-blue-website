@@ -1,0 +1,58 @@
+path: /services/stormwater-pond-maintenance
+crumb: Stormwater ponds
+title: Stormwater Pond Maintenance and Repair | Raleigh, Apex
+desc: Mowing, clearing and repairs for the ponds, rain gardens and drains your property has to report on every year. Free walkthrough. Call (919) 704-7447.
+h1: Stormwater pond maintenance and repair in Raleigh, Durham and Apex
+lede: If your property has a pond, a rain garden or a big pipe under the parking lot that holds storm water, someone has to report on it every year. We look after the thing itself, so the report has good news in it.
+service: Stormwater pond maintenance and repair
+photos: one pond bank and one outlet, before and after
+req: Which pond or drain is it?
+reqtext: Send the address, a photo and the month your report is due. If you have a failed report, send that first.
+---
+=== Which one do you have?
+| What you see | What it is | What we look at first |
+| Water in it all year | Wet pond | Banks, the outlet box and grass on the dam |
+| A grassy bowl that fills in a storm | Dry pond | Silt at the inlet and water that will not leave |
+| A planted bed that sits low | Rain garden | Dead plants, packed mulch and a blocked drain |
+| A grate or a manhole and nothing else | Sand filter or underground pipe | Trash, silt and how deep it is |
+Not sure? Raleigh keeps <a href="https://raleighnc.gov/stormwater/stormwater-devices">a page on each type</a>, and tracks more than 2,200 of them on private property. Or send us a photo and the address.
+
+=== What we do
+- Cut the banks and the dam, and clear brush before it turns into trees
+- Clear trash and silt from inlets, outlets and grates
+- Dig out built up silt and take it off the site
+- Repair washouts with soil, matting or stone
+- Repair damaged pipes, grates and outlet boxes
+- Take dated photos you can put with your report
+
+=== [split] The report is a separate job
+A licensed North Carolina engineer, landscape architect or surveyor inspects the pond and seals the yearly report. Raleigh lets some small older sites use a form with no seal, so ask which one is yours.
+Tell us if you already have someone for the report. Either way, we would like to see the pond weeks before the inspection, while there is still time to fix what it would fail for.
+
+=== When is it due?
+**Raleigh.** Every year on the date the city accepted the finished device. A late report <a href="https://raleighnc.gov/stormwater/services/submit-stormwater-device-inspection-report">can bring enforcement and fines</a>.
+**Apex.** The town lists a month for each device and <a href="https://apexnc.org/516">mails a notice the month before</a>. It asks for photos and proof of regular care along with the report.
+**Durham.** The city and the county run separate programs, so first find out which one approved yours. The <a href="https://dconc.gov/Engineering-and-Environmental1/Documents/Stormwater-and-Erosion/Forms/EXTERNAL-WET-POND-FORM_CURRENT.pdf">county form</a> needs an engineer or landscape architect with stormwater training, and the county charges $100 per device.
+
+=== [fact] Once a year is not enough
+The state manual says wet ponds and rain gardens should be <a href="https://deq.nc.gov/media/10110/download">checked every month</a>, and dry ponds and sand filters every three months. It also asks for a check within 24 hours of a rain of more than one inch.
+A tree on the dam is its own problem. Roots weaken the bank, and the state says to <a href="https://deq.nc.gov/media/17546/download">ask a dam safety specialist</a> before taking one out. Cut the seedlings while they are small and you never have that talk.
+
+=== If it already failed
+Do not ignore it. In Raleigh, a request for more time goes in with the failed report and proof that repairs are scheduled. The city decides each case, and asking once may stop you from asking again. In Apex, the report is still due on time, and then you get 60 days for the repairs.
+Send us the report. We will walk the pond with it in hand and price each item on its own line.
+
+=== What we leave out
+x The sealed inspection report
+x New ponds and changes to an approved design
+x Weed or algae killer. State law <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-452.html">requires a license</a> for anyone in the business of applying it
+Bare slopes nearby send dirt into the pond, so see <a href="/services/erosion-control">erosion control</a>. We also handle <a href="/services/commercial-pressure-washing">pressure washing</a> that keeps dirty water out of the drains, <a href="/services/apartment-pressure-washing">apartment communities</a>, and the rest of the list for <a href="/commercial/property-managers">property managers</a>.
+---
+Q: We are a homeowners' association. Is this really ours?
+A: Usually, if it sits on common land. The recorded maintenance agreement says so. Look for it with your plat and covenants, or ask the city or town for a copy.
+Q: Can we just mow it ourselves?
+A: Mowing, yes. Silt, pipes and washouts take heavier machines, so leave those to us. Keep mowers well back from a wet edge.
+Q: What makes one pond cost more than another?
+A: How a machine gets to it, how much silt has to come out, how wet it is, and where the silt can go. The walkthrough and the estimate are free.
+Q: The water stays for days. Is that bad?
+A: In a wet pond, no. In a dry pond, the state manual says water standing more than 5 days after a storm means the outlet should be checked for a clog.

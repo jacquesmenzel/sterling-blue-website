@@ -3,7 +3,7 @@ crumb: Restaurants
 title: Restaurant Building Repair | Raleigh, Durham, Clayton
 desc: Back doors, kitchen wall panels, floors, cove base, ceiling tile, restrooms and dumpster pads repaired between close and prep. (919) 704-7447.
 h1: Restaurant building repairs
-lede: We fix the building, not the kitchen equipment. If it is a door, wall, floor, ceiling, restroom or dumpster pad, call us. For a cooler, fryer or hood, call an equipment company.
+lede: We fix the building and clean the hood. If it is a door, wall, floor, ceiling, restroom, dumpster pad or a greasy exhaust duct, call us. For a cooler or a fryer, call an equipment company.
 service: Restaurant building repair
 photos: one after-close job with start and finish times
 req: What needs fixing before the next shift?
@@ -35,6 +35,6 @@ A: Call as soon as you have it. Read out the building items first and the date t
 Q: Can you come after we close?
 A: Evening work is by appointment. Someone with keys and the alarm code has to be there at the start, and we need to agree on who locks up.
 Q: Do you clean hoods or fix grease traps?
-A: No. A hood cleaning company handles the first, and a licensed plumber or grease hauler handles the second.
+A: Hoods, yes. We clean the hood, the filters, the duct and the roof fan after you close. See <a href="/services/restaurant-hood-cleaning">hood cleaning</a>. Grease traps, no. A licensed plumber or a grease hauler handles those.
 Q: Our landlord says the back door is our problem. Is it?
 A: Your lease decides that. Look for the words "exterior doors" and "maintenance." We can send the photos and price to whichever of you is paying.

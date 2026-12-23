@@ -1,0 +1,60 @@
+path: /services/playground-repair
+crumb: Playground repair
+title: Playground Repair and Safety Surfacing | Raleigh, Durham
+desc: Worn swings, loose bolts and thin mulch put right at child care centers, schools, churches and associations. Free walkthrough. Call (919) 704-7447.
+h1: Playground repair and surfacing
+lede: The mulch has gone thin under the swings and a bolt cap is missing on the climber. Small things, until a child finds them. Let's walk it together.
+service: Playground repair and surfacing
+photos: mulch depth at a post before and after, one replaced part
+req: Tell us about your playground
+reqtext: Who plays there and how old are they? Add the maker's name from the label if you can find it.
+---
+=== Start with a ruler
+Push it down to the hard ground in four places: under each swing, at the end of each slide, below the highest platform and by the gate. Write down the numbers.
+Mulch gets kicked away in exactly the spots where children land. The federal <a href="https://www.cpsc.gov/s3fs-public/325.pdf">playground safety handbook</a> says loose material packs down at least 25 percent over time. To end up with 9 inches, you put down 12.
+
+=== [fact] How deep is deep enough?
+There are two answers, and they are different.
+| Who says so | Highest place a child can stand or sit | Depth of wood chips |
+| Federal handbook, for public playgrounds | Up to 10 feet | At least 9 inches, after it has packed down |
+| State rule for child care centers | 5 feet or less | 6 inches |
+| State rule for child care centers | More than 5 but less than 7 feet | 6 inches |
+| State rule for child care centers | 7 to 10 feet | 9 inches |
+The handbook is advice. The <a href="http://reports.oah.state.nc.us/ncac/title%2010a%20-%20health%20and%20human%20services/chapter%2009%20-%20child%20care%20rules/10a%20ncac%2009%20.0605.pdf">state rule</a> is what a licensed center is checked on. Sand has different depths. For children two and older, soft ground must reach 6 feet past most equipment, and farther in front of and behind swings.
+If you are refilling anyway, filling to the deeper number costs a little more mulch and settles the question.
+
+=== What we repair
+- Mulch and wood chips topped up, raked level and marked on the posts so staff can see when it drops
+- Mats under swings and at slide exits
+- Swing seats, chains and hangers
+- Bolts, bolt caps, clamps and end caps
+- Cracked plastic panels and slides, when the maker still sells the part
+- Loose posts and footings that have worked up out of the ground
+- Borders, drainage and low spots that hold water
+Parts go on the way the maker's instructions say. The handbook asks for that, and it is why the label matters.
+
+=== When a part can't be fixed
+Some makers have closed, and some old sets have no parts left. We will not make up a piece for something a child hangs from. Take that item out of use, and we can price its removal. If the frame is rusting through at the ground, the money belongs in new equipment, not in another patch.
+
+=== For child care centers
+The state asks for a <strong>playground inspection every month</strong>, done by someone at the center with playground safety training. The signed checklists stay on file for 12 months. We don't replace that person. Give us the checklist after the walk and we will work from it, item by item, then give you photos to keep with it.
+Two more things from the same rule are easy to test with a tape measure. Openings in equipment must be smaller than 3 and a half inches or larger than 9. Fences around the play area must be at least 4 feet high.
+
+=== Close it today if you see
+A swing hanging from one side. A sharp edge or a broken part at a child's height. A post that moves when you lean on it. Concrete showing at the foot of a climber. Tape it off, tell the staff, then call. Bare ground under a swing belongs on that list too.
+
+=== What we leave out
+x New playgrounds and large structures
+x Wood play sets
+x Steps, railings and platforms
+x A certified safety inspection or a statement that the playground meets a standard
+While we are there, we can look at <a href="/services/commercial-door-repair">gates and doors to the yard</a>, <a href="/services/commercial-pressure-washing">green walkways</a> and the <a href="/services/commercial-handyman">small repairs inside</a>. Associations with a pond should also see <a href="/services/stormwater-pond-maintenance">stormwater ponds</a>.
+---
+Q: Can parents or volunteers spread the mulch?
+A: Yes. Order material meant for playgrounds. The handbook warns against mulch made from treated wood. Measure the depth when they finish.
+Q: Is rubber better than wood chips?
+A: It stays put better if it is poured or laid as tile, and it is easier to roll a wheelchair over. It can also crack or lift at the seams. For a small yard that gets raked every week, chips can work well.
+Q: Can you work while school is in?
+A: Not in the part being repaired. Tell us your breaks and nap times and we will plan around them. The area stays closed until tools and old parts are gone.
+Q: Is it safe when the ground freezes?
+A: The handbook says loose fill that has frozen solid mostly stops protecting, and recommends children stay off the equipment.

@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
-"""Build the site's shared parts and the commercial pages. Standard library only.
+"""Build the whole site: every .html page, the menus and sitemap.xml. Standard library only.
 
-    python3 tools/build.py
+    python3 tools/build.py      then      python3 tools/check.py
 
-1. tools/pages/*.txt        -> the 15 commercial pages (edit the .txt, never the built .html)
-2. header, menu and footer  -> stamped into every page, so a menu change is made once, here
-3. sitemap.xml              -> rebuilt; a page's date changes only when its content changes
+Never edit a built .html file. Edit its source:
+  tools/pages/*.txt    simple service pages in the small format below
+  tools/site/*.html    designed pages: "key: value" lines, "---", HTML, and optionally "---" and Q:/A: pairs
 
-Page source: "key: value" lines, "---", the body, "---", then Q:/A: pairs. In the body:
+ADD A SERVICE PAGE: put the .txt in tools/pages, then add one line to a group in BUSINESS or HOME
+below. That line puts it on the full index (/commercial/ or /services) and in sitemap.xml, gives it
+the right colors, breadcrumb and form, and picks its related links from the same group. Add a new
+group by adding a title and a list. The menus stay short on purpose: BUSINESS_MENU names the groups
+that are menu columns, HOME_MENU the home pages. A listed page with no source file is left out
+everywhere, and a link to a page that does not exist becomes plain text.
+
+.txt format: "key: value" lines, "---", the body, "---", then Q:/A: pairs.
+Keys: path crumb title desc h1 lede service req reqtext. Optional: photo (a name from PHOTOS),
+related (up to 5 paths with commas; otherwise neighbors in its group). In the body:
   === [kind] Heading   new section. kind: diagram, paper, split, fact (optional)
   - item / x item      included list / not included list
   1. Step | detail     numbered steps
@@ -15,102 +24,344 @@ Page source: "key: value" lines, "---", the body, "---", then Q:/A: pairs. In th
   <...>                raw HTML; anything else is a paragraph
 A diagram or paper section that comes first is placed beside the page heading.
 
-JOB PHOTOS: each page has a hidden <section class="job-photos">. The "photos:" line says what
-proof belongs there. To use it, put real photos in /images/jobs/, add them as <figure> elements
-in JOB_PHOTOS below, and the section appears. Only photos of our own work, with permission.
+In tools/site files (and in "key: value" lines) these also work:
+  {{photo name|class|sizes|first}}   {{cta}}   {{closing}}   {{form}}   {{faq Heading}}   {{related}}
+  {{draw deck}} (deck, crawl, pond, suite)   {{reviews}}   {{business index}}   {{home index}}   {{towns}}   {{articles}}
+  {{if /some/path}}shown when that page exists{{else}}shown when it does not{{end}}
+
+REVIEWS: tools/reviews.json, a list of {name, date, stars, text}. Shown word for word on the home
+page. No file or an empty list: no reviews section.
 """
 import datetime
+import hashlib
 import html
 import json
 import pathlib
 import re
 
+import drawings
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://sterlingblueconstruction.com"
 TEL, PHONE = "tel:+19197047447", "(919) 704-7447"
-VERSION = "20261222c"
-TOWNS = ["Raleigh", "Durham", "Cary", "Garner", "Clayton", "Apex", "Holly Springs",
-         "Fuquay-Varina", "Wake Forest", "Knightdale"]
-JOB_PHOTOS = {}  # {"/services/commercial-door-repair": '<figure><img ...><figcaption>...</figcaption></figure>'}
 
-COMMERCIAL = [
-    ("/services/commercial-handyman", "Small repairs"),
-    ("/services/commercial-door-repair", "Doors"),
-    ("/services/commercial-painting", "Painting"),
-    ("/services/commercial-drywall-repair", "Drywall"),
-    ("/services/ceiling-tile-replacement", "Ceiling tile"),
-    ("/services/commercial-flooring", "Flooring"),
-    ("/services/commercial-restroom-repair", "Restrooms"),
-    ("/services/commercial-pressure-washing", "Pressure washing"),
-    ("/services/apartment-pressure-washing", "Apartment washing"),
+# (address, name in menus, line on the /commercial/ page)
+START = [
+    ("/services/apartment-turns", "Apartment turns", "Paint, patch, floors, doors and the punch list between tenants."),
+    ("/services/commercial-handyman", "Small repairs", "Shelves, blinds, hinges, trim and the odd jobs nobody has time for."),
+    ("/services/commercial-door-repair", "Doors", "Closers, hinges, panic bars, latches and weatherstrip on swing doors."),
+    ("/services/commercial-pressure-washing", "Commercial pressure washing", "Entry walks, storefronts and dumpster pads."),
+    ("/commercial/suite-make-ready", "Suite make ready", "Empty offices and shops made ready to show."),
+]
+TRADES = [
+    ("/services/commercial-painting", "Painting", "Offices, shops and suites, painted in sections around your hours."),
+    ("/services/commercial-drywall-repair", "Drywall", "Holes, dents and leak damage, taken through to finished paint."),
+    ("/services/ceiling-tile-replacement", "Ceiling tile", "Stained tile swapped for a match, sagging grid pulled level."),
+    ("/services/commercial-flooring", "Flooring", "Carpet tile, vinyl plank, wall base and worn transitions."),
+    ("/services/commercial-restroom-repair", "Restrooms", "Partitions, stall latches, grab bars, dispensers and mirrors."),
+    ("/services/apartment-pressure-washing", "Apartment pressure washing", "Breezeways and walks, one building at a time."),
+]
+OUTSIDE = [
+    ("/services/stormwater-pond-maintenance", "Stormwater ponds", "Banks cut, drains cleared and washouts fixed before the yearly report is due."),
+    ("/services/parking-lot-striping-repair", "Parking lots", "Potholes and cracks fixed first, then fresh lines and accessible spaces laid out right."),
+    ("/services/interior-demolition", "Interior demolition", "Old walls, ceilings and floors taken out, hauled off and swept."),
+    ("/services/playground-repair", "Playgrounds", "Mulch brought back to depth, and worn swings, bolts and panels replaced."),
+    ("/services/commercial-roof-repair", "Roof repair", "Leaks, seams, flashing and drains on flat roofs, with photo care visits."),
+    ("/services/restaurant-hood-cleaning", "Hood cleaning", "Hood, filters, duct and roof fan cleaned after close, with photos and records."),
+    ("/services/erosion-control", "Erosion control", "Silt fence put in and repaired, and bare slopes covered."),
+    ("/services/commercial-caulking-waterproofing", "Caulking and waterproofing", "Worn joints and window seals cut out and sealed again to keep rain out."),
 ]
 BUILDINGS = [
-    ("/commercial/property-managers", "Property managers"),
-    ("/commercial/medical-dental-offices", "Medical and dental"),
-    ("/commercial/restaurants", "Restaurants"),
-    ("/commercial/retail-stores", "Retail stores"),
-    ("/commercial/vendor-information", "Vendor information"),
+    ("/commercial/property-managers", "Property managers", "Several addresses, tenants to notify and an owner who wants photos."),
+    ("/commercial/medical-dental-offices", "Medical and dental", "Work after the last patient, with dust kept out of treatment rooms."),
+    ("/commercial/restaurants", "Restaurants", "Back doors, wall panels, floors and restrooms, between close and prep."),
+    ("/commercial/retail-stores", "Retail stores", "Entrance trouble, fitting rooms and work orders from corporate."),
+    ("/commercial/vendor-information", "Vendor information", "For the person who has to set us up before we can be paid."),
 ]
-HOMES = [
-    ("/services/deck-building", "Deck building"),
-    ("/services/screen-porches", "Screen porches"),
-    ("/services/crawl-space-encapsulation", "Crawl space encapsulation"),
-    ("/services/crawl-space-insulation", "Crawl space insulation"),
-    ("/services/crawl-space-repair", "Crawl space repair"),
+# Every business service, by group, as shown on /commercial/.
+BUSINESS = [
+    ("What we fix", START + TRADES),
+    ("Outside and specialty", OUTSIDE),
+    ("More building services", [
+        # ("/services/example-page", "Name", "One line for the /commercial/ page."),
+    ]),
 ]
+# Every home service, by group, as shown on /services.
+HOME = [
+    ("Under the house", [
+        ("/services/crawl-space-encapsulation", "Crawl space encapsulation", "We measure first, then seal, insulate and dry it, with the permit pulled. Three choices, side by side."),
+        ("/services/crawl-space-insulation", "Crawl space insulation", "Under the floor or on the walls, and when each one is wrong."),
+        ("/crawl-space-encapsulation-cost", "Crawl space encapsulation cost", "The values on 309 local permits, by town, and what moves your price."),
+    ]),
+    ("Porches and decks", [
+        ("/services/screen-porches", "Screened porches", "Floor, roof and screens built as one job."),
+        ("/services/deck-building", "Deck building", "New wood and composite decks, drawn, permitted and built for one price."),
+        ("/services/deck-replacement", "Deck replacement", "The old one out, a new one in, on footings an inspector has looked at."),
+    ]),
+    ("Inside the house", [
+    ]),
+    ("Outside the house", [
+    ]),
+]
+HOME_PHOTO = {"Under the house": "crawl-space", "Porches and decks": "deck-yard"}  # optional picture beside a group
+
+# The menus. Keep them short: everything else is one click away on the two full indexes.
+BUSINESS_MENU = [("Start here", START), ("More trades", TRADES), ("Outside and specialty", OUTSIDE), ("Your building", BUILDINGS)]
+HOME_MENU = ["/services/crawl-space-encapsulation", "/services/crawl-space-insulation", "/services/screen-porches", "/services/deck-building", "/services/deck-replacement"]
+
+# A town becomes a link on the day its page exists. Until then it is plain text.
+AREAS = [("/areas/raleigh-nc", "Raleigh"), ("/areas/durham-nc", "Durham"), ("/areas/cary-nc", "Cary"),
+         ("/areas/wake-forest-nc", "Wake Forest"), ("/areas/apex-nc", "Apex"), ("/areas/garner-nc", "Garner"),
+         ("/areas/holly-springs-nc", "Holly Springs"), ("/areas/clayton-nc", "Clayton")]
+OTHER = [("/", "Home"), ("/commercial/", "All building services"), ("/services", "All home services"),
+         ("/areas", "Towns we serve"),
+         ("/about", "About"), ("/contact", "Request service"), ("/blog/", "Articles"),
+         ("/blog/deck-cost-raleigh-nc", "Deck cost guide"), ("/blog/composite-vs-wood-decking", "Composite vs wood decking"),
+         ("/blog/best-time-build-deck-nc", "Best time to build a deck"),
+         ("/blog/crawl-space-encapsulation-signs", "Signs a crawl space needs work"),
+         ("/blog/crawl-space-vapor-barrier", "Vapor barrier guide")]
+
+LISTS = [rows for _, rows in BUSINESS] + [BUILDINGS] + [rows for _, rows in HOME] + [AREAS, OTHER]
+NAMES = {row[0]: row[1] for group in LISTS for row in group}
+TOWNS = [n for _, n in AREAS]
+HOME_PATHS = {row[0] for _, rows in HOME for row in rows}
+
+# Shown as links near the end of a page. A page not listed here gets the next pages in its group.
+RELATED = {
+    "/services/commercial-door-repair": ["/services/commercial-handyman", "/services/apartment-turns", "/commercial/retail-stores", "/commercial/restaurants"],
+    "/services/commercial-painting": ["/services/apartment-turns", "/commercial/suite-make-ready", "/services/commercial-drywall-repair", "/services/commercial-flooring"],
+    "/services/commercial-drywall-repair": ["/services/commercial-painting", "/services/ceiling-tile-replacement", "/services/apartment-turns", "/commercial/suite-make-ready"],
+    "/services/ceiling-tile-replacement": ["/services/commercial-drywall-repair", "/commercial/suite-make-ready", "/commercial/medical-dental-offices", "/areas/cary-nc"],
+    "/services/commercial-flooring": ["/services/commercial-painting", "/services/apartment-turns", "/commercial/suite-make-ready", "/commercial/medical-dental-offices"],
+    "/services/commercial-restroom-repair": ["/services/commercial-handyman", "/commercial/restaurants", "/services/commercial-door-repair", "/commercial/property-managers"],
+    "/services/commercial-pressure-washing": ["/services/apartment-pressure-washing", "/commercial/retail-stores", "/commercial/restaurants", "/areas/raleigh-nc"],
+    "/services/apartment-pressure-washing": ["/services/apartment-turns", "/services/commercial-pressure-washing", "/commercial/property-managers", "/areas/durham-nc"],
+    "/commercial/property-managers": ["/services/apartment-turns", "/commercial/vendor-information", "/services/commercial-handyman", "/services/apartment-pressure-washing"],
+    "/commercial/medical-dental-offices": ["/services/commercial-flooring", "/services/ceiling-tile-replacement", "/services/commercial-painting", "/commercial/suite-make-ready"],
+    "/commercial/restaurants": ["/services/restaurant-hood-cleaning", "/services/commercial-door-repair", "/services/commercial-restroom-repair", "/services/commercial-pressure-washing", "/commercial/vendor-information"],
+    "/commercial/retail-stores": ["/services/commercial-door-repair", "/services/commercial-painting", "/services/commercial-pressure-washing", "/commercial/vendor-information"],
+    "/services/stormwater-pond-maintenance": ["/services/erosion-control", "/commercial/property-managers", "/services/parking-lot-striping-repair", "/areas/raleigh-nc", "/areas/durham-nc"],
+    "/services/parking-lot-striping-repair": ["/services/commercial-pressure-washing", "/services/stormwater-pond-maintenance", "/commercial/retail-stores", "/commercial/property-managers"],
+    "/services/interior-demolition": ["/commercial/suite-make-ready", "/services/commercial-drywall-repair", "/services/ceiling-tile-replacement", "/commercial/restaurants"],
+    "/services/playground-repair": ["/services/commercial-handyman", "/services/erosion-control", "/services/commercial-pressure-washing", "/commercial/property-managers"],
+    "/services/commercial-roof-repair": ["/services/commercial-caulking-waterproofing", "/services/ceiling-tile-replacement", "/services/commercial-drywall-repair", "/commercial/property-managers"],
+    "/services/restaurant-hood-cleaning": ["/commercial/restaurants", "/services/commercial-roof-repair", "/services/commercial-pressure-washing", "/commercial/vendor-information"],
+    "/services/erosion-control": ["/services/stormwater-pond-maintenance", "/services/parking-lot-striping-repair", "/commercial/property-managers", "/commercial/vendor-information"],
+    "/services/commercial-caulking-waterproofing": ["/services/commercial-roof-repair", "/services/commercial-door-repair", "/services/commercial-painting", "/commercial/property-managers"],
+    "/commercial/vendor-information": ["/commercial/", "/commercial/property-managers", "/commercial/retail-stores", "/services/commercial-handyman"],
+}
+
+PHOTOS = {  # name: what is in the picture
+    "brick-row": "One story brick building with glass storefront doors and a ladder standing by one of them",
+    "ceiling-tile": "Gloved hands lifting a white ceiling tile into its metal grid",
+    "chalk-line": "Blue chalk line across pine deck boards beside a red chalk reel",
+    "crawl-space": "Closed crawl space with a white liner on the ground and walls and a dehumidifier",
+    "deck-yard": "Low deck with a table and chairs behind a brick house",
+    "door-closer": "Gloved hands turning a screw on a metal door closer",
+    "pond-bank": "Stormwater pond with a grass bank and a concrete outlet beside a parking lot",
+    "pressure-wash": "Concrete walk being pressure washed, half dark and half clean",
+    "raleigh-street": "Street of brick houses under tall pines",
+    "screened-porch": "Screened porch with wicker chairs, looking out at trees",
+    "vacant-unit": "Empty painted room with a paint tray on a drop cloth",
+}
+PHOTO_FOR = {  # pictures for the .txt pages; a "photo:" line in the .txt does the same
+    "/services/commercial-door-repair": "door-closer", "/services/ceiling-tile-replacement": "ceiling-tile",
+    "/services/commercial-pressure-washing": "pressure-wash", "/services/apartment-pressure-washing": "pressure-wash",
+    "/services/commercial-painting": "vacant-unit", "/services/commercial-flooring": "vacant-unit",
+    "/services/stormwater-pond-maintenance": "pond-bank", "/services/erosion-control": "pond-bank",
+    "/services/commercial-roof-repair": "brick-row", "/services/parking-lot-striping-repair": "brick-row",
+    "/services/interior-demolition": "vacant-unit", "/services/commercial-caulking-waterproofing": "brick-row",
+    "/commercial/property-managers": "brick-row", "/commercial/retail-stores": "brick-row",
+}
 
 
-def links(items, tag="a"):
-    out = "".join(f'<a href="{u}">{t}</a>' for u, t in items)
-    return out if tag == "a" else "".join(f'<li><a href="{u}">{t}</a></li>' for u, t in items)
+# ---------------------------------------------------------------- small pieces
+
+def smart(text):
+    """Curly quotes in visible text. Tags, scripts, drawings and reviews are left alone."""
+    out, skip = [], None
+    for part in re.split(r"(<[^>]+>)", text):
+        if part.startswith("<"):
+            tag = re.match(r"</?(\w+)", part)
+            name = tag[1].lower() if tag else ""
+            if skip:
+                if part.startswith("</") and name == skip:
+                    skip = None
+            elif name in ("script", "style", "blockquote") and not part.startswith("</"):
+                skip = name
+        elif not skip:
+            part = re.sub(r'(^|[\s(\[])"', r"\1“", part).replace('"', "”")
+            part = re.sub(r"(^|[\s(\[“])'", r"\1‘", part).replace("'", "’")
+        out.append(part)
+    return "".join(out)
 
 
-PHONE_ICON = ('<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2'
-              'a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5'
-              'a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>')
-LOGO = '<a href="/" class="logo"><span class="logo-icon">SB</span><span class="logo-text">Sterling Blue<small>Construction LLC</small></span></a>'
+def tel(label="Call "):
+    return f'{label}<span class="nb">{PHONE}</span>'
 
-HEADER = f"""<!-- shared:header (built by tools/build.py) -->
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="header" id="header">
-    <div class="top-bar"><div class="container"><span>Licensed contractor. Raleigh, Garner and Clayton, NC</span><span>Monday to Friday, 8 am to 6 pm</span></div></div>
-    <nav class="nav" aria-label="Main">
-      {LOGO}
-      <ul class="nav-links">
-        <li class="nav-dropdown"><a href="/commercial/">For businesses and property managers</a>
-          <div class="nav-dropdown-menu nav-wide"><div><b>Services</b>{links(COMMERCIAL)}</div><div><b>Your building</b>{links(BUILDINGS)}</div></div></li>
-        <li class="nav-dropdown"><a href="/services">For homeowners</a>
-          <div class="nav-dropdown-menu">{links(HOMES)}</div></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
-      <a href="{TEL}" class="nav-phone">{PHONE_ICON}<span>{PHONE}</span></a>
-      <button class="mobile-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
-    </nav>
-  </header>
-  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
-    <button class="mobile-menu-close" data-menu-close>Close</button>
-    <details open><summary>For businesses and property managers</summary><a href="/commercial/">All commercial services</a>{links(COMMERCIAL)}<hr>{links(BUILDINGS)}</details>
-    <details><summary>For homeowners</summary><a href="/services">All home services</a>{links(HOMES)}</details>
-    <a class="mm-top" href="/about">About</a><a class="mm-top" href="/contact">Contact</a><a class="mm-top" href="/blog/">Blog</a>
-    <a class="btn btn-primary" href="{TEL}">Call {PHONE}</a>
-  </div>
-  <!-- /shared:header -->"""
 
-FOOTER = f"""<!-- shared:footer (built by tools/build.py) -->
-  <footer class="footer"><div class="container"><div class="footer-grid">
-    <div class="footer-brand">{LOGO}<p>Building repairs for businesses and property managers. Decks, porches and crawl spaces for homeowners.</p>
-      <ul class="footer-contact"><li><a href="{TEL}">{PHONE}</a></li><li>Raleigh, Garner and Clayton, NC</li><li>Monday to Friday, 8 am to 6 pm</li></ul></div>
-    <div><h2>Business services</h2><ul>{links(COMMERCIAL, "li")}</ul></div>
-    <div><h2>Your building</h2><ul><li><a href="/commercial/">Commercial services</a></li>{links(BUILDINGS, "li")}</ul></div>
-    <div><h2>For homeowners</h2><ul>{links(HOMES, "li")}<li><a href="/blog/">Blog</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul></div>
-  </div><div class="footer-bottom">&copy; 2026 Sterling Blue Construction LLC</div></div></footer>
-  <div class="floating-cta"><a href="{TEL}">{PHONE_ICON} Call {PHONE}</a></div>
-  <!-- /shared:footer -->"""
+CTA = f'<div class="cta"><a class="btn" href="/contact">Book a free walkthrough</a><a class="btn btn-line" href="{TEL}"><span>{tel()}</span></a></div>'
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@700;800&amp;display=swap" rel="stylesheet">')
 
+def photo(name, cls="", sizes="", first=""):
+    small = "" if "|" in sizes else sizes
+    # Phones are told a little less than the full width: the same look at half the download.
+    sizes = small or "(min-width:1024px) 50vw, 70vw"
+    srcset = ", ".join(f"/images/{name}-{w}.webp {w}w" for w in (480, 800, 1200, 1536))
+    load = 'fetchpriority="high"' if first == "first" else 'decoding="async"' if first == "eager" else 'loading="lazy" decoding="async"'
+    return (f'<div class="photo {cls}"><img src="/images/{name}-1200.webp" srcset="{srcset}" sizes="{sizes}" '
+            f'width="1536" height="1024" alt="{PHOTOS[name]}" {load}></div>')
+
+
+def request_box(meta):
+    return (f'<div class="request-box" data-request-form data-service="{html.escape(meta.get("service") or meta.get("formservice") or "General request")}" '
+            f'data-page-type="{meta.get("page_type", "service")}" data-audience="{meta["kind"]}">'
+            f'<div class="call-panel"><a class="btn btn-big" href="{TEL}"><span>{tel()}</span></a>'
+            f'<p>Monday to Friday, 8 am to 6 pm. No answer? Leave your number, the address and the problem.</p></div></div>')
+
+
+def closing(meta):
+    heading, text = meta.get("req", "Request service"), meta.get("reqtext", "")
+    return (f'<section id="request" class="sec {"b-pine" if meta["kind"] == "home" else "b-steel"}"><div class="wrap g c48"><div><h2 class="display h2">{heading}</h2>'
+            + (f'<p class="mt4">{text}</p>' if text else "")
+            + f'<p class="mt4"><a class="link" href="{TEL}">{tel()}</a>. Monday to Friday, 8 am to 6 pm. Closed Saturday and Sunday.</p></div>'
+            + f"{request_box(meta)}</div></section>")
+
+
+def questions(title, faq):
+    rows = "".join(f"<div><dt>{q}</dt><dd>{a}</dd></div>" for q, a in faq)
+    return f'<section class="sec faq"><div class="wrap"><h2 class="display h2">{title}</h2><dl>{rows}</dl></div></section>'
+
+
+def neighbors(path):
+    for _, rows in BUSINESS + HOME:
+        paths = [r[0] for r in rows if r[0] in EXIST]
+        if path in paths:
+            n = paths.index(path)
+            near = paths[n + 1:] + paths[:n]
+            if len(near) < 3:  # a small group borrows from the main pages of its side
+                near += [p for p in (HOME_MENU if path in HOME_PATHS else [r[0] for r in START]) if p in EXIST and p not in near + [path]]
+            return near[:3] + ["/services" if path in HOME_PATHS else "/commercial/"]
+    return ["/commercial/", "/services", "/contact"]
+
+
+def related(meta):
+    paths = [p.strip() for p in meta["related"].split(",")] if meta.get("related") else RELATED.get(meta["path"]) or neighbors(meta["path"])
+    paths = [p for p in paths if p in EXIST and p != meta["path"]][:5]
+    items = "".join(f'<li><a class="link" href="{p}">{NAMES[p]}</a></li>' for p in paths)
+    return f'<nav aria-labelledby="rel" class="related {"b-pine-l" if meta["kind"] == "home" else "b-steel-l"}"><div class="wrap"><h2 id="rel">Related pages</h2><ul>{items}</ul></div></nav>'
+
+
+def crumbs(meta):
+    up = parent_of(meta["path"])
+    trail = [("/", "Home")] + ([(up, NAMES[up])] if up else [])
+    links = "".join(f'<li><a href="{u}">{n}</a></li>' for u, n in trail)
+    return f'<nav class="crumbs" aria-label="Breadcrumb"><ol>{links}<li aria-current="page">{NAMES[meta["path"]]}</li></ol></nav>'
+
+
+def reviews():
+    file = ROOT / "tools" / "reviews.json"
+    rows = json.loads(file.read_text() or "[]") if file.exists() else []
+    if not rows:
+        return ""
+    out = ""
+    for r in rows:
+        day = datetime.date.fromisoformat(r["date"])
+        stars = int(r["stars"])
+        out += (f'<li><p class="stars" role="img" aria-label="{stars} out of 5 stars">{"★" * stars}{"☆" * (5 - stars)}</p>'
+                f'<blockquote>{html.escape(r["text"], quote=False)}</blockquote>'
+                f'<p class="by"><strong>{html.escape(r["name"])}</strong> <time datetime="{r["date"]}">{day:%B} {day.day}, {day.year}</time></p></li>')
+    return f'<section class="sec reviews b-steel-l"><div class="wrap"><h2 class="display h2">What customers wrote</h2><p class="mt3">From Google</p><ul>{out}</ul></div></section>'
+
+
+def fix_list(rows):
+    return '<ul class="fixes">' + "".join(f'<li><a class="link" href="{u}">{n}</a><span>{line}</span></li>' for u, n, line in rows if u in EXIST) + "</ul>"
+
+
+def business_index():
+    out, tones = "", ["", "b-steel-l"]
+    for title, rows in BUSINESS:
+        if any(r[0] in EXIST for r in rows):
+            out += f'<section class="sec {tones[0]}"><div class="wrap"><h2 class="display h2">{title}</h2>{fix_list(rows)}</div></section>'
+            tones.reverse()
+    return out
+
+
+def home_index():
+    out, tones = "", ["", "b-pine-l"]
+    for title, rows in HOME:
+        rows = [r for r in rows if r[0] in EXIST]
+        if rows:
+            pic = photo(HOME_PHOTO[title], "mt8", "(min-width:1024px) 40vw, 70vw") if title in HOME_PHOTO else ""
+            items = "".join(f'<li><a class="link h3" href="{u}">{n}</a><p class="mt2">{line}</p></li>' for u, n, line in rows)
+            out += f'<section class="sec {tones[0]}"><div class="wrap g c57"><div><h2 class="display h2">{title}</h2>{pic}</div><ul class="lines">{items}</ul></div></section>'
+            tones.reverse()
+    return out
+
+
+def towns():
+    return '<ul class="towns display">' + "".join(
+        "<li>" + (f'<a href="{u}">{n}</a>' if u in EXIST else f"<span>{n}</span>") + ("." if n == AREAS[-1][1] else ",") + "</li>" for u, n in AREAS) + "</ul>"
+
+
+def articles():
+    rows = sorted((p for p in PAGES if p["path"].startswith("/blog/") and p["path"] != "/blog/"), key=lambda p: p["order"])
+    return '<ul class="articles">' + "".join(
+        f'<li><a href="{p["path"]}">{photo(p["photo"], "", "(min-width:768px) 20rem, 70vw", "eager" if n < 2 else "")}<div><h2 class="display h3">{plain(p["h1"])}</h2><p>{p["lede"]}</p><span class="link">Read it</span></div></a></li>'
+        for n, p in enumerate(rows)) + "</ul>"
+
+
+# ---------------------------------------------------------------- header and footer
+
+LOGO = ('<a href="/" class="logo"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#12324F"/>'
+        '<path d="M14 12h36v9H23v7h-9z" fill="#fff"/><path d="M50 52H14v-9h27v-7h9z" fill="#fff"/><path d="M8 28.5h48v7H8z" fill="#5BB0F5"/></svg>'
+        '<span><b>Sterling Blue</b> <small>Construction</small></span></a>')
+CARET = '<svg class="caret" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>'
+
+
+def menu_list(rows):
+    items = "".join(f'<li><a href="{r[0]}">{r[1]}</a></li>' if r[0] in EXIST else f"<li><span>{r[1]}</span></li>"
+                    for r in rows if r[0] in EXIST or rows is AREAS)
+    return f'<ul{" class=two" if rows is AREAS else ""}>{items}</ul>'
+
+
+def header():
+    more = {id(TRADES): [("/commercial/", "All building services")]}
+    cols = [(title, rows + more.get(id(rows), [])) for title, rows in BUSINESS_MENU if any(r[0] in EXIST for r in rows)]
+    homes = [(p, NAMES[p]) for p in HOME_MENU] + [("/services", "All home services")]
+    wide = "".join(f"<div><p>{t}</p>{menu_list(rows)}</div>" for t, rows in cols)
+    tall = "".join(f"<div><h3>{t}</h3>{menu_list(rows)}</div>" for t, rows in cols)
+
+    def drop(key, label, inner, cls):
+        return (f'<div class="drop{" drop-full" if len(cols) > 3 and key == "buildings" else ""}"><button type="button" aria-expanded="false" aria-controls="menu-{key}">{label}{CARET}</button>'
+                f'<div id="menu-{key}" class="panel {cls}" hidden>{inner}</div></div>')
+
+    return f"""<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap bar">{LOGO}
+<nav class="nav" aria-label="Main">{drop("buildings", "For buildings", wide, f"cols-{len(cols)} b-steel-l")}{drop("homes", "For homes", menu_list(homes), "one b-pine-l")}{drop("areas", "Areas", menu_list(AREAS) + '<p class="all"><a href="/areas">All towns we serve</a></p>', "areas")}<a href="/about">About</a></nav>
+<a class="head-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><a class="btn head-btn" href="/contact">Free walkthrough</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-all">Menu</button></div>
+<nav id="menu-all" class="menu-all" aria-label="All pages" hidden><div class="ma-top"><div class="b-steel ma-b"><h2 class="display">For buildings</h2><div class="ma-cols">{tall}</div></div>
+<div class="b-pine ma-h"><h2 class="display">For homes</h2>{menu_list(homes)}</div></div>
+<div class="ma-a"><h2 class="display">Areas</h2>{menu_list(AREAS)}<div class="ma-end"><a href="/areas">All towns we serve</a><a href="/about">About</a><a href="/blog/">Articles</a><a class="ma-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><a class="btn ma-tel" href="/contact">Free walkthrough</a></div></div></nav></header>"""
+
+
+def footer():
+    pond = "washing, suites and stormwater ponds" if "/services/stormwater-pond-maintenance" in EXIST else "washing and suites"
+    quick = [("/services/apartment-turns", "Apartment turns"), ("/services/commercial-handyman", "Small repairs"), ("/commercial/", "All building services"),
+             ("/services/crawl-space-encapsulation", "Crawl space encapsulation"), ("/services/deck-building", "Deck building"),
+             ("/services", "All home services"), ("/blog/", "Articles"), ("/about", "About")]
+    q = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' for u, n in quick)
+    a = "".join(f'<li><a class="link" href="{u}">{n}</a></li>' if u in EXIST else f"<li><span>{n}</span></li>" for u, n in AREAS)
+    return f"""<footer class="footer dark"><div class="wrap foot"><div>{LOGO}
+<p>Sterling Blue Construction looks after apartments, offices, shops and associations: turns, repairs, {pond}. For homeowners, crawl spaces, porches and decks. Raleigh, Durham and the towns around them.</p></div>
+<ul class="foot-quick">{q}</ul>
+<div><a class="display link foot-tel" href="{TEL}"><span class="nb">{PHONE}</span></a><p>Monday to Friday, 8 am to 6 pm.<br>Closed Saturday and Sunday.</p><ul class="foot-towns">{a}</ul></div></div>
+<div class="wrap foot-end"><p>&copy; 2026 Sterling Blue Construction LLC</p></div></footer>
+<nav class="phone-bar dark" aria-label="Call or request"><a href="{TEL}">Call</a><a href="/contact">Request</a></nav>"""
+
+
+# ---------------------------------------------------------------- the .txt format
 
 def inline(t):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
@@ -140,14 +391,14 @@ def blocks(lines):
             items = []
             for x in take(lambda l: re.match(r"\d+\. ", l)):
                 head, _, rest = re.sub(r"^\d+\. ", "", x).partition(" | ")
-                items.append(f"<li><strong>{head}</strong> <span>{inline(rest)}</span></li>")
+                items.append(f"<li><p><strong>{head}</strong> {inline(rest)}</p></li>")
             out.append('<ol class="steps">' + "".join(items) + "</ol>")
         elif s.startswith("| "):
             rows = [[c.strip() for c in x.strip().strip("|").split("|")] for x in take(lambda l: l.startswith("| "))]
             head, body = rows[0], rows[1:]
-            out.append('<div class="tbl"><table><thead><tr>' + "".join(f'<th scope="col">{c}</th>' for c in head) + "</tr></thead><tbody>"
-                       + "".join("<tr>" + f'<th scope="row">{r[0]}</th>' + "".join(f'<td data-l="{h}">{c}</td>' for h, c in zip(head[1:], r[1:])) + "</tr>" for r in body)
-                       + "</tbody></table></div>")
+            out.append('<table class="tbl"><thead><tr>' + "".join(f'<th scope="col">{c}</th>' for c in head) + "</tr></thead><tbody>"
+                       + "".join("<tr>" + f'<th scope="row">{r[0]}</th>' + "".join(f'<td data-l="{h}">{inline(c)}</td>' for h, c in zip(head[1:], r[1:])) + "</tr>" for r in body)
+                       + "</tbody></table>")
         elif s.startswith("<"):
             out.append(s)
             i += 1
@@ -157,9 +408,19 @@ def blocks(lines):
     return "\n".join(out)
 
 
-def parse(path):
-    meta_txt, body, faq_txt = path.read_text().split("\n---\n")
-    meta = dict(l.split(": ", 1) if ": " in l else (l.split(":")[0], "") for l in meta_txt.strip().splitlines())
+def read_meta(text):
+    return dict(l.split(": ", 1) if ": " in l else (l.split(":")[0], "") for l in text.strip().splitlines())
+
+
+def read_faq(text, src):
+    faq = re.findall(r"^Q: (.+)\nA: (.+)$", text.strip(), re.M)
+    assert text.count("Q: ") == len(faq), f"{src}: a Q: line without an A: line right under it"
+    return faq
+
+
+def read_txt(src):
+    meta_txt, body, faq_txt = src.read_text().split("\n---\n")
+    meta = read_meta(meta_txt)
     sections = []
     for line in body.strip().splitlines():
         m = re.match(r"=== (?:\[(\w+)\] )?(.+)", line)
@@ -167,121 +428,210 @@ def parse(path):
             sections.append((m[1] or "", m[2], []))
         else:
             sections[-1][2].append(line)
-    faq = re.findall(r"^Q: (.+)\nA: (.+)$", faq_txt.strip(), re.M)
-    assert faq_txt.count("Q: ") == len(faq), path
-    return meta, sections, faq
+    home = meta["path"] in HOME_PATHS
+    meta.update(kind="home" if home else "business", faq=read_faq(faq_txt, src.name), sections=sections, src=src.name,
+                page_type="service" if meta.get("service") else "vendor", formservice="Vendor setup")
+    meta.setdefault("crumb", meta["h1"])
+    return meta
 
+
+def txt_main(meta):
+    """Lay out a .txt page: heading beside its drawing or picture, then one band per section."""
+    sections = meta["sections"]
+    first = sections[0] if sections[0][0] in ("diagram", "paper") else None
+    picture = meta.get("photo") or PHOTO_FOR.get(meta["path"])
+    if first:
+        side = f'<div class="card {first[0]}"><h2 class="display h3">{first[1]}</h2>{blocks(first[2])}</div>'
+    else:
+        side = photo(picture, "", "", "first") if picture else ""
+        picture = None
+    home = meta["kind"] == "home"
+    out = [f'<section class="{"b-pine" if home else "b-steel"} hero"><div class="wrap g{" c66" if side else ""} mid"><div><h1 class="display h1i">{meta["h1"]}</h1><p class="lede">{meta["lede"]}</p>{CTA}</div>{side}</div></section>']
+    tones = ["", "b-pine-l", "", "b-pine"] if home else ["", "b-steel-l", "", "b-steel"]
+    n = 0
+    for kind, head, lines in sections[1:] if first else sections:
+        body = blocks(lines)
+        h2 = f'<h2 class="display h2">{head}</h2>'
+        if kind == "fact":
+            out.append(f'<section class="sec b-deep dark"><div class="wrap g c57">{h2}<div class="flow">{body}</div></div></section>')
+            continue
+        tone, n = tones[n % 4], n + 1
+        if kind in ("diagram", "paper"):
+            inner = f'<div class="wrap g c57"><div>{h2}</div><div class="card {kind}">{body}</div></div>'
+        elif '<table' in body or 'class="cards"' in body:
+            inner = f'<div class="wrap">{h2}<div class="flow mt8">{body}</div></div>'
+        else:
+            pic = ""
+            if picture and "<ol" not in body and "<ul" not in body:
+                pic, picture = photo(picture, "mt8", "(min-width:1024px) 40vw, 70vw"), None
+            inner = f'<div class="wrap g c57"><div>{h2}{pic}</div><div class="flow">{body}</div></div>'
+        out.append(f'<section class="sec {tone}">{inner}</section>')
+    out.append(questions("Questions we get", meta["faq"]))
+    out.append(related(meta))
+    out.append(closing(meta))
+    return "\n".join(out)
+
+
+# ---------------------------------------------------------------- designed pages
+
+def read_site(src):
+    parts = src.read_text().split("\n---\n")
+    meta = read_meta(parts[0])
+    meta.setdefault("kind", "business")
+    meta.setdefault("crumb", meta.get("h1", ""))
+    meta.update(body=parts[1], faq=read_faq(parts[2], src.name) if len(parts) > 2 else [], src=src.name)
+    return meta
+
+
+def conditions(text):
+    def pick(m):
+        yes, _, no = m[2].partition("{{else}}")
+        return yes if m[1] in EXIST else no
+    return re.sub(r"\{\{if (/[^}]*)\}\}(.*?)\{\{end\}\}", pick, text, flags=re.S)
+
+
+def site_main(meta):
+    body = meta["body"]
+    if meta.get("layout") == "article":
+        body = article(meta, body)
+
+    def macro(m):
+        name, _, arg = m[1].partition(" ")
+        if name == "photo":
+            return photo(*arg.split("|"))
+        if name == "draw":
+            return drawings.ALL[arg]()
+        if name == "faq":
+            return questions(arg or "Questions we get", meta["faq"])
+        return {"cta": lambda: CTA, "closing": lambda: closing(meta), "form": lambda: request_box(meta), "related": lambda: related(meta),
+                "reviews": reviews, "business": business_index, "home": home_index, "towns": towns, "articles": articles,
+                "buildings": lambda: "".join(f'<li><a class="link h3" href="{u}">{n}</a><p>{line}</p></li>' for u, n, line in BUILDINGS if u in EXIST)}[name]()
+    return re.sub(r"\{\{([^}]+)\}\}", macro, body)
+
+
+def article(meta, body):
+    tone = "b-pine"
+    return (f'<article><section class="{tone} hero"><div class="wrap g c66 mid"><div><h1 class="display h1i">{meta["h1"]}</h1><p class="lede">{meta["lede"]}</p></div>'
+            f'{photo(meta["photo"], "", "", "first")}</div></section><div class="wrap art"><div class="prose">{body}</div>'
+            f'<aside><div class="card"><h2 class="display h3">{meta["asidehead"]}</h2><p>{meta["asidetext"]}</p><a class="btn" href="/contact">Book a free walkthrough</a><p><a class="link" href="{TEL}">{tel()}</a></p></div></aside></div></article>{{{{related}}}}{{{{closing}}}}')
+
+
+# ---------------------------------------------------------------- the page around it
 
 def plain(t):
-    return html.unescape(re.sub(r"<[^>]+>", "", t))
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", t))).strip()
 
 
-def request_panel(heading, text, service, page_type="service", audience="business"):
-    return f"""<section class="request" id="request"><div class="wrap">
-    <div class="request-copy"><h2>{heading}</h2><p>{text}</p></div>
-    <div class="request-box" data-request-form data-service="{html.escape(service)}" data-page-type="{page_type}" data-audience="{audience}">
-      <a class="btn btn-primary btn-big" href="{TEL}">{PHONE_ICON} Call {PHONE}</a>
-      <p>Monday to Friday, 8 am to 6 pm. No answer? Leave your number, the address and the problem.</p>
-    </div></div></section>"""
+def parent_of(path):
+    if path.startswith("/areas/"):
+        return "/areas"
+    if path.startswith("/blog/") and path != "/blog/":
+        return "/blog/"
+    if path in HOME_PATHS:
+        return "/services"
+    if path.startswith(("/services/", "/commercial/")) and path != "/commercial/":
+        return "/commercial/"
+    return None
 
 
-def schema(meta, faq):
-    url, name = SITE + meta["path"], meta["crumb"]
-    trail = [("Home", SITE + "/")]
-    if meta["path"] != "/commercial/":
-        trail.append(("Commercial", SITE + "/commercial/"))
-    trail.append((name, url))
-    graph = [{"@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": n, "name": t, "item": u} for n, (t, u) in enumerate(trail, 1)]}]
-    if meta["service"]:
-        graph.append({"@type": "Service", "name": meta["service"], "url": url, "description": meta["desc"].split(" (919)")[0].rsplit(" Call", 1)[0],
-                      "areaServed": [f"{t}, NC" for t in TOWNS] + ["Johnston County, NC"],
-                      "provider": {"@type": "HomeAndConstructionBusiness", "@id": SITE + "/#business",
-                                   "name": "Sterling Blue Construction LLC", "url": SITE + "/", "telephone": "+19197047447"}})
-    graph.append({"@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]})
-    return json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=1, ensure_ascii=False)
+def schema(meta):
+    url = SITE + meta["path"]
+    area = [{"@type": "City", "name": f"{t}, NC"} for t in TOWNS]
+    graph = [{"@type": "GeneralContractor", "@id": SITE + "/#business", "name": "Sterling Blue Construction LLC", "url": SITE + "/",
+              "logo": SITE + "/images/share.png", "image": SITE + "/images/share.png", "telephone": "+19197047447", "areaServed": area,
+              "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                                            "opens": "08:00", "closes": "18:00"}}]
+    if meta["path"] != "/":
+        trail = ["/"] + ([parent_of(meta["path"])] if parent_of(meta["path"]) else []) + [meta["path"]]
+        names = [NAMES[p] for p in trail]
+        graph.append({"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": n, "name": t, "item": SITE + p} for n, (t, p) in enumerate(zip(names, trail), 1)]})
+    if meta.get("service"):
+        graph.append({"@type": "Service", "name": meta["service"], "serviceType": meta["service"], "url": url,
+                      "description": re.sub(r"\s*(Call )?\(919\) 704-7447\.$", "", meta["desc"]), "areaServed": area, "provider": {"@id": SITE + "/#business"}})
+    if meta.get("layout") == "article":
+        graph.append({"@type": "Article", "headline": plain(meta["h1"]), "description": meta["desc"], "mainEntityOfPage": url,
+                      "image": f'{SITE}/images/{meta["photo"]}-1200.webp', "datePublished": meta["published"], "dateModified": meta["modified"],
+                      "author": {"@id": SITE + "/#business"}, "publisher": {"@id": SITE + "/#business"}})
+    if meta["faq"]:
+        graph.append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in meta["faq"]]})
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
 
 
-def page(meta, sections, faq):
+def unlink_missing(text):
+    """A link to a page that does not exist becomes plain text."""
+    return re.sub(r'<a [^>]*?href="(/[^"#?]*)[^"]*"[^>]*>(.*?)</a>', lambda m: m[0] if m[1] in EXIST else m[2], text, flags=re.S)
+
+
+def render(meta):
     e = html.escape
-    first = sections[0] if sections[0][0] in ("diagram", "paper") else None
-    aside = f'<div class="hero-card kind-{first[0]}"><h2>{first[1]}</h2>{blocks(first[2])}</div>' if first else ""
-    body = []
-    for kind, head, lines in sections[1:] if first else sections:
-        body.append(f'<section class="sec {("kind-" + kind) if kind else ""}"><div class="wrap"><h2>{head}</h2><div class="sec-body">\n{blocks(lines)}\n</div></div></section>')
-    photos = JOB_PHOTOS.get(meta["path"], "")
-    slot = f'<section class="sec job-photos"{"" if photos else " hidden"}><div class="wrap"><h2>From our jobs</h2><div class="sec-body">{photos}</div></div></section>'
-    crumbs = '<a href="/">Home</a> <span aria-hidden="true">/</span> '
-    if meta["path"] != "/commercial/":
-        crumbs += '<a href="/commercial/">Commercial</a> <span aria-hidden="true">/</span> '
-    qa = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq)
+    missing = meta["path"] == "/404"
+    main = txt_main(meta) if "sections" in meta else site_main(meta)
+    if meta["path"] in NAMES and meta["path"] != "/":
+        main = main.replace("<h1", crumbs(meta) + "<h1", 1)
+    main = unlink_missing(main)
+    foot = footer()
+    if meta["path"] == "/contact":  # the phone bar goes to the form on this page
+        foot = foot.replace('<a href="/contact">Request</a>', '<a href="#request">Request</a>')
+    patterns = drawings.PATTERNS if 'class="drawing"' in main else ""
+    canonical = "" if missing else f'\n<link rel="canonical" href="{SITE}{meta["path"]}">\n<meta property="og:url" content="{SITE}{meta["path"]}">'
+    body = smart(f"""{header()}
+<main id="main">
+{main}
+</main>
+{foot}""")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Built from tools/pages by tools/build.py. Edit the source, not this file. -->
-  <title>{e(meta["title"])}</title>
-  <meta name="description" content="{e(meta["desc"])}">
-  <link rel="canonical" href="{SITE}{meta["path"]}">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{e(meta["title"])}">
-  <meta property="og:description" content="{e(meta["desc"])}">
-  <meta property="og:url" content="{SITE}{meta["path"]}">
-  <meta property="og:site_name" content="Sterling Blue Construction LLC">
-  {FONTS}
-  <link rel="stylesheet" href="/css/style.css?v={VERSION}">
-  <script type="application/ld+json">
-{schema(meta, faq)}
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Built by tools/build.py from {meta["src"]}. Edit the source, not this file. -->
+<title>{e(meta["title"], quote=False)}</title>
+<meta name="description" content="{e(meta["desc"])}">{'<meta name="robots" content="noindex">' if missing else ""}{canonical}
+<meta property="og:type" content="{"article" if meta.get("layout") == "article" else "website"}">
+<meta property="og:site_name" content="Sterling Blue Construction">
+<meta property="og:title" content="{e(meta["title"])}">
+<meta property="og:description" content="{e(meta["desc"])}">
+<meta property="og:image" content="{SITE}/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12324F">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v={VERSION}">
+<script>document.documentElement.className="js"</script>
+<script src="/js/site.js?v={VERSION}" defer></script>
+<script type="application/ld+json">{schema(meta) if not missing else "{}"}</script>
 </head>
-<body class="cp">
-  {HEADER}
-  <main id="main">
-    <section class="cp-hero{"" if first else " cp-hero-solo"}"><div class="wrap">
-      <div class="cp-hero-copy"><nav class="crumbs" aria-label="Breadcrumb">{crumbs}<span aria-current="page">{meta["crumb"]}</span></nav>
-        <h1>{meta["h1"]}</h1>
-        <p class="lede">{meta["lede"]}</p>
-        <div class="cp-actions"><a class="btn btn-primary btn-big" href="{TEL}">{PHONE_ICON} Call {PHONE}</a><a class="textlink" href="#request">Request service</a></div></div>
-      {aside}
-    </div></section>
-    {"".join(body)}
-    {slot}
-    <section class="sec faq"><div class="wrap"><h2>Questions we get</h2><div class="sec-body">{qa}</div></div></section>
-    {request_panel(meta["req"], meta["reqtext"], meta["service"] or "Vendor setup", "vendor" if not meta["service"] else "service")}
-  </main>
-  {FOOTER}
-  <script src="/js/site.js?v={VERSION}" defer></script>
+<body>
+<svg class="defs" width="0" height="0" aria-hidden="true"><filter id="chalk-dust" x="-2%" y="-150%" width="104%" height="400%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>{f"<defs>{patterns}</defs>" if patterns else ""}</svg>
+{body}
 </body>
 </html>
-"""
+""".replace('<script type="application/ld+json">{}</script>\n', "")
 
 
-def stamp(text):
-    """Put the shared header and footer into a hand-written page."""
-    text = re.sub(r"<!-- shared:header.*?/shared:header -->", lambda m: HEADER, text, flags=re.S)
-    text = re.sub(r"<!-- shared:footer.*?/shared:footer -->", lambda m: FOOTER, text, flags=re.S)
-    text = re.sub(r'(/(?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=[\w-]+)?"', rf'\1?v={VERSION}"', text)
-    return text
-
+# ---------------------------------------------------------------- files
 
 def write(path, text):
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or path.read_text() != text:
         path.write_text(text)
 
 
-def sitemap(order):
+def file_for(path):
+    return ROOT / ((path.strip("/") + "/index.html").lstrip("/") if path.endswith("/") else path.strip("/") + ".html")
+
+
+def sitemap(pages):
     old = dict(re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", (ROOT / "sitemap.xml").read_text()))
     state_file = ROOT / "tools" / "content-hash.json"
     state = json.loads(state_file.read_text()) if state_file.exists() else {}
-    import hashlib
     today, rows, new = datetime.date.today().isoformat(), [], {}
-    for path, file in order:
-        t = file.read_text()
-        main = t[t.find("<main"):t.find("</main>")] if "<main" in t else t
-        digest = hashlib.sha256(main.encode()).hexdigest()[:16]
+    for path, text in pages:
+        digest = hashlib.sha256(text[text.find("<main"):text.find("</main>")].encode()).hexdigest()[:16]
         loc = SITE + path
         date = old[loc] if state.get(path) == digest and loc in old else today
         new[path] = digest
@@ -291,28 +641,31 @@ def sitemap(order):
           + "\n".join(rows) + "\n</urlset>\n")
 
 
-def file_for(path):
-    return ROOT / ((path.strip("/") + "/index.html").lstrip("/") if path.endswith("/") else path.strip("/") + ".html")
+VERSION = hashlib.sha256((ROOT / "css/site.css").read_bytes() + (ROOT / "js/site.js").read_bytes()).hexdigest()[:10]
+PAGES = [read_txt(p) for p in sorted((ROOT / "tools/pages").glob("*.txt"))] + [read_site(p) for p in sorted((ROOT / "tools/site").glob("*.html"))]
+EXIST = {p["path"] for p in PAGES}
 
 
 def main():
-    built = {}
-    for src in sorted((ROOT / "tools" / "pages").glob("*.txt")):
-        meta, sections, faq = parse(src)
-        assert len(meta["title"]) <= 60, (src.name, "title", len(meta["title"]))
-        assert len(meta["desc"]) <= 160, (src.name, "desc", len(meta["desc"]))
-        built[meta["path"]] = page(meta, sections, faq)
+    assert len(EXIST) == len(PAGES), "two sources share one address"
+    order = [row[0] for group in LISTS for row in group]
+    for p in PAGES:
+        assert p["path"] in order or p["path"] == "/404", f'{p["src"]}: add {p["path"]} to a list at the top of tools/build.py'
+        for key, value in p.items():
+            if isinstance(value, str):
+                p[key] = conditions(value)
+        assert len(p["title"]) <= 60, (p["src"], "title is over 60", len(p["title"]))
+        assert len(p["desc"]) <= 160, (p["src"], "description is over 160", len(p["desc"]))
+    built = {p["path"]: render(p) for p in PAGES}
     for path, text in built.items():
         write(file_for(path), text)
-    by_hand = [p for p in ROOT.rglob("*.html") if ".git" not in p.parts and "tools" not in p.parts
-               and p not in {file_for(x) for x in built}]
-    for p in by_hand:
-        write(p, stamp(p.read_text()))
-    order = ["/", "/commercial/"] + [u for u, _ in COMMERCIAL + BUILDINGS] + ["/services"] + [u for u, _ in HOMES] + ["/about", "/contact", "/blog/"]
-    order += ["/blog/" + p.stem for p in sorted((ROOT / "blog").glob("*.html")) if p.stem != "index"]
-    assert set(built) <= set(order)
-    sitemap([(u, file_for(u)) for u in order])
-    print(f"built {len(built)} pages, stamped {len(by_hand)}")
+    ours = {file_for(p) for p in built}
+    for stray in ROOT.rglob("*.html"):
+        if stray not in ours and not {"tools", ".git", ".wrangler", "node_modules"} & set(stray.relative_to(ROOT).parts):
+            print("no source for", stray.relative_to(ROOT), "(delete it, or add its source)")
+    sitemap([(u, built[u]) for u in order if u in built])
+    left_out = [u for u in order if u not in built]
+    print(f"built {len(built)} pages. Listed but not written yet, so left out of links: {', '.join(left_out) or 'none'}")
 
 
 if __name__ == "__main__":

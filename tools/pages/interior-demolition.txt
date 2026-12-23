@@ -1,0 +1,57 @@
+path: /services/interior-demolition
+crumb: Interior demolition
+title: Interior Demolition in Raleigh and Durham | Sterling Blue
+desc: Offices, shops and restaurants cleared back to the shell: walls, ceilings, floors, fixtures and haul off. Free walkthrough. Call (919) 704-7447.
+h1: Interior demolition for offices, shops and restaurants
+lede: The old tenant's walls have to go before the new one can start. We strip the space to the line you draw, haul it away and sweep up behind us.
+service: Interior demolition
+photos: one suite before, stripped and swept
+req: What has to come out?
+reqtext: Tell us the size, the floor it is on, what stays, and whether anyone is working next door.
+---
+=== First, decide what stays
+Most demolition arguments are about something that should have been left alone. Walk the space with a roll of tape and settle these before anyone picks up a tool.
+| Item | Ask yourself | If nobody decides |
+| Ceiling grid | Can the next tenant use it? | It gets bent when walls come down |
+| Doors and frames | Any worth keeping or moving? | They go in the dumpster |
+| Floor | Down to the slab, glue and all? | Old glue holds up the new floor |
+| Lights and thermostats | Reuse, store or scrap? | Someone buys them again |
+| Cables | Who owns them? Are any live? | The neighbor loses phones |
+| Sinks and floor drains | Will the new plan need them there? | Pipes get capped in the wrong place |
+We write the answers into the price as two lists: comes out, and stays.
+
+=== [fact] The asbestos check comes before the hammer
+In North Carolina, an accredited asbestos professional <a href="https://dph.ncdhhs.gov/programs/environmental-health/health-hazards-control-unit/asbestos/before-you-demo-or-renovate">must inspect a building before demolition or renovation begins</a>. That goes for one suite as well as a whole building. The state lists <a href="https://ncosfm.gov/ncdhhs-general-asbestos-requirements-letter/open">floor tile, wallboard, joint compound, ceiling tile and glue</a> among the things that can contain it, so you can't tell by looking.
+Already have a report? Send it. We need to see that it covers the rooms and the materials coming out. If asbestos is found, accredited people remove it before we start.
+
+=== Permits and notices
+State law puts <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">demolition on the list of work that needs a permit</a>, with an exception for some smaller jobs. Raleigh has a permit for taking down <a href="https://raleighnc.gov/permits/services/commercial-demolition">part or all of a commercial building</a>, and a separate one for interior changes. If the new build out already has a permit, the demolition may be covered by it. Check before you book anything.
+The state also wants notice of a demolition at least 10 working days ahead, even when no asbestos was found. Ask early whether your job counts, because those two weeks are easy to forget.
+
+=== How the job runs
+1. Walk it. | We mark what goes, what stays and which walls may be holding something up.
+2. Shut things off. | <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.850">Federal safety rules</a> call for power, gas, water and other lines to be shut off, capped or controlled first. Licensed electricians and plumbers do their part of that.
+3. Protect the neighbors. | Plastic at the openings, covers on the vents, and mats along the path to the elevator.
+4. Take it out. | Top down: ceiling, walls, then floor.
+5. Haul and sweep. | You get an empty room and photos, with anything we found behind the walls.
+
+=== What can't go in the dumpster
+North Carolina <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.10.html">keeps some things out of landfills</a>, and old offices are full of them: appliances, computers, televisions and lithium batteries. Fluorescent tubes and old thermostats with mercury can't go to an unlined landfill, which includes unlined sites for building waste. Leave these in one pile and tell us. They need their own trip.
+
+=== What changes the price
+Thick tile and glue on a slab. A second layer of ceiling above the first. No dock, one small elevator, or a landlord who only allows noise after six. Tell us these and the first price will be close to the last one.
+
+=== What we don't take on
+x Taking down whole buildings
+x Removing asbestos, lead or mold
+x Beams, columns or bearing walls without an engineer's drawing
+When the space is bare, the next steps are <a href="/services/commercial-drywall-repair">drywall</a>, <a href="/services/ceiling-tile-replacement">ceiling tile</a>, <a href="/services/commercial-flooring">flooring</a> and <a href="/services/commercial-painting">paint</a>. We can carry on from there with <a href="/commercial/suite-make-ready">suite make ready</a>. Turning over a leased suite? Start with the list for <a href="/commercial/property-managers">property managers</a>.
+---
+Q: The building looks new. Do we still need the asbestos inspection?
+A: The state page gives no age limit, and the state says some products sold today still contain asbestos. Ask the state's Health Hazards Control Unit if you think your space is an exception.
+Q: Can you work around other tenants?
+A: Tell us who is next door and when they are open. Noise, dust and the route to the dumpster get planned around that, and the landlord's rules go in the written scope.
+Q: Do you need to see drawings?
+A: They help. An old floor plan shows where pipes and ducts run. If you have none, the walkthrough takes a little longer.
+Q: Where does the dumpster go?
+A: On your property if there is room, with the landlord's permission. A street space may need the city's approval, so we need to know that early.

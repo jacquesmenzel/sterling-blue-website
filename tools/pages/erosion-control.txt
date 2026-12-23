@@ -1,0 +1,58 @@
+path: /services/erosion-control
+crumb: Erosion control
+title: Silt Fence Installation and Erosion Control | Raleigh, NC
+desc: Silt fence put in and repaired, bare slopes covered and washouts fixed on building sites and finished properties. Free walkthrough. Call (919) 704-7447.
+h1: Silt fence installation and erosion control
+lede: It rained an inch last night. Is your fence still standing, and is the street clean? We put in silt fence, repair what the storm knocked down and get bare ground covered.
+service: Erosion control and silt fence installation
+photos: one run of fence going in and one slope before and after cover
+req: Where is the dirt going?
+reqtext: Send the address, photos of the low side and the erosion plan if the site has one.
+---
+=== [diagram] A fence that holds
+<svg viewBox="0 0 360 230" role="img" aria-label="Side view of a silt fence with its post, fabric and buried trench"><path class="p" d="M10 110l190 36h150v74H10z"/><path class="g" d="M10 110l190 36h150"/><path class="l" d="M212 40v172M218 40v172M212 40h6"/><path class="a" d="M204 50h6v128h-34v-6h28z"/><path class="s" d="M120 131l80 15V100q-40 24-80 31z"/><path class="l" d="M40 44l-8 18M64 36l-8 18M90 48l-8 18"/><g class="c"><circle cx="236" cy="62" r="12"/><circle cx="184" cy="66" r="12"/><circle cx="160" cy="190" r="12"/><circle cx="150" cy="106" r="12"/></g><g class="n"><text x="236" y="66">1</text><text x="184" y="70">2</text><text x="160" y="194">3</text><text x="150" y="110">4</text></g></svg>
+<ol class="legend"><li><b>Steel post,</b> at least 24 inches into the ground, on the downhill side.</li><li><b>Fabric,</b> no more than 24 inches above the ground.</li><li><b>Trench,</b> about 8 inches deep and 4 wide, with the fabric in it and dirt packed on top.</li><li><b>Silt,</b> cleaned out before it pushes the fence over.</li></ol>
+Those numbers come from the <a href="https://deq.nc.gov/energy-mineral-and-land-resources/erosion-and-sediment-control/esc-design-manual/662-sediment-fence-pdf/open">state's silt fence detail</a>. An approved plan for your site comes first if it says something else.
+
+=== Why fences fall down
+Most of the time, nobody dug the trench. The fabric was laid on the grass and water went under it.
+The next reason is asking too much of it. The steeper the hill, the less ground one fence can hold back:
+| Slope above the fence | Longest run of hill it can take |
+| Under 2 percent | 100 feet |
+| 2 to 5 percent | 75 feet |
+| 5 to 10 percent | 50 feet |
+| 10 to 20 percent | 25 feet |
+| Over 20 percent | 15 feet |
+And a fence never goes across a ditch or a stream. Moving water needs stone or some other control, whatever the plan calls for.
+
+=== Do you need a permit to move dirt?
+- **Raleigh:** city rules call for an approved plan <a href="https://udo.raleighnc.gov/sec-946-land-disturbing-grading-permit-control-plans-required">when more than 12,000 square feet is uncovered</a>, and in some protected areas below that.
+- **Durham, city and county:** a permit is required over 12,000 square feet. A plan is <a href="https://dconc.gov/Engineering-and-Environmental-Services/Stormwater-and-Erosion-Control/Erosion-Control/Erosion-Control-Plan-Submission-Overview">required over 20,000</a>, or over 12,000 in certain water areas. Durham does not accept wooden posts, burlap fence or straw bales.
+- **State construction permit:** it covers sites that disturb <a href="https://deq.nc.gov/about/divisions/energy-mineral-and-land-resources/stormwater/stormwater-program/npdes-construction-program">one acre or more</a>, and smaller lots in a larger development.
+Square feet add up fast. A lot 100 by 120 is already 12,000.
+
+=== [fact] The clock starts when the digging stops
+Under the state construction permit, bare ground has to be <a href="https://deq.nc.gov/media/13482/download">covered within a set number of days</a> after work on it stops. It is 7 days for perimeter slopes, ditches and most slopes steeper than 3 to 1. It is 14 days for most flatter ground. Land near Falls Lake and high quality waters gets less time.
+Checks run on a clock too: <a href="https://deq.nc.gov/energy-mineral-and-land-resources/ncg01-self-inspection-11-x-17/open">every 7 days, and again after an inch of rain</a>. The state says the person checking does not have to be certified. Keep a rain gauge on site and write it all down.
+
+=== What we do
+- Put in new silt fence to the plan, trench included
+- Reset or replace torn, leaning and buried sections
+- Dig out built up silt and spread or haul it where the plan allows
+- Fill gullies and grade the spot so water stops using it
+- Cover bare soil with seed, straw and matting
+- Replace worn stone at the construction entrance
+- Pull the fence and patch the ground when the site is stable
+
+=== No building site, just a bad slope?
+Offices, churches and apartments get washouts too, often at a downspout or beside a parking lot. Seed alone will not hold if water still pours over the same edge. We look uphill first and slow the water or send it somewhere else, and then plant. If the dirt has been landing in your pond, see <a href="/services/stormwater-pond-maintenance">stormwater pond care</a>. If it is all over the walk, we can <a href="/services/commercial-pressure-washing">wash that</a> once the slope is fixed.
+We don't draw or seal erosion plans, build retaining walls or work in streams. <a href="/commercial/property-managers">Property managers</a> can add a slope to any walkthrough, and builders can send <a href="/commercial/vendor-information">vendor paperwork</a> first.
+---
+Q: The inspector left a notice. What should I send you?
+A: The notice, the approved plan and photos of each spot it names. Look for the date the work is due and tell us that first.
+Q: Can you do the weekly checks for us?
+A: Ask us along with the repairs. The permit holder stays responsible either way, so you will want the records in your own hands.
+Q: Will grass grow in winter?
+A: Slowly, and some seed won't. The type of cover has to fit the month. Straw or matting protects the ground until spring seed can take.
+Q: When can the fence come out?
+A: When the ground above it is stable. The state detail says to remove the fence and the loose silt, bring the area to grade and stabilize that strip as well.

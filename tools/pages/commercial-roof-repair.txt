@@ -1,0 +1,65 @@
+path: /services/commercial-roof-repair
+crumb: Commercial roof repair
+title: Commercial Roof Repair in Raleigh, NC | Flat Roofs
+desc: Leaks, seams, flashing and clogged drains on flat commercial roofs, plus care visits with photos. Free walkthrough and estimate. Call (919) 704-7447.
+h1: Commercial roof repair and care visits
+lede: There is a bucket in the hallway and a brown ring on the ceiling. We look for where the water gets in, fix that spot and show you the rest of the roof in photos.
+service: Commercial roof repair and maintenance
+photos: one leak repair and one full set of care visit photos
+req: Where is the water showing up?
+reqtext: Tell us the room, when it drips, how you get onto the roof and whether there is a warranty.
+---
+=== When does it leak?
+Water can travel a long way across a roof deck before it drips. The stain shows where it came out, not where it came in. When it leaks tells us more than where.
+| When you see water | Look here first |
+| In any steady rain | A seam, a hole or the edge of a drain |
+| Only when wind drives the rain | Wall flashing, metal edges and the side of a rooftop unit |
+| Hours or days after rain | Water sitting on the roof, or wet insulation |
+| On hot, dry days | The air conditioner's drain line, not the roof |
+| On cold mornings | Damp indoor air turning to water on cold metal |
+The last two fool people into paying for roof work they don't need. Write down the date, the weather and the room each time. Three lines in a notebook can save hours of searching.
+
+=== Tonight, while it is still dripping
+1. Move what can be ruined. | Stock, computers and paper first. Then set out the bucket.
+2. Keep away from anything electric that is wet. | If water is in a light or a panel, stay out of the room and call an electrician.
+3. Leave the roof alone. | Wet membrane is slick, and it is easy to miss the edge or a skylight in the dark.
+4. Take photos. | Your insurance company and your landlord will both ask.
+
+=== What we repair
+- Open seams, punctures and splits in flat and low slope roofs
+- Flashing at walls, pipes, vents and rooftop units
+- Drains, gutters and downspouts that are blocked or loose
+- Metal edges and caps the wind has lifted
+- The ceiling below, once the roof is dry: <a href="/services/ceiling-tile-replacement">tile</a>, <a href="/services/commercial-drywall-repair">drywall</a> and <a href="/services/commercial-painting">paint</a>
+
+=== [paper] What a care visit covers
+<dl class="paper">
+<div><dt>Drains</dt><dd>Leaves and grit cleared, each one photographed open</dd></div>
+<div><dt>Seams and flashing</dt><dd>Walked and checked by hand, loose spots marked</dd></div>
+<div><dt>Rooftop units</dt><dd>Curbs, pipe openings, panels and screws left behind</dd></div>
+<div><dt>Standing water</dt><dd>Where it sits and how wide it is</dd></div>
+<div><dt>Edges</dt><dd>Metal, gutters and downspouts</dd></div>
+<div><dt>Your report</dt><dd>Photos sorted into fix now, fix this year and watch</dd></div>
+</dl>
+The insurance industry's building safety institute recommends <a href="https://ibhs.org/commercial-roof-inspection-maintenance-guide/">a professional roof inspection at least once a year</a>, before storm season, and drains kept clear all year. It also says to keep records with photos, because they help with warranty and insurance claims. If big trees hang over your roof, once a year won't keep the drains open.
+
+=== Find the warranty before you let anyone patch it
+Many roof warranties say who may touch the roof and with what materials. The wrong patch can cost you the coverage. Look in the closing papers from when the roof was put on, or ask the last owner. If yours is still running, call the company named in it first. We will tell you the same thing on the walk.
+
+=== Permits, asbestos and safety
+- State law allows many repairs of $40,000 or less on a commercial building <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html">without a building permit</a>. Work on the structure and adding a new roof layer are not in that group.
+- Some old roofing <a href="https://ncosfm.gov/ncdhhs-general-asbestos-requirements-letter/open">contains asbestos</a>. An accredited inspector checks before roofing is torn off.
+- Federal rules call for <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.28">fall protection near the edge of a flat roof</a>. So please don't send the maintenance man up with a tube of sealant.
+
+=== Repair, or is it time?
+A repair makes sense when the trouble is in a few places and the insulation is dry. When the insulation is soaked across a wide area, or a new spot opens after every patch, more patches only delay the bill. We will show you the photos that point one way or the other.
+We don't work on house roofs, solar panels or <a href="/services/commercial-caulking-waterproofing">wall joints and window seals</a> as part of a roof visit. The last one has its own page, and wind driven leaks often lead there.
+---
+Q: Our lease says the landlord handles the roof. Can you still look?
+A: Get the landlord's permission first, in writing. We can send the photos and the price to both of you.
+Q: Does a puddle mean the roof is failing?
+A: Not always. A shallow puddle that dries soon after rain is common. One that stays is worth a look, because the drain may be blocked or the insulation may have sunk.
+Q: Can you fix it in the rain?
+A: We can often slow the water, but a lasting patch needs a clean, dry surface.
+Q: What does the first look cost?
+A: Nothing. The walkthrough and the estimate are free. We need safe access, so tell us if there is a hatch, a ladder or neither.

@@ -1,0 +1,59 @@
+path: /services/restaurant-hood-cleaning
+crumb: Restaurant hood cleaning
+title: Restaurant Hood Cleaning in Raleigh and Durham, NC
+desc: Kitchen hoods, filters, ducts and roof fans cleaned of grease after you close, with photos and records. Free walkthrough. Call (919) 704-7447.
+h1: Restaurant hood cleaning
+lede: The part you can see gets wiped every night. The grease that worries the fire marshal is in the duct above it and the fan on the roof. We clean all of it.
+service: Commercial kitchen hood and exhaust cleaning
+photos: one duct and one roof fan, before and after
+req: Tell us about your kitchen
+reqtext: How many hoods, what you cook on, when you close and the date on your last cleaning tag.
+---
+=== How often does yours need a check?
+It goes by what you cook and how much of it. This schedule is published by the <a href="https://www.knightdalenc.gov/sites/default/files/uploads/Community%20Relations/Fire%20Docs/tok-fm-commercial-hood-cleaning.pdf">Knightdale fire marshal</a>, just east of Raleigh.
+| Your kitchen | Check the hood and duct every |
+| Wood or charcoal fire | Month |
+| Open all night, charbroiling or wok cooking | 3 months |
+| Most other restaurants | 6 months |
+| Church, seasonal or senior center kitchen | 12 months |
+Read it closely. It is a schedule for <strong>checking</strong>. When the check finds grease built up, the system has to be cleaned. A busy fryer line may need it every time, and a church kitchen may not. Your own fire marshal has the last word on your building.
+
+=== Follow the grease
+1. Filters. | They catch the first of it. Bent ones, or gaps between them, let the rest through.
+2. Hood. | The hidden space behind the filters, not just the shiny front.
+3. Duct. | From the hood to the roof. Long runs and turns need access doors, or nobody can reach the middle.
+4. Fan. | Grease on the blades makes it shake and pull less air.
+5. Roof. | Grease that drips from the fan can ruin the roofing around it.
+A cheap price often stops at number 2. Whoever you hire, ask for a photo from inside the duct and one of the fan with its lid open.
+
+=== The night we clean
+You turn off the line and let it cool. Gas and pilots go off, and the fan is shut down so nobody can start it. We cover the equipment and hang plastic to catch the runoff. Grease is scraped first, then washed, and the dirty water is collected instead of going down a storm drain. Then we wipe the hood, mop where we worked and run the fan.
+Have someone there who knows the alarm, the roof access and how to relight the pilots.
+
+=== [fact] The paperwork is half the job
+The Knightdale bulletin asks for a tag at the hood with the name, address and phone number of the company that did the inspection and the date. Records must name the person and the company that did each cleaning, and when.
+Raleigh goes a step further. The <a href="https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR18/TCEFaq.pdf">city's fire marshal</a> tracks hood cleaning online. The company that does the work files the report there, and the city no longer takes paper copies. Until it is filed, your restaurant shows as out of compliance, even if the hood is spotless.
+So keep your own folder: the tag, the photos and the dated report. If a late notice shows up, you can answer it in five minutes.
+
+=== What makes one hood cost more
+- The number of hoods and fans, and how far the duct runs
+- How long it has been. Old grease goes hard and has to be scraped
+- Access doors that are missing or painted shut
+- A roof you can only reach with a tall ladder
+- How many hours you can give us between close and prep
+
+=== What we leave out
+x The fire suppression system. The state treats that as <a href="https://ncosfm.gov/fire-prevention/06093-hood-inspections/open">a separate service with its own standard</a>
+x Fire extinguishers
+x Grease traps
+x Fan motors, wiring and cooking equipment
+If the duct has been dripping, the kitchen usually shows it. We also fix <a href="/commercial/restaurants">restaurant walls, floors and back doors</a>, change <a href="/services/ceiling-tile-replacement">brown ceiling tile</a>, wash <a href="/services/commercial-pressure-washing">greasy dumpster pads</a> and look at <a href="/services/commercial-roof-repair">roofing around the fan</a>.
+---
+Q: We clean the filters ourselves. Isn't that enough?
+A: Keep doing it. It slows the buildup in the duct, but it does not remove what is already up there.
+Q: How do I know if the duct is dirty?
+A: Lift out a filter with the line cold and the fan off, then shine a light up. If you can scrape grease with a putty knife, it is time. Drips at the seams and a fan that got louder are signs too.
+Q: Will it make us pass the fire inspection?
+A: Nobody can promise that. An inspector looks at much more than the hood. A clean duct and a full folder take care of this part.
+Q: Our tag is out of date and the inspector comes this week. What do I do?
+A: Call and tell us the day. If it can't be done before then, let the fire marshal's office know you have scheduled it and ask what they need to see.

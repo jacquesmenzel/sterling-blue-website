@@ -36,7 +36,7 @@ x Fire door inspections
 x Roll-up and overhead doors
 x Broken storefront glass
 A fire rated door needs parts approved for it and someone who knows labeled doors. Show us the label first and we will tell you who should do the work.
-We also have pages on problems at <a href="/commercial/retail-stores">store entrances</a> and <a href="/commercial/restaurants">restaurant back doors</a>.
+If the door is fine and rain still gets in beside the frame, look at <a href="/services/commercial-caulking-waterproofing">caulking and waterproofing</a>. We also have pages on problems at <a href="/commercial/retail-stores">store entrances</a> and <a href="/commercial/restaurants">restaurant back doors</a>.
 ---
 Q: The building won't lock. What should I do first?
 A: Keep someone at the door and call. Look at whether the latch lines up with the hole in the frame. Sometimes lifting the handle while pushing lets it catch, which will hold until the hinge is fixed.

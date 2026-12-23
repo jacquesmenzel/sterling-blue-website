@@ -1,50 +1,19 @@
-// Cloudflare Pages worker: address clean-up, chat proxy, and request form proxy.
+// Cloudflare Pages worker: address clean-up, moved pages, and request form proxy.
 // NOTE: aios.getforgeflow.com is a frontend host and will 405 on POST.
-const CHAT_UPSTREAM = "https://get-forge-flow-api.fly.dev/api/v1/website-chat/message";
 const LEAD_UPSTREAM = "https://get-forge-flow-api.fly.dev/api/v1/public/website/lead";
 const LEAD_PATH = "/api/v1/public/website/lead";
 const MAIN_HOST = "sterlingblueconstruction.com";
 const MAX_LEAD_BYTES = 20000;
+// Pages that moved for good.
+const MOVED = {
+  "/services/deck-repair": "/services/deck-replacement",
+  "/services/crawl-space-repair": "/services/crawl-space-encapsulation",
+};
 
 function json(status, data) {
   return new Response(JSON.stringify(data), {
     status,
     headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
-  });
-}
-
-async function handleChatProxy(request) {
-  if (request.method === "OPTIONS") {
-    return new Response(null, {
-      status: 204,
-      headers: {
-        "Access-Control-Allow-Origin": "*",
-        "Access-Control-Allow-Methods": "POST, OPTIONS",
-        "Access-Control-Allow-Headers": "Content-Type",
-      },
-    });
-  }
-
-  if (request.method !== "POST") {
-    return json(405, { detail: "Method not allowed" });
-  }
-
-  const upstream = await fetch(CHAT_UPSTREAM, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: await request.text(),
-  });
-
-  const body = await upstream.text();
-  return new Response(body, {
-    status: upstream.status,
-    headers: {
-      "Content-Type": "application/json",
-      "Cache-Control": "no-store",
-      "Access-Control-Allow-Origin": "*",
-    },
   });
 }
 
@@ -103,9 +72,9 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
-    if (url.pathname === "/api/v1/website-chat/message") {
-      return handleChatProxy(request);
-    }
+    const moved = MOVED[url.pathname.replace(/(\.html|\/)$/, "")];
+    if (moved) return Response.redirect(new URL(moved + url.search, url).toString(), 301);
+
     if (url.pathname === LEAD_PATH) {
       return handleLeadProxy(request, env, url);
     }
@@ -114,6 +83,12 @@ export default {
       const missing = await env.ASSETS.fetch(new URL("/404", url));
       return new Response(missing.body, { status: 404, headers: { "Content-Type": "text/html; charset=utf-8" } });
     }
-    return env.ASSETS.fetch(request);
+    const page = await env.ASSETS.fetch(request);
+    // Styles and scripts carry a version in their address, so browsers may keep them.
+    const keep = page.status !== 200 ? 0 : /^\/(css|js)\//.test(url.pathname) && url.searchParams.has("v") ? 31536000 : /^\/(fonts|images)\//.test(url.pathname) ? 2592000 : 0;
+    if (!keep) return page;
+    const kept = new Response(page.body, page);
+    kept.headers.set("Cache-Control", `public, max-age=${keep}`);
+    return kept;
   },
 };

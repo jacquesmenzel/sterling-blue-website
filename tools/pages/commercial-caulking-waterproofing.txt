@@ -1,0 +1,60 @@
+path: /services/commercial-caulking-waterproofing
+crumb: Caulking and waterproofing
+title: Commercial Waterproofing and Caulking | Raleigh, Durham
+desc: Cracked joints, window seals and leaking walls on offices, shops and apartments, cut out and sealed again. Free walkthrough. Call (919) 704-7447.
+h1: Commercial waterproofing and building caulking
+lede: The roof is fine, the pipes are dry and the wall by the window is still wet. Look at the joints. The soft line between two hard things is usually the first part of a wall to wear out.
+service: Commercial caulking and exterior waterproofing
+photos: one joint shown old, cut out and sealed
+req: Which wall lets water in?
+reqtext: Tell us the floor, which way the wall faces and what the weather was doing.
+---
+=== [diagram] Inside a good joint
+<svg viewBox="0 0 360 210" role="img" aria-label="Cross section of a wall joint with sealant over a round foam backer"><rect class="p" x="10" y="40" width="120" height="150"/><rect class="p" x="230" y="40" width="120" height="150"/><path class="l" d="M130 40v150M230 40v150M10 40h120M230 40h120"/><path class="a" d="M130 48q50 26 100 0v44q-50-30-100 0z"/><circle class="s" cx="180" cy="128" r="50"/><g class="c"><circle cx="180" cy="70" r="12"/><circle cx="180" cy="132" r="12"/><circle cx="112" cy="70" r="12"/><circle cx="60" cy="150" r="12"/></g><g class="n"><text x="180" y="74">1</text><text x="180" y="136">2</text><text x="112" y="74">3</text><text x="60" y="154">4</text></g></svg>
+<ol class="legend"><li><b>Sealant.</b> Thinner in the middle, so it can stretch.</li><li><b>Foam backer.</b> Sets the depth and keeps the sealant off the back of the joint.</li><li><b>Clean sides.</b> The only two places it should stick.</li><li><b>Wall.</b> Brick, concrete, metal or window frame.</li></ol>
+The federal <a href="https://www.cfm.va.gov/TIL/spec/079200.docx">Veterans Affairs building specification</a> says that in joints wider than a quarter inch, the sealant should be about half as deep as it is wide. More is not better. A joint packed full can't stretch, so it tears.
+
+=== Read the crack
+| What you see | What it tells you | What fixes it |
+| Pulled away along one side | Dirty or damp when it went in, or the wrong product | Cut out, clean, prime if needed, seal again |
+| Split down the middle | Too thin, or the wall moves more than it can | Cut out and rebuild at the right shape |
+| Hard, chalky and shrunk | Old age and sun | Replace the whole run, not one spot |
+| Bubbles or a wavy face | Wet or hot when it cured | Cut out the bad part |
+| Shiny new bead over an old one | Somebody covered it up | Both layers come out |
+| White powder on the brick | Water is moving through the wall | Find the way in before sealing anything |
+
+=== Why we cut out the old bead
+New sealant over old holds on to the old bead, and the old bead is what failed. The same federal specification wants joints clean, sound and dry to the touch before anything goes in, and work only between 40 and 100 degrees. So cutting and cleaning takes most of the hours, and a frosty morning means we start later.
+
+=== [fact] Was the building put up between 1950 and 1979?
+Then stop before you scrape. The EPA says caulk from those years <a href="https://www.epa.gov/pcbs/polychlorinated-biphenyls-pcbs-building-materials">may contain as much as 40 percent PCBs</a>, a group of harmful chemicals. It advises testing materials you suspect. The result changes how old caulk is removed and where it can go, so it changes the price too. Ask for the test before you collect bids, and every bidder will be pricing the same job.
+Grinding brick or concrete makes harmful dust as well. Federal rules call for <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153">water or a vacuum shroud on the grinder</a>. Close the windows and fresh air intakes near the work.
+
+=== What we seal
+- Joints between wall panels, and where brick meets metal or concrete
+- Around windows, storefront frames and exterior doors
+- Pipes, vents, lights and signs that pass through a wall
+- The line where the wall meets the sidewalk
+- Bare block or brick that needs a clear water repellent, once the cracks are fixed
+
+=== The holes that should stay open
+Small gaps at the bottom of a brick wall and under some windows are there on purpose. They let water out. Sealing everything sounds safe, but it is wrong. Fill those and the wall holds water like a bucket. We mark them before we start.
+
+=== Finding the leak first
+Bring us three things: which room, how long after the rain started, and which way the wind blew. Then we can test with a garden hose, starting low and moving up one joint at a time with someone watching inside. It is slow, and it beats sealing a whole wall on a guess.
+If water comes through on the top floor only, the <a href="/services/commercial-roof-repair">roof</a> is the first suspect. If it is at the bottom of a door, start with <a href="/services/commercial-door-repair">door repair</a>. Once the wall stays dry through a few storms, fix the inside: <a href="/services/commercial-drywall-repair">drywall</a>, then <a href="/services/commercial-painting">paint</a>.
+
+=== Not on this page
+x Balconies, decks, stairs and railings
+x Basements, tunnels and anything that needs digging
+x Parking decks
+x Brick that is bulging or cracked in steps, which needs an engineer to look first
+---
+Q: Can you do only the one leaking window?
+A: Yes. If the ones beside it are the same age, we will show you their condition, because the ladder or lift is already there.
+Q: How long will new sealant last?
+A: It depends on the product, the sun and how much the wall moves. We write the product name on the invoice so you can look up what its maker says and match it later.
+Q: Will it match the wall?
+A: Close, in most cases. Sealant comes in set colors. Ask to see a short test bead dry before you choose, since wet sealant looks different.
+Q: Do we have to paint it?
+A: Some kinds of sealant won't hold paint at all. Tell us if the wall is going to be painted, before we pick one.

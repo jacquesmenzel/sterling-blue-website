@@ -26,7 +26,6 @@ Every company has its own packet. Send yours as it is and we will fill in that o
 <div><dt>W-9</dt><dd>Sent to your accounts payable contact on request. We do not post it online.</dd></div>
 <div><dt>Insurance</dt><dd>Give us your required limits first. We will tell you in writing what we can provide before you open the account.</dd></div>
 <div><dt>License</dt><dd>Ask for the license name and number and we will send them with the packet.</dd></div>
-<div><dt>Subcontractors</dt><dd>Yes, we use them. If your agreement limits subcontracting, raise it before the first work order.</dd></div>
 </dl>
 
 === Purchase orders and billing
@@ -45,7 +44,7 @@ Do this with every contractor you approve, us included.
 If you look after more than one address, the <a href="/commercial/property-managers">property manager page</a> shows how a work order runs. For the list of repairs, see <a href="/commercial/">commercial services</a>.
 ---
 Q: Do you work through vendor portals?
-A: Send the invitation along with any fees and the rules on subcontractors. We read those first and give you a straight yes or no.
+A: Send the invitation along with any fees and the portal's rules. We read those first and give you a straight yes or no.
 Q: Can we use you once before setting up an account?
 A: Some companies allow a one-time purchase by card or check. That is your accounting team's call. Ask them which form they need for it.
 Q: Why isn't your insurance certificate on this page?

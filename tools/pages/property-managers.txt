@@ -3,7 +3,7 @@ crumb: Property managers
 title: Repairs for Property Managers | Raleigh and the Triangle
 desc: Work orders with a spending limit, tenant contact, photos and an invoice for each property. Offices, retail and suites around Raleigh. (919) 704-7447.
 h1: Repairs for property managers
-lede: You need the job done, proof it was done, and no surprise on the bill. Send a work order and we will handle the tenant, the trades and the photos.
+lede: You need the job done, proof it was done, and no surprise on the bill. Send a work order and we will handle the tenant, the repairs and the photos.
 service: Commercial property maintenance and repair
 photos: one real report and invoice with names removed
 req: Send the first work order
@@ -46,13 +46,14 @@ An owner who hasn't seen the building in a year reads "door repair" and wonders 
 === Repeat problems
 If the same door is on its third work order, patching it is costing more than replacing it. We will tell you so and give both prices.
 Some managers like a walk of each property every quarter, with a short photo list sorted into "now," "this year" and "watch." Ask about it once we have done a few jobs together.
+Walk the outside at the same time. Faded lines and potholes go under <a href="/services/parking-lot-striping-repair">parking lots</a>, a washed out bank under <a href="/services/erosion-control">erosion control</a>, and worn swings or thin mulch under <a href="/services/playground-repair">playground repair</a>.
 Before any of this, your accounting team may want paperwork. Send them to <a href="/commercial/vendor-information">vendor information</a>.
 ---
 Q: What limit should we set?
 A: Look at your last ten small repairs and pick a figure that would have covered most of them. Too low, and every visit becomes two visits.
 Q: Do you charge if you come out and we decline the larger repair?
-A: If there was a charge to come out, you knew the amount before we booked it. You keep the photos and the written price.
+A: No. The walkthrough and the estimate are free. You keep the photos and the written price.
 Q: Can tenants call you directly?
 A: Only if you ask us to allow it. Otherwise we refer them to you, because an order from a tenant can end in an argument over who pays.
 Q: Do you look after occupied apartments?
-A: Our work on this page is offices, shops and other commercial suites. For housing we offer <a href="/services/apartment-pressure-washing">community washing</a>. Call us about vacant unit paint and drywall.
+A: Our work on this page is offices, shops and other commercial suites. For housing we offer <a href="/services/apartment-pressure-washing">community washing</a>. For vacant units, see <a href="/services/apartment-turns">apartment turns</a>.
