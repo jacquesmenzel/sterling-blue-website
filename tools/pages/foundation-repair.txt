@@ -1,0 +1,61 @@
+path: /services/foundation-repair
+crumb: Foundation repair
+title: Foundation Repair in Raleigh and Durham, NC
+desc: Stair step cracks, sticking doors, sloping floors or a leaning block wall? Send photos and ask for a foundation visit in Raleigh or Durham. (919) 704-7447.
+h1: Foundation repair in Raleigh and Durham
+lede: Not every crack is a foundation problem, and not every sloping floor needs piers. Start with what moved, how much, and whether it is still moving.
+service: Foundation repair
+req: What did you notice first?
+reqtext: Tell us where the crack or slope is, when you first saw it, and send a photo with a coin or tape measure in it.
+---
+=== What you can call us about
+- Cracks that climb brick or block like stairs
+- Block walls that lean or bulge inward
+- Floors that slope, dip or bounce
+- Piers under the house that have sunk or tipped
+- Doors and windows that started to stick on one side of the house
+- Slabs and porches that have dropped
+- Water that keeps coming in at the base of a wall
+
+=== How worried should you be?
+| What you see | What it can mean | What to do now |
+| Hairline crack in a poured wall, same width top to bottom | Often the concrete shrinking as it dried | Date it and watch it |
+| Stair step crack in brick or block | One part has moved more than the part beside it | Measure the widest spot and send a photo |
+| Crack wider at one end than the other | The wall is turning or dropping | Have it looked at soon |
+| Long level crack in a block wall, with a bulge | Wet soil pushing from outside | Keep heavy loads away and call now |
+| Floor dips in the middle of a room | A pier or beam below has moved, or the wood is damp | Look in the crawl space first |
+| Gap opening between a chimney and the house | The chimney is moving by itself | Stay clear of it and call |
+A wall that is moving fast, or a crack that grew this week, should not wait for a web form. Call.
+
+=== Track it for a month
+An engineer or a builder will ask the same thing: is it still moving? You can answer that for the price of a pencil.
+1. Mark both ends. | A short line across each tip, with the date beside it.
+2. Measure the widest point. | Same spot each time. Write it on the wall.
+3. Take the same photo. | Same place, same distance, with a coin beside the crack.
+4. Note the weather. | A long dry spell and a week of rain can both show up in a wall.
+
+=== [fact] Clay soil and water
+NC State Extension notes that clay soils <a href="https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients">can shrink and swell in ways that affect building on them</a>. That is why water comes first. It also says downspouts should carry water <a href="https://content.ces.ncsu.edu/publication/mold-and-moisture-checklist">6 to 10 feet from the foundation</a>.
+Before anyone sells you piers, walk around the house in the rain. If a downspout ends at the wall, fix that and keep watching the crack. See <a href="/services/gutter-cleaning-repair">gutters</a> and <a href="/services/yard-drainage">yard drainage</a>.
+
+=== Is it the foundation or the crawl space?
+Plenty of soft or sloping floors start with damp wood, not a sinking house. Under the floor, look for a pier that has tipped, a gap between the pier and the beam, or wood that a screwdriver sinks into. If the ground is wet and the footings look sound, read about <a href="/services/crawl-space-encapsulation">drying out the crawl space</a> before you price anything bigger.
+
+=== When you want an engineer first
+Ask for a structural engineer's letter when a wall is leaning, when you are buying or selling the house, or when two bids disagree about what is wrong. The letter says what moved and what the repair has to do. Then every bid is for the same work, and you can compare them line by line.
+
+=== What moves the price
+- **The cause.** Turning water away costs far less than holding up a corner of the house.
+- **How many spots.** One tipped pier is a small job. A whole side of the house is not.
+- **Getting to it.** A low crawl space, a deck or a driveway in the way adds hours.
+- **Depth to solid ground.** Nobody knows it for sure until the work starts, so ask how extra depth is charged.
+- **Putting things back.** Brick joints, drywall, paint and doors come after the house stops moving.
+---
+Q: Can I just fill the crack?
+A: You can seal a small one to keep water and bugs out. It won't stop movement. If it opens again beside the filler, something is still moving.
+Q: Should I fix the walls inside first?
+A: No. Do the foundation, wait, and then <a href="/services/drywall-repair">repair the drywall</a>. Lifting a floor can open new cracks upstairs.
+Q: Does homeowners insurance pay for this?
+A: It depends on the cause and your policy. Slow settling is often left out. Take photos, then ask your insurer before work starts.
+Q: I am selling the house. What helps most?
+A: Dated photos, an engineer's letter if you have one, and receipts for any repair. A buyer worries less about a crack with a history than one nobody can explain.

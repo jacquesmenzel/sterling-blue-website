@@ -1,0 +1,63 @@
+path: /services/garage-door-repair
+crumb: Garage door repair
+title: Garage Door Repair in Raleigh and Durham, NC
+desc: Garage door stuck, crooked, loud or only opening a few inches? See what it likely is, what not to touch, and ask for a repair visit. (919) 704-7447.
+h1: Garage door repair in Raleigh and Durham
+lede: A door that worked yesterday and won't move today usually has a broken spring, a loose cable or an opener that quit. Here is how to tell, and which parts to leave alone.
+service: Garage door repair
+req: What is the door doing?
+reqtext: Tell us if it is open or closed, whether a car is stuck inside, and send a photo of the whole door from inside the garage.
+---
+=== What is it doing?
+| What happens | Likely cause | Safe to check yourself |
+| A loud bang, then it won't lift | A broken spring | Look for a gap in the coil above the door. Don't touch it |
+| Opens a few inches and stops | Broken spring, or the opener gave up on the weight | Stop pressing the button |
+| Hangs crooked | A cable has come off or snapped | Leave it where it is |
+| Starts down, then goes back up | Something is in front of the safety sensors | Wipe the lenses and clear the floor |
+| Remote is dead, wall button works | Battery, or the lock button on the wall panel | Change the battery |
+| Motor runs, door stays put | Opener let go of the door, or a worn gear | See if the red cord has been pulled |
+| Grinds and shakes | Dry or worn rollers, loose bolts | Look for a roller out of its track |
+
+=== What not to touch
+The springs hold up the weight of the whole door. They stay wound tight even when the door is still. The cables and the brackets at the bottom corners carry the same pull. Loosening the wrong bolt can throw metal across the garage. Leave these four alone:
+x Springs
+x Lift cables
+x Bottom corner brackets
+x The drum at each end of the shaft
+
+=== Car stuck inside?
+1. Look at the spring first. | If it is broken, don't pull the red cord. The door can be too heavy to hold.
+2. If the spring is whole and the door is closed, | unplug the opener, pull the red cord and try to lift by hand.
+3. If it feels very heavy, stop. | Set it down slowly and call.
+4. Never pull the cord while the door is up | unless it is propped. It can drop.
+
+=== What you can call us about
+- Broken springs and frayed cables
+- Rollers, hinges and bent track
+- Openers, remotes, keypads and sensors
+- Dented or cracked panels
+- Worn weather seal along the bottom and sides
+- A new door when the old one is not worth saving
+
+=== Repair it or replace it?
+One broken part on a sound door is a repair. Think about a new door when several panels are cracked, when the bottom section has rusted through, or when nobody makes a matching panel. If the wall around the opening is wet or soft, fix that before a new door goes in.
+Ask for both prices when the door is old. It is easier to choose with two numbers on one page.
+
+=== Twice a year, ten minutes
+- Close the door and look for daylight along the floor.
+- Watch it go up and down once. It should move level and not jerk.
+- Wave a broom handle through the sensor beam while it closes. The door should go back up.
+- Unplug the opener, pull the red cord with the door closed, and lift halfway. A balanced door stays about where you leave it.
+If it fails either of the last two, stop using the opener until it is fixed.
+
+=== While we have the garage open
+A garage collects small repairs: a side door that rubs, a cracked floor, a wall with a bumper mark. A <a href="/services/handyman">handyman visit</a> covers the small ones. For the floor, see <a href="/services/epoxy-floor-coating">epoxy floor coating</a>. If rain runs in under a door that closes well, look at <a href="/services/concrete-driveways-patios">the slope of the driveway</a>. For a shop or a loading dock, go to <a href="/services/commercial-overhead-door-repair">overhead and dock doors</a>.
+---
+Q: Should both springs be replaced together?
+A: If the door has two and they are the same age, it is worth pricing both. They have opened and closed the same number of times.
+Q: Can I still use the door with a broken spring?
+A: No. The opener is not built to lift the full weight, and forcing it can break that too.
+Q: Is it the opener or the door?
+A: With the door closed and the spring whole, unplug the opener and pull the red cord. If the door moves easily by hand, look at the opener. If it doesn't, the trouble is in the door.
+Q: How soon can someone come?
+A: Send the request or call Monday to Friday, 8 am to 6 pm. Tell us if a car is trapped or the house can't be locked, and we will tell you the first time we have.

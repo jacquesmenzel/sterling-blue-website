@@ -40,6 +40,7 @@ BANNED = [
 # Work we never offer. Allowed in a "not offered" list, or in a sentence listed here that says no or states a plain fact.
 NOT_OFFERED = r"balcon|\brailings?\b|\bstairs?\b|\bwood repair\b|deck repair"
 NOT_OFFERED_OK = ["we don't take on separate stair, railing or balcony jobs", "Exterior wood repair is not part of this service",
+                  "Stair step crack", "like stairs",  # cracks in brick, not work on stairs
                   "stairwells", "Steps, railings and platforms", "we don't take on railings, stairs, balconies or rotted wood", "We don't build separate stairs, railings or balconies", "Occupied apartment balconies and patios"]
 DASHES_OK = {"/blog/composite-vs-wood-decking"}  # its words are kept as they are
 INDEXES = {"/", "/commercial/", "/services", "/areas", "/blog/"}

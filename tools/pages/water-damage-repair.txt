@@ -1,0 +1,62 @@
+path: /services/water-damage-repair
+crumb: Water damage repair
+title: Water Damage Repair in Raleigh and Durham, NC
+desc: Leak, overflow or burst pipe? What to do in the first hour, what has to come out, and how to ask for water damage repair. Call (919) 704-7447.
+h1: Water damage repair in Raleigh and Durham
+lede: The water is off. Now comes the part that decides how big this job gets: what is wet, how long it stayed wet, and what has to come out.
+service: Water damage repair
+req: What got wet, and when?
+reqtext: Tell us where the water came from, whether it has stopped, and which rooms are wet. Photos help.
+---
+=== The first hour
+1. Stop the water. | Close the main valve if you can't find the leak.
+2. Stay out of danger. | If water is near outlets, cords or the breaker box, keep out and call your power company or an electrician.
+3. Take photos. | Every wet room, before you move or throw out anything.
+4. Move what you can. | Rugs, boxes and furniture off the wet floor. Put foil under wood legs so they don't stain.
+5. Get air moving. | Fans and a dehumidifier, only if the water was clean and the power is safe.
+6. Call your insurer. | Ask what they need to see before anything is torn out.
+
+=== [fact] You have a day or two
+The EPA says that if wet areas are dried <a href="https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home">within 24 to 48 hours</a>, in most cases mold will not grow. That is the reason to act today, even when it looks like a small puddle. The same guide says a moldy patch under about 10 square feet is something most people can clean up themselves.
+
+=== What you can call us about
+- Wet drywall, insulation and trim taken out
+- Ceilings that stained, sagged or fell
+- Floors that cupped, lifted or came loose
+- Walls, ceilings and trim put back and painted
+- Wet cabinets and doors looked at and replaced
+- Damage left behind after a leak was fixed months ago
+
+=== What usually stays and what usually goes
+| Material | Clean water, caught early | Dirty water, or wet for days |
+| Drywall | Can often dry in place | Comes out above the wet line |
+| Insulation | Batts are usually pulled so the wall can dry | Goes |
+| Carpet | Can be lifted and dried | Goes, with the pad |
+| Laminate floor | Often swells and has to go | Goes |
+| Solid wood floor | Dry it slowly, then decide | Depends on what is under it |
+| Tile | The tile is fine. Check what is below it | Check below it |
+Water from a toilet, a drain or outside is dirty water. Keep children and pets out of it.
+
+=== Find out where it came from
+Closing a wall over a slow leak buys you the same repair twice. A stain that grows when it rains points to the roof, so start with <a href="/services/roof-repair">roof repair</a>. One under a bathroom points to a pipe, a drain or worn caulk. Water at the bottom of an outside wall points to the yard. See <a href="/services/yard-drainage">yard drainage</a>.
+If it is under the house, have someone look at <a href="/services/crawl-space-encapsulation">the crawl space</a> as well. A pipe can drip there for a long time before anyone upstairs notices.
+
+=== Insurance: ask these five things
+FEMA's flood program says <a href="https://www.floodsmart.gov/">most homeowners insurance does not cover flood damage</a>. A pipe that burst is a different question from water that came in off the street. Ask your insurer:
+- Is this kind of water covered?
+- What is my deductible?
+- Do you need to see it before wet material comes out?
+- Do you need a moisture reading, or only photos?
+- Who do you want the estimate sent to?
+
+=== Rentals and offices
+Tell us the unit, who can let us in, and who needs the photos. For an empty unit, add it to the <a href="/services/apartment-turns">apartment turn</a>. For stores and offices, <a href="/services/commercial-drywall-repair">commercial drywall repair</a> and <a href="/services/ceiling-tile-replacement">ceiling tile</a> cover most of what a leak leaves behind.
+---
+Q: Do you answer at night?
+A: We answer Monday to Friday, 8 am to 6 pm. If water is still running tonight, shut off the main valve and call an emergency plumber.
+Q: How do I know the wall is dry?
+A: Not by touch. A moisture meter reads the board and the wood behind it. Compare it with a dry wall in the same house.
+Q: The leak was months ago and only a stain is left. Is it too late?
+A: No. Check that the stain is not growing, look behind it if it feels soft, then repair and paint.
+Q: Should I run the heat to dry it faster?
+A: Warm air helps only if the damp air can leave. Use a dehumidifier or open the windows on a dry day.

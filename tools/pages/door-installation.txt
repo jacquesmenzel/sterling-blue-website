@@ -33,7 +33,7 @@ Most leaks at a front door come in at the bottom. We set the threshold in sealan
 Those are the <a href="https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/north-carolina/wake?product=doors">numbers for Wake County</a>. Replacing patio doors? Price them along with <a href="/services/window-replacement">new windows</a> so the glass matches.
 
 === [fact] The door from the garage is not a bedroom door
-North Carolina wants that one to be <a href="https://www.ncosfm.gov/residential/030251-garage-fire-separation-opening-protection/open">solid wood or honeycomb steel at least 1 3/8 inches thick, or a door rated for 20 minutes in a fire</a>. A hollow door from the clearance rack doesn't count. A garage may not open straight into a bedroom at all. The state's next code, not in force yet, also asks for a door that closes by itself.
+North Carolina wants that one to be <a href="https://www.ncosfm.gov/residential/030251-garage-fire-separation-opening-protection/open">solid wood or honeycomb steel at least 1 3/8 inches thick, or a door rated for 20 minutes in a fire</a>. A hollow door from the clearance rack doesn't count. For the big door the car goes through, see <a href="/services/garage-door-repair">garage door repair</a>. A garage may not open straight into a bedroom at all. The state's next code, not in force yet, also asks for a door that closes by itself.
 
 === Bedrooms, closets and the odd ones
 - **Hollow or solid.** Solid costs more and keeps the television in the other room.

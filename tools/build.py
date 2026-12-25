@@ -113,17 +113,19 @@ HOME = [
         ("/services/window-replacement", "Window replacement", "Foggy, drafty or stuck windows, and which ones you can keep."),
         ("/services/door-installation", "Interior and exterior doors", "Front doors, patio doors and bedroom doors, hung so they close."),
         ("/services/gutter-cleaning-repair", "Gutter cleaning and repair", "Scooped, flushed and fastened, so the water ends up away from the house."),
+        ("/services/garage-door-repair", "Garage door repair", "Broken springs, loose cables, noisy rollers and openers that quit."),
     ]),
     ("Decks and porches", [
         ("/services/deck-building", "Deck building", "New wood and composite decks, drawn, permitted and built for one price."),
         ("/services/screen-porches", "Screened porches", "Floor, roof and screens built as one job."),
         ("/services/deck-replacement", "Deck replacement", "The old one out, a new one in, on footings an inspector has looked at."),
     ]),
-    ("Crawl space and attic", [
+    ("Crawl space, foundation and attic", [
         ("/services/crawl-space-encapsulation", "Crawl space encapsulation", "We measure first, then seal, insulate and dry it, with the permit pulled. Three choices, side by side."),
         ("/crawl-space-encapsulation-cost", "Crawl space encapsulation cost", "The values on 309 local permits, by town, and what moves your price."),
         ("/services/crawl-space-insulation", "Crawl space insulation", "Under the floor or on the walls, and when each one is wrong."),
         ("/services/attic-insulation", "Attic insulation", "Leaks sealed first, then the depth your attic is missing."),
+        ("/services/foundation-repair", "Foundation repair", "Cracks, leaning walls and sloping floors, starting with what moved."),
     ]),
     ("Renovations", [
         ("/services/home-renovation", "Home renovation", "Bedrooms, whole floors and whole houses, planned as one job."),
@@ -134,6 +136,7 @@ HOME = [
     ("Paint, drywall and small repairs", [
         ("/services/house-painting", "House painting", "Inside and outside, with every coat and color in writing."),
         ("/services/drywall-repair", "Drywall repair", "Holes, cracks and stains, once we know what caused them."),
+        ("/services/water-damage-repair", "Water damage repair", "Wet walls, ceilings and floors after a leak, and what has to come out."),
         ("/services/popcorn-ceiling-removal", "Popcorn ceiling removal", "Tested first, then scraped, skimmed or covered."),
         ("/services/handyman", "Handyman", "Shelves, sticking doors, blinds and caulk, all in one visit."),
     ]),
@@ -145,7 +148,7 @@ HOME = [
         ("/services/stump-grinding", "Stump grinding", "Ground below the grass, with the chips hauled off if you want."),
     ]),
 ]
-HOME_PHOTO = {"Roof, siding, windows and doors": "raleigh-street", "Decks and porches": "deck-yard", "Crawl space and attic": "crawl-space", "Renovations": "vacant-unit"}
+HOME_PHOTO = {"Roof, siding, windows and doors": "raleigh-street", "Decks and porches": "deck-yard", "Crawl space, foundation and attic": "crawl-space", "Renovations": "vacant-unit"}
 
 # Menus. The names come from the lists above.
 _ROW = {r[0]: r for _, rows in BUSINESS + HOME for r in rows}
@@ -220,6 +223,9 @@ RELATED = {
     "/services/concrete-driveways-patios": ["/services/yard-drainage", "/services/deck-building", "/services/screen-porches", "/services/stump-grinding"],
     "/services/fence-installation": ["/services/stump-grinding", "/services/deck-building", "/services/yard-drainage", "/services/concrete-driveways-patios"],
     "/services/yard-drainage": ["/services/gutter-cleaning-repair", "/services/crawl-space-encapsulation", "/services/concrete-driveways-patios", "/services/erosion-control"],
+    "/services/foundation-repair": ["/services/crawl-space-encapsulation", "/services/yard-drainage", "/services/gutter-cleaning-repair", "/services/drywall-repair"],
+    "/services/water-damage-repair": ["/services/drywall-repair", "/services/roof-repair", "/services/flooring-installation", "/services/house-painting"],
+    "/services/garage-door-repair": ["/services/door-installation", "/services/handyman", "/services/concrete-driveways-patios", "/services/epoxy-floor-coating"],
     "/services/stump-grinding": ["/services/fence-installation", "/services/concrete-driveways-patios", "/services/yard-drainage", "/services/deck-building"],
     "/services/commercial-carpet": ["/services/commercial-flooring", "/services/commercial-painting", "/services/apartment-turns", "/commercial/suite-make-ready", "/commercial/retail-stores"],
     "/services/commercial-drainage": ["/services/parking-lot-striping-repair", "/services/erosion-control", "/services/concrete-trip-hazard-repair", "/commercial/property-managers"],
