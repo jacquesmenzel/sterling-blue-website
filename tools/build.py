@@ -641,8 +641,9 @@ def schema(meta):
         names = [NAMES[p] for p in trail]
         graph.append({"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": n, "name": t, "item": SITE + p} for n, (t, p) in enumerate(zip(names, trail), 1)]})
-    if meta.get("service"):
-        graph.append({"@type": "Service", "name": meta["service"], "serviceType": meta["service"], "url": url,
+    said = meta.get("service") or meta.get("schema_service")   # schema_service names the work for Google without changing what the form sends
+    if said:
+        graph.append({"@type": "Service", "name": said, "serviceType": said, "url": url,
                       "description": re.sub(r"\s*(Call )?\(919\) 704-7447\.$", "", meta["desc"]), "areaServed": area, "provider": {"@id": SITE + "/#business"}})
     if meta.get("layout") == "article":
         graph.append({"@type": "Article", "headline": plain(meta["h1"]), "description": meta["desc"], "mainEntityOfPage": url,
