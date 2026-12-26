@@ -1,8 +1,8 @@
 path: /services/handyman
 crumb: Handyman
-title: Home Handyman in Raleigh, NC | One Call, Whole List
-desc: Shelves, TVs, doors that stick, blinds, grab bars, caulk and trim for homes in Raleigh and Durham. Free walkthrough and estimate. Call (919) 704-7447.
-h1: Home handyman in Raleigh for the list on your fridge
+title: Handyman Services in Raleigh, NC | One Call, Whole List
+desc: Handyman services for homes in Raleigh, Durham and Cary: shelves, TVs, doors that stick, blinds, grab bars, caulk and trim. Free visit. Call (919) 704-7447.
+h1: Handyman services in Raleigh for the list on your fridge
 lede: The towel bar fell off again, the bedroom door won't latch and the new shelves are still in the box. None of it is worth a day off work. All of it together is worth one phone call.
 service: Handyman services for homes
 photos: one home's list, with each item before and after
